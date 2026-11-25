@@ -1,0 +1,2 @@
+libarcsoft_raw_sr.so filter=lfs diff=lfs merge=lfs -text
+libarcsoft_turbo_hdr_raw.so filter=lfs diff=lfs merge=lfs -text
