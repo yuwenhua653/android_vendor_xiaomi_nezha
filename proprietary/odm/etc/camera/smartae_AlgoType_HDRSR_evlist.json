@@ -1,0 +1,1183 @@
+{
+    "Description": "Xiaomi SmartAE config file - Arbitrator",
+    "phone_code": "P1",
+    "jsonVersion": "HDRSR-V2.0-20251217",
+
+    "NEW_HDR_EV_CAL": {
+        "CLASSIC": {
+            "UW": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -6, -8, -10, -12 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.8, -2.0, -2.2 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.5, 0.5, 0.5, 0.5 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 0.8, 0.8, 0.8, 0.8 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -42, -42, -42, -42 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 6, 6, 6, 6 ],
+                    "need_motion_limit": true,
+                    "smart_motion": [ -15, -15, -15, -15 ]
+
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            },
+            "WIDE": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -9, -9, -9, -9 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.5, -1.5, -1.5 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 0.8, 0.8, 0.8, 0.8 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -42, -42, -42, -42 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 6, 6, 6, 6 ]
+
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            },
+            "TELE": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -6, -6, -6, -6 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.5, -1.5, -1.5 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 1.0, 1.0, 1.0, 1.0 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -42, -42, -42, -42 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 6, 6, 6, 6 ]
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            },
+            "ULTRATELE": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -6, -6, -6, -6 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.5, -1.5, -1.5 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 1.0, 1.0, 1.0, 1.0 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -42, -42, -42, -42 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 6, 6, 6, 6 ]
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            }
+        },
+        "VIBRANT": {
+            "UW": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -6, -8, -10, -12 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.8, -2.0, -2.2 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.5, 0.5, 0.5, 0.5 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 0.8, 0.8, 0.8, 0.8 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -45, -45, -45, -45 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 0, 0, 0, 0 ],
+                    "need_motion_limit": true,
+                    "smart_motion": [ -15, -15, -15, -15 ]
+
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            },
+            "WIDE": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -9, -9, -9, -9 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.5, -1.5, -1.5 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 0.8, 0.8, 0.8, 0.8 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -45, -45, -45, -45 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 0, 0, 0, 0 ]
+
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            },
+            "TELE": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -6, -6, -6, -6 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.5, -1.5, -1.5 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 1.0, 1.0, 1.0, 1.0 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -45, -45, -45, -45 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 0, 0, 0, 0 ]
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            },
+            "ULTRATELE": {
+                "light": [ 15, 30, 40, 60 ],
+
+                "MAPPING": {
+                    "using_interp": false,
+                    "ev_dark_adrc_coef0": [ -1.15, -1.25, -1.35, -1.4 ],
+                    "ev_dark_adrc_coef1": [ -6, -6, -6, -6 ],
+                    "ev_bri_adrc_coef0": [ 1, 1, 1, 1 ],
+                    "ev_bri_adrc_coef1": [ 0, 0, 0, 0 ],
+                    "adrc_gain_array": [
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ],
+                        [ 1.0, 2.0, 3.0, 4.0, 6.0, 8.0, 12.0, 16.0 ]
+                    ],
+                    "ev_dark_array": [
+                        [ -18, -20, -24, -30, -36, -38, -39, -39 ],
+                        [ -20, -24, -28, -33, -38, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ],
+                        [ -33, -34, -35, -36, -39, -39, -39, -39 ]
+                    ]
+
+                },
+                "COMPENSATE": {
+                    "overexp_th": [ 0.95, 0.95, 0.95, 0.95 ],
+                    "compen_coef": [ -1.5, -1.5, -1.5, -1.5 ],
+                    "raw_compen_w": [ 0.4, 0.4, 0.4, 0.4 ],
+                    "global_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "local_compen_w": [ 0.3, 0.3, 0.3, 0.3 ],
+                    "raw_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "global_compen_base": [ 0.05, 0.05, 0.05, 0.05 ],
+                    "local_compen_base": [ 0.01, 0.01, 0.01, 0.01 ],
+                    "compen_max": [ -20, -20, -20, -20 ]
+                },
+                "ANTICOMPENSATE": {
+                    "dark_luma_min": [ 1, 1, 1, 1 ],
+                    "dark_valid_ratio": [ 1.0, 1.0, 1.0, 1.0 ],
+                    "anti_weight": [ 0.0, 0.0, 0.0, 0.0 ]
+                },
+                "EV_LIMITS": {
+                    "need_sky_limit": false,
+                    "ev_sky_neg_min": [ -33, -33, -33, -33 ],
+                    "ev_sky_neg_max": [ -24, -24, -24, -24 ],
+                    "sky_ratio_th": [ 0.1, 0.1, 0.1, 0.1 ],
+                    "ev_neg_min": [ -45, -45, -45, -45 ],
+                    "ev_neg_max": [ -12, -12, -12, -12 ],
+                    "ev_short_min": [ -21, -21, -21, -21 ],
+                    "ev_short_max": [ -6, -6, -6, -6 ],
+                    "ev_pos_min": [ 6, 6, 6, 6 ],
+                    "ev_pos_max": [ 30, 30, 30, 30 ],
+                    "vs_offset": [ 0, 0, 0, 0 ]
+                },
+                "SPECIAL_SCENE":{
+                    "special_scene_limit": false,
+                    "CONCERT": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -30, -30, -30, -30 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIRE": {
+                        "ratio": 1.0,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    },
+                    "FIREWORKS": {
+                        "ratio": 0.8,
+                        "offset": 0,
+                        "ev_neg_min": [ -42, -42, -42, -42 ],
+                        "ev_neg_max": [ -12, -12, -12, -12 ],
+                        "ev_short_min": [ -21, -21, -21, -21 ],
+                        "ev_short_max": [ -6, -6, -6, -6 ]
+                    }
+                },
+                "PROGRAM_EV": {
+
+                    "VS_EV": {
+                        "Description": "vs_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "SHORT_EV": {
+                        "Description": "short_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    },
+                    "BRIGHT_EV": {
+                        "Description": "bright_ev",
+                        "counts": 0,
+                        "ev_adjust": null,
+                        "CONDITIONS": null
+                    }
+
+                }
+            }
+        }
+
+    },
+
+    "AlgoType_HDRSR": {
+        "CHECKER": {
+            "WIDE": {
+                "Description": "EV list",
+                "counts": 21,
+                "ev_index": [ 0, 1, 2, 3, 4, 1, 2, 6, 7, 16, 17, 6, 7, 8, 9, 10, 11, 12, 13, 11, 8 ],
+                "CONDITIONS": [
+                    {
+                        "condition": "camera_mode",
+                        "operator": "=",
+                        "value": [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 512 ]
+                    },
+                    {
+                        "condition": "sensor_mode",
+                        "operator": "=",
+                        "value": [ 5, 1, 1, 1, 1, 1, 1, 4, 4, 4, 4, 4, 4, 131072, 32768, 32768, 32768, 32768, 32769, 32769, 131072 ]
+                    },
+                    {
+                        "condition": "realzoom",
+                        "operator": "<",
+                        "value": [ 2, 2, 2, -1, -1, -1, -1, 2, 2, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "realzoom",
+                        "operator": ">=",
+                        "value": [ 1.4, 1.4, 1.4, -1, -1, 2, 2, 1.4, 1.4, -1, -1, 2, 2, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "ui_livephoto",
+                        "operator": "=",
+                        "value": [ 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, -1, 0, 0, 1, 1, 0, 1, -1 ]
+                    },
+                    {
+                        "condition": "luxindex",
+                        "operator": "<=",
+                        "value": [ 400, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "luxindex",
+                        "operator": ">",
+                        "value": [ -1, 400, 400, -1, -1, -1, -1, 400, 400, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "overexp_motion",
+                        "operator": "=",
+                        "value": [ -1, 0, -1, 0, 1, 0, -1, 0, 1, 0, 1, 0, 1, -1, 0, -1, 0, 1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "adrc_gain",
+                        "operator": "<=",
+                        "value": [ -1, 3.5, -1, -1, -1, 3.5, -1, -1, -1, -1, -1, -1, -1, -1, 3.5, -1, -1, -1, -1, -1, -1 ]
+                    }
+
+                ]
+            },
+            "TELE": {
+                "Description": "EV list",
+                "counts": 30,
+                "ev_index": [ 18, 19, 3, 4, 0, 18, 19, 18, 19, 6, 7, 16, 17, 6, 7, 6, 7, 9, 10, 11, 12, 13, 11, 14, 15, 6, 7, 14, 15, 15 ],
+                "CONDITIONS": [
+                    {
+                        "condition": "camera_mode",
+                        "operator": "=",
+                        "value": [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 16, 16, 16, 16, 16384, 16384, 131072 ]
+                    },
+                    {
+                        "condition": "sensor_mode",
+                        "operator": "=",
+                        "value": [ 1, 1, 1, 1, 5, 1, 1, 1, 1, 4, 4, 4, 4, 4, 4, 4, 4, 32768, 32768, 32768, 32768, 1, 1, 1, 1, 4, 4, 1, 1, 1 ]
+                    },
+                    {
+                        "condition": "realzoom",
+                        "operator": "<",
+                        "value": [ 1.5, 1.5, -1, -1, 2, 2, 2, -1, -1, 1.5, 1.5, -1, -1, 2, 2, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "realzoom",
+                        "operator": ">=",
+                        "value": [ -1, -1, -1, -1, 1.5, 1.5, 1.5, 2, 2, -1, -1, -1, -1, 1.5, 1.5, 2, 2, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "ui_livephoto",
+                        "operator": "=",
+                        "value": [ 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "luxindex",
+                        "operator": "<=",
+                        "value": [ -1, -1, -1, -1, 400, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "luxindex",
+                        "operator": ">",
+                        "value": [ -1, -1, -1, -1, -1, 400, 400, -1, -1, -1, -1, -1, -1, 400, 400, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1 ]
+                    },
+                    {
+                        "condition": "overexp_motion",
+                        "operator": "=",
+                        "value": [ 0, -1, 0, 1, -1, 0, -1, 0, -1, 0, 1, 0, 1, 0, 1, 0, 1, 0, -1, 0, 1, -1, -1, 0, -1, 0, 1, 0, 1, -1 ]
+                    },
+                    {
+                        "condition": "adrc_gain",
+                        "operator": "<=",
+                        "value": [ 3.5, -1, -1, -1, -1, 3.5, -1, 3.5, -1, -1, -1, -1, -1, -1, -1, -1, -1, 3.5, -1, -1, -1, -1, -1, 3.5, -1, -1, -1, -1, -1, -1 ]
+                    }
+                ]
+            }
+
+        },
+        "LIST": [
+
+            {
+                "Description": "V_0: 50Mquad psl ev0, ev0, ev--, ev-, ev0, ev--, ev0",
+                "frames": 7,
+                "ev_value": [ 0, 0, -2, -1, 0, -2, 0 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 0, 0, 1, 0, 1 ],
+                "sensor_mode": [ 4, 4, 4, 4, 4, 4, 4 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1 ],
+                "adjust_adrc": true
+            },
+            {
+                "Description": "V_1: normalbinning+LBMF-binning zsl+psl 4ev0, ev-, ev--, ev+, ev-- ",
+                "frames": 8,
+                "ev_value": [ 0, 0, 0, 0, -1, -2, 1, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0, 0, 0 ],
+                "sensor_mode": [ -1, -1, -1, -1, 10, 10, 10, 10 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_2: LBMF-binning psl 2ev0, ev--, ev-, ev0, ev--, ev0, ev+ adrc_limit",
+                "frames": 8,
+                "ev_value": [ 0, 0, -2, -1, 0, -2, 0, 1 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 0, 0, 1, 0, 1, 0 ],
+                "sensor_mode": [ 10, 10, 10, 10, 10, 10, 10, 10 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1, -1 ],
+                "adjust_adrc": true
+            },
+            {"Description": "V_3: normalbinning zsl+psl 4ev0, ev-, ev--",
+                "frames": 6,
+                "ev_value": [ 0, 0, 0, 0, -1, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0 ],
+                "sensor_mode": [ -1, -1, -1, -1, 0, 0 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_4: normalbinning psl 4ev0, ev-, ev--",
+                "frames": 6,
+                "ev_value": [ 0, 0, 0, 0, -1, -2 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0 ],
+                "sensor_mode": [ 0, 0, 0, 0, 0, 0 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_5: ISZ_QUAD 2ev0, ev--, ev-, ev0, ev--, ev0 adrc_limit",
+                "frames": 7,
+                "ev_value": [ 0, 0, -2, -1, 0, -2, 0 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 0, 0, 1, 0, 1 ],
+                "sensor_mode": [ 15, 15, 15, 15, 15, 15, 15 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1 ],
+                "adjust_adrc": true
+            },
+            {
+                "Description": "V_6: DXG Combine zsl+psl 4ev0, ev--, ev0, ev--",
+                "frames": 7,
+                "ev_value": [ 0, 0, 0, 0, -2, 0, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 1, 0 ],
+                "sensor_mode": [ -1, -1, -1, -1, 2, 2, 2 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_7: DXG Combine psl ev--, ev0, ev--, ev0, 2ev0",
+                "frames": 6,
+                "ev_value": [ -2, 0, -2, 0, 0, 0 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 0, 1, 0, 1, 1, 1 ],
+                "sensor_mode": [ 2, 2, 2, 2, 2, 2 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_8: Lofic zsl 4ev0, 4ev-",
+                "frames": 8,
+                "ev_value": [ 0, -3, 0, -3, 0, -3, 0, -3 ],
+                "capture_mode": [ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "adrc_on": [ 1, 1, 1, 1, 1, 1, 1, 1 ],
+                "sensor_mode": [ 17, 17, 17, 17, 17, 17, 17, 17 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_9: ISZquad zsl+psl 4ev0, ev--, ev-, ev--",
+                "frames": 7,
+                "ev_value": [ 0, 0, 0, 0, -2, -1, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0, 0 ],
+                "sensor_mode": [ 15, 15, 15, 15, 15, 15, 15 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_10: iszquad psl ev--, ev-, ev0, ev--, ev0, 2ev0",
+                "frames": 7,
+                "ev_value": [ -2, -1, 0, -2, 0, 0, 0 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 0, 0, 1, 0, 1, 1, 1 ],
+                "sensor_mode": [ 15, 15, 15, 15, 15, 15, 15 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1 ],
+                "adjust_adrc": true
+            },
+            {
+                "Description": "V_11: iszquad zsl+psl 4ev0, ev-, ev-- ",
+                "frames": 6,
+                "ev_value": [ 0, 0, 0, 0, -1, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0 ],
+                "sensor_mode": [ -1, -1, -1, -1, 15, 15 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_12: iszquad psl  4ev0, ev-, ev--",
+                "frames": 6,
+                "ev_value": [ 0, 0, 0, 0, -1, -2 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0 ],
+                "sensor_mode": [ 15, 15, 15, 15, 15, 15 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_13: preview zsl+psl 4ev0, ev--, ev-, ev--",
+                "frames": 7,
+                "ev_value": [ 0, 0, 0, 0, -2, -1, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0, 0 ],
+                "sensor_mode": [ -1, -1, -1, -1, -1, -1, -1 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1 ],
+                "enable_slave": true,
+                "slave_evlist_index": 0
+            },
+            {
+                "Description": "V_14: binning zsl+psl 4ev0, ev-, ev--, ev+ ev--",
+                "frames": 8,
+                "ev_value": [ 0, 0, 0, 0, -1, -2, 1, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0, 0, 0 ],
+                "sensor_mode": [ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_15: binning psl ev--, ev-, ev0, ev--, ev0, ev+, 2ev0 ",
+                "frames": 8,
+                "ev_value": [ -2, -1, 0, -2, 0, 1, 0, 0 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 0, 0, 1, 0, 1, 0, 1, 1 ],
+                "sensor_mode": [ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1, -1 ],
+                "adjust_adrc": true
+            },
+            {
+                "Description": "V_16: DXG Combine zsl+psl 4ev0, ev--, ev0, ev--",
+                "frames": 6,
+                "ev_value": [ 0, 0, 0, 0, -2, 0 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 1 ],
+                "sensor_mode": [ -1, -1, -1, -1, 2, 2 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_17: DXG Combine psl 2ev0, ev--, ev0, ev--, ev0",
+                "frames": 6,
+                "ev_value": [ 0, 0, -2, 0, 0, -2 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 0, 1, 1, 0 ],
+                "sensor_mode": [ 2, 2, 2, 2, 2, 2 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_18: normalbinning zsl+psl 4ev0, ev-, ev--, ev+, ev-- ",
+                "frames": 8,
+                "ev_value": [ 0, 0, 0, 0, -1, -2, 1, -2 ],
+                "capture_mode": [ 0, 0, 0, 0, 1, 1, 1, 1 ],
+                "adrc_on": [ 1, 1, 1, 1, 0, 0, 0, 0 ],
+                "sensor_mode": [ -1, -1, -1, -1, 0, 0, 0, 0 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1, -1 ]
+            },
+            {
+                "Description": "V_19: norlambinning psl ev--, ev-, ev0, ev--, ev0, ev+, 2ev0 adrc_limit",
+                "frames": 8,
+                "ev_value": [ -2, -1, 0, -2, 0, 1, 0, 0 ],
+                "capture_mode": [ 1, 1, 1, 1, 1, 1, 1, 1 ],
+                "adrc_on": [ 0, 0, 1, 0, 1, 0, 1, 1 ],
+                "sensor_mode": [ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "ois_sync":[ 0, 0, 0, 0, 0, 0, 0, 0 ],
+                "motion_exp_type": [ -1, -1, -1, -1, -1, -1, -1, -1 ],
+                "adjust_adrc": true
+            }
+
+        ],
+        "SLAVE_LIST": [
+            {
+                "Description": "V_0: anchor , ev- , ev--",
+                "frames": 3,
+                "ev_value": [ 2, -1, -2 ],
+                "capture_mode": [ 0, 1, 1 ],
+                "adrc_on": [ 1, 0, 0 ],
+                "sensor_mode": [ -1, -1, -1 ],
+                "motion_exp_type": [ -1, -1, -1 ]
+            }
+        ]
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+}
