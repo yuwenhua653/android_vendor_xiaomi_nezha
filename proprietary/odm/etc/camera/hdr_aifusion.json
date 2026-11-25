@@ -1,0 +1,11 @@
+{
+    "aifusion_config": {
+        "openAiFusion": 0,
+        "thresh":0.95,
+        "skip_aifuison_thres":0.05,
+        "erode_size":5,
+        "model_name": "AIfusion.minn",
+        "input_channel": 11,
+        "nn_patchsize": 576
+    } 
+}

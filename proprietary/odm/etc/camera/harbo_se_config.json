@@ -1,0 +1,654 @@
+{
+    "version": "algo_v2.1.6__p1_20251127",
+    "debug": {
+        "dump": 0,
+        "print": 0,
+        "dump_dir": "/data/vendor/camera/harbo/",
+        "log_level": 4
+    },
+    "start_params": {
+        "model":{
+            "0":{
+                "name": "WIDE_QUAD_4F",
+                "algo_type": [5],
+                "sensor_type": [1],
+                "sensor_mode": [4, 15],
+                "camera_mode": [-999],
+                "style_mode": [-999],
+                "real_zoom_ratio_low": 0,
+                "real_zoom_ratio_high": 999,
+                "input_frame_number_low": 2,
+                "input_frame_number_high": 99,
+                "motion": -999,
+                "concert": -999,
+                "rawsdsr": -999,
+                "lux_index_low":0,
+                "lux_index_high":999,
+                "on_tripod": -999
+            },
+            "1":{
+                "name": "TELE_FULLSIZE_QUAD_4F",
+                "algo_type": [5],
+                "sensor_type": [3, 4],
+                "sensor_mode": [4],
+                "camera_mode": [-999],
+                "style_mode": [-999],
+                "real_zoom_ratio_low": 0,
+                "real_zoom_ratio_high": 999,
+                "input_frame_number_low": 2,
+                "input_frame_number_high": 99,
+                "motion": -999,
+                "concert": -999,
+                "rawsdsr": 0,
+                "lux_index_low":0,
+                "lux_index_high":999,
+                "on_tripod": -999
+            },
+            "2":{
+                "name": "TELE_ISZ_QUAD_8F",
+                "algo_type": [5],
+                "sensor_type": [3, 4],
+                "sensor_mode": [15],
+                "camera_mode": [-999],
+                "style_mode": [-999],
+                "real_zoom_ratio_low": 0,
+                "real_zoom_ratio_high": 999,
+                "input_frame_number_low": 2,
+                "input_frame_number_high": 99,
+                "motion": -999,
+                "concert": -999,
+                "rawsdsr": -999,
+                "lux_index_low":0,
+                "lux_index_high":999,
+                "on_tripod": -999
+            },
+            "3":{
+                "name": "WIDE_QUAD_1F",
+                "algo_type": [5],
+                "sensor_type": [1],
+                "sensor_mode": [4, 15],
+                "camera_mode": [-999],
+                "style_mode": [-999],
+                "real_zoom_ratio_low": 0,
+                "real_zoom_ratio_high": 999,
+                "input_frame_number_low": 1,
+                "input_frame_number_high": 2,
+                "motion": -999,
+                "concert": -999,
+                "rawsdsr": -999,
+                "lux_index_low":0,
+                "lux_index_high":999,
+                "on_tripod": -999
+            },
+            "4":{
+                "name": "TELE_QUAD_1F",
+                "algo_type": [5],
+                "sensor_type": [3, 4],
+                "sensor_mode": [4, 15],
+                "camera_mode": [-999],
+                "style_mode": [-999],
+                "real_zoom_ratio_low": 0,
+                "real_zoom_ratio_high": 999,
+                "input_frame_number_low": 1,
+                "input_frame_number_high": 2,
+                "motion": -999,
+                "concert": -999,
+                "rawsdsr": -999,
+                "lux_index_low":0,
+                "lux_index_high":999,
+                "on_tripod": -999
+            },
+            "5":{
+                "name": "TELE_FULLSIZE_QUAD_4F_CONCERT",
+                "algo_type": [5],
+                "sensor_type": [3, 4],
+                "sensor_mode": [4],
+                "camera_mode": [-999],
+                "style_mode": [-999],
+                "real_zoom_ratio_low": 0,
+                "real_zoom_ratio_high": 999,
+                "input_frame_number_low": 2,
+                "input_frame_number_high": 99,
+                "motion": -999,
+                "concert": -999,
+                "rawsdsr": 0,
+                "lux_index_low":0,
+                "lux_index_high":999,
+                "on_tripod": -999
+            },
+            "6":{
+                "name": "TELE_ISZ_QUAD_8F_CONCERT",
+                "algo_type": [5],
+                "sensor_type": [3, 4],
+                "sensor_mode": [15],
+                "camera_mode": [-999],
+                "style_mode": [-999],
+                "real_zoom_ratio_low": 0,
+                "real_zoom_ratio_high": 999,
+                "input_frame_number_low": 2,
+                "input_frame_number_high": 99,
+                "motion": -999,
+                "concert": -999,
+                "rawsdsr": -999,
+                "lux_index_low":0,
+                "lux_index_high":999,
+                "on_tripod": -999
+            }
+        }
+    },
+    "supported_sensor":{
+        "supported_camera_mode": [-999],
+        "supported_style_mode": [-999],
+        "supported_sensor_type": [1, 3, 4],
+        "supported_sensor_mode_binning": [],
+        "supported_sensor_mode_quad": [4, 15]
+    },
+    "pre_crop":{
+
+    },
+	"anchor_pick": {
+        "open_eye_weight": 0.8,
+        "close_eye_weight": 0.2,
+        "ambiguity_weight": 1.0,
+        "capture_time_weight": 1.0
+    },
+    "WIDE_QUAD_4F": {
+        "model":{
+            "path": "/odm/etc/camera/harbo_se_p1_wide_quad_4frame.minn",
+            "version": "v2026.0104",
+            "frame_num": [4,3,2,1],
+            "bayer_pattern": 2,
+            "upscale_ratio": 1,
+            "pre_process": 1
+        },
+        "frame_consistency": {
+            "luma_threshold": [0.5, 0.2],
+            "sensor_gain_threshold": [99, 1]
+        },
+        "noise_params": {
+            "interp_type": 1,
+            "iso_list": [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 1000, 1200, 1400, 1600, 2000, 2400, 2800, 3000],
+            "shot": [0.0001303101112878314, 0.00022097013576903755, 0.00031602506467425076, 0.00045425036079141807, 0.0005983148966134644, 0.00074824568464679, 0.0008859291520934937, 0.001034997405037401, 0.0012747227211660126, 0.0015362953087901575, 0.0016649931273053026, 0.0018585660407578078, 0.0022475426964251905, 0.0026089484461833913, 0.0029692211002793224, 0.0032128241522595747, 0.0038398138811831114, 0.00439776346475932, 0.0049973516190680994, 0.005270252711230899],
+            "gauss": [4.7353336e-07, 6.399618e-07, 7.8121997e-07, 1.0049697e-06, 1.3249119e-06, 1.6553706e-06, 2.00708e-06, 2.3940734e-06, 3.2331445e-06, 4.229647e-06, 5.34152e-06, 6.426721e-06, 9.054963e-06, 1.2069547e-05, 1.5684049e-05, 1.9319294e-05, 2.7642136e-05, 3.6832866e-05, 4.7974296e-05, 5.2982676e-05]
+        },
+        "align": 1,
+        "align_motion": 1,
+        "sharpen": 0.4,
+        "guide_noise": 1,
+        "denoise": 1,
+        "correct_local_denoise": 1,
+        "correct_local_sharpen": 1,
+        "correct_local_guide_noise": 1,
+        "local": {
+            "0": {
+                "adrc_low": 1,
+                "adrc_high": 2,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 100,
+                    "denoise": 1,
+                    "sharpen": 0.3,
+                    "sharpen_portrait": 0.4,
+                    "guide_noise": 0.98
+                },
+		        "1": {
+                    "iso_low": 100,
+                    "iso_high": 800,
+                    "denoise": 1,
+                    "sharpen": 0.3,
+                    "sharpen_portrait": 0.4,
+                    "guide_noise": 0.9
+                },
+                "2": {
+                    "iso_low": 800,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.3,
+                    "sharpen_portrait": 0.4,
+                    "guide_noise": 0.88
+                }
+            },
+            "1": {
+                "adrc_low": 2,
+                "adrc_high": 99,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 100,
+                    "denoise": 1,
+                    "sharpen": 0.3,
+                    "sharpen_portrait": 0.4,
+                    "guide_noise": 0.95
+                },
+                "1": {
+                    "iso_low": 100,
+                    "iso_high": 800,
+                    "denoise": 1,
+                    "sharpen": 0.3,
+                    "sharpen_portrait": 0.4,
+                    "guide_noise": 0.90
+                },
+                "2": {
+                    "iso_low": 800,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.3,
+                    "sharpen_portrait": 0.4,
+                    "guide_noise": 0.90
+                }
+            }    
+        }
+    },
+    "TELE_FULLSIZE_QUAD_4F": {
+        "model": {
+            "path": "/odm/etc/camera/harbo_se_p1_tele_fullsize_quad_4frame.minn",
+            "version": "v2025.1023",
+            "frame_num": [4,3,2,1],
+            "bayer_pattern": 2,
+            "upscale_ratio": 1
+        },
+        "frame_consistency": {
+            "luma_threshold": [0.5, 0.2],
+            "sensor_gain_threshold": [10, 1]
+        },
+        "noise_params": {
+            "interp_type": 1,
+            "iso_list": [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 1000, 1200, 1400, 1600, 2000, 2400, 2800, 3200],
+			"shot":[4.0237499318473695e-05, 8.051319509482907e-05, 0.0001208448304082334, 0.00016725733969499097, 0.0002102525585141481, 0.00025275665189547676, 0.000295076497892803, 0.00033590107286739804, 0.000420974149270484, 0.0005035229913853964, 0.0005842991614402121, 0.00066632263259729, 0.0008265328890770136, 0.0009887855325737109, 0.0011482266450777588, 0.0013088287581806699, 0.0016161357793811207, 0.001912496936325385, 0.00220373681757707, 0.002493146361053406],
+			"gauss": [3.3991310348078597e-07, 5.175406808932733e-07, 7.790271897150688e-07, 3.4899517687700207e-07, 3.9478646653046073e-07, 4.4123162441546956e-07, 4.920158335238167e-07, 5.50295702372195e-07, 6.891147126587166e-07, 8.549282555994477e-07, 1.0495076897744538e-06, 1.2645060800878553e-06, 1.7967497596011108e-06, 2.4450152119348585e-06, 3.2009105924186473e-06, 4.057197568087684e-06, 6.1632178542938996e-06, 8.75195491812031e-06, 1.1962902750454697e-05, 1.5697209921036783e-05]
+        },
+        "align": 1,
+        "align_motion": 1,
+        "sharpen": 0.0,
+        "guide_noise": 1,
+        "denoise": 1,
+        "correct_local_denoise": 1,
+        "correct_local_sharpen": 1,
+        "correct_local_guide_noise": 1,
+        "local": {
+            "0": {
+                "adrc_low": 1,
+                "adrc_high": 2,
+                "0": {
+                    "iso_low": 300,
+                    "iso_high": 350,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.94
+                },
+                "1": {
+                    "iso_low": 350,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.9
+                }
+            },
+            "1": {
+                "adrc_low": 2,
+                "adrc_high": 99,
+                "0": {
+                    "iso_low": 150,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.88
+                }
+            }
+        }
+    },
+    "TELE_FULLSIZE_QUAD_4F_CONCERT": {
+        "model": {
+            "path": "/odm/etc/camera/harbo_se_p1_tele_fullsize_quad_4frame_concert.minn",
+            "version": "v2025.1202",
+            "frame_num": [4,3,2,1],
+            "bayer_pattern": 2,
+            "upscale_ratio": 1
+        },
+        "frame_consistency": {
+            "luma_threshold": [0.5, 0.2],
+            "sensor_gain_threshold": [10, 1]
+        },
+        "noise_params": {
+            "interp_type": 1,
+            "iso_list": [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 1000, 1200, 1400, 1600, 2000, 2400, 2800, 3200],
+			"shot":[4.0237499318473695e-05, 8.051319509482907e-05, 0.0001208448304082334, 0.00016725733969499097, 0.0002102525585141481, 0.00025275665189547676, 0.000295076497892803, 0.00033590107286739804, 0.000420974149270484, 0.0005035229913853964, 0.0005842991614402121, 0.00066632263259729, 0.0008265328890770136, 0.0009887855325737109, 0.0011482266450777588, 0.0013088287581806699, 0.0016161357793811207, 0.001912496936325385, 0.00220373681757707, 0.002493146361053406],
+			"gauss": [3.3991310348078597e-07, 5.175406808932733e-07, 7.790271897150688e-07, 3.4899517687700207e-07, 3.9478646653046073e-07, 4.4123162441546956e-07, 4.920158335238167e-07, 5.50295702372195e-07, 6.891147126587166e-07, 8.549282555994477e-07, 1.0495076897744538e-06, 1.2645060800878553e-06, 1.7967497596011108e-06, 2.4450152119348585e-06, 3.2009105924186473e-06, 4.057197568087684e-06, 6.1632178542938996e-06, 8.75195491812031e-06, 1.1962902750454697e-05, 1.5697209921036783e-05]
+        },
+        "align": 1,
+        "align_motion": 1,
+        "sharpen": 0.0,
+        "guide_noise": 1,
+        "denoise": 1,
+        "correct_local_denoise": 1,
+        "correct_local_sharpen": 1,
+        "correct_local_guide_noise": 1,
+        "local": {
+            "0": {
+                "adrc_low": 1,
+                "adrc_high": 2,
+                "0": {
+                    "iso_low": 300,
+                    "iso_high": 350,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 1.0
+                },
+                "1": {
+                    "iso_low": 350,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 1.0
+                }
+            },
+            "1": {
+                "adrc_low": 2,
+                "adrc_high": 3.5,
+                "0": {
+                    "iso_low": 150,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 0.95
+                }
+            },
+            "2": {
+                "adrc_low": 3.5,
+                "adrc_high": 99,
+                "0": {
+                    "iso_low": 150,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 0.9
+                }
+            }
+        }
+    },
+    "TELE_ISZ_QUAD_8F": {
+        "model": {
+            "path": "/odm/etc/camera/harbo_se_p1_tele_isz_quad_8frame.minn",
+            "version": "v2025.922",
+            "frame_num": [8,7,6,5,4,3,2,1],
+            "bayer_pattern": 2,
+            "upscale_ratio": 1
+        },
+        "frame_consistency": {
+            "luma_threshold": [0.5, 0.2],
+            "sensor_gain_threshold": [99, 1]
+        },
+        "noise_params": {
+            "interp_type": 1,
+            "iso_list": [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 1000, 1200, 1400, 1600, 2000, 2400, 2800, 3200],
+			"shot":[4.0237499318473695e-05, 8.051319509482907e-05, 0.0001208448304082334, 0.00016725733969499097, 0.0002102525585141481, 0.00025275665189547676, 0.000295076497892803, 0.00033590107286739804, 0.000420974149270484, 0.0005035229913853964, 0.0005842991614402121, 0.00066632263259729, 0.0008265328890770136, 0.0009887855325737109, 0.0011482266450777588, 0.0013088287581806699, 0.0016161357793811207, 0.001912496936325385, 0.00220373681757707, 0.002493146361053406],
+			"gauss": [3.3991310348078597e-07, 5.175406808932733e-07, 7.790271897150688e-07, 3.4899517687700207e-07, 3.9478646653046073e-07, 4.4123162441546956e-07, 4.920158335238167e-07, 5.50295702372195e-07, 6.891147126587166e-07, 8.549282555994477e-07, 1.0495076897744538e-06, 1.2645060800878553e-06, 1.7967497596011108e-06, 2.4450152119348585e-06, 3.2009105924186473e-06, 4.057197568087684e-06, 6.1632178542938996e-06, 8.75195491812031e-06, 1.1962902750454697e-05, 1.5697209921036783e-05]
+        },
+        "align": 1,
+        "align_motion": 1,
+        "sharpen": 0.0,
+        "guide_noise": 1,
+        "denoise": 1,
+        "correct_local_denoise": 0,
+        "correct_local_sharpen": 0,
+        "correct_local_guide_noise": 1,
+		"local": {
+            "0": {
+                "adrc_low": 1,
+                "adrc_high": 2.5,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 1.0
+                }
+            },
+            "1": {
+                "adrc_low": 2.5,
+                "adrc_high": 3.1,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 2000,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 1.0
+                },
+                "1": {
+                    "iso_low": 2000,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.95
+                }
+            },
+            "2": {
+                "adrc_low": 3.1,
+                "adrc_high": 99,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.88
+                }
+            }
+        }
+    },
+    "TELE_ISZ_QUAD_8F_CONCERT": {
+        "model": {
+            "path": "/odm/etc/camera/harbo_se_p1_tele_isz_quad_8frame_concert.minn",
+            "version": "v2025.1204",
+            "frame_num": [8,7,6,5,4,3,2,1],
+            "bayer_pattern": 2,
+            "upscale_ratio": 1
+        },
+        "frame_consistency": {
+            "luma_threshold": [0.5, 0.2],
+            "sensor_gain_threshold": [99, 1]
+        },
+        "noise_params": {
+            "interp_type": 1,
+            "iso_list": [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 1000, 1200, 1400, 1600, 2000, 2400, 2800, 3200],
+			"shot":[4.0237499318473695e-05, 8.051319509482907e-05, 0.0001208448304082334, 0.00016725733969499097, 0.0002102525585141481, 0.00025275665189547676, 0.000295076497892803, 0.00033590107286739804, 0.000420974149270484, 0.0005035229913853964, 0.0005842991614402121, 0.00066632263259729, 0.0008265328890770136, 0.0009887855325737109, 0.0011482266450777588, 0.0013088287581806699, 0.0016161357793811207, 0.001912496936325385, 0.00220373681757707, 0.002493146361053406],
+			"gauss": [3.3991310348078597e-07, 5.175406808932733e-07, 7.790271897150688e-07, 3.4899517687700207e-07, 3.9478646653046073e-07, 4.4123162441546956e-07, 4.920158335238167e-07, 5.50295702372195e-07, 6.891147126587166e-07, 8.549282555994477e-07, 1.0495076897744538e-06, 1.2645060800878553e-06, 1.7967497596011108e-06, 2.4450152119348585e-06, 3.2009105924186473e-06, 4.057197568087684e-06, 6.1632178542938996e-06, 8.75195491812031e-06, 1.1962902750454697e-05, 1.5697209921036783e-05]
+        },
+        "align": 1,
+        "align_motion": 1,
+        "sharpen": 0.4,
+        "guide_noise": 1,
+        "denoise": 1,
+        "correct_local_denoise": 0,
+        "correct_local_sharpen": 1,
+        "correct_local_guide_noise": 1,
+		"local": {
+            "0": {
+                "adrc_low": 1,
+                "adrc_high": 2.5,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 1.0
+                }
+            },
+            "1": {
+                "adrc_low": 2.5,
+                "adrc_high": 3.1,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 2000,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 1.0
+                },
+                "1": {
+                    "iso_low": 2000,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 0.95
+                }
+            },
+            "2": {
+                "adrc_low": 3.1,
+                "adrc_high": 99,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.4,
+                    "guide_noise": 0.88
+                }
+            }
+        }
+    },
+    "WIDE_QUAD_1F": {
+        "model":{
+            "path": "/odm/etc/camera/harbo_se_p1_wide_quad_1frame.minn",
+            "version": "v2025.1105",
+            "frame_num": [1],
+            "bayer_pattern": 2,
+            "upscale_ratio": 1,
+            "pre_process": 1,
+            "input_unshuffle_ratio": 2
+        },
+        "frame_consistency": {
+            "luma_threshold": [0.5, 0.2],
+            "sensor_gain_threshold": [99, 1]
+        },
+        "noise_params": {
+            "interp_type": 1,
+            "iso_list": [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 1000, 1200, 1400, 1600, 2000, 2400, 2800, 3000],
+            "shot": [0.0001303101112878314, 0.00022097013576903755, 0.00031602506467425076, 0.00045425036079141807, 0.0005983148966134644, 0.00074824568464679, 0.0008859291520934937, 0.001034997405037401, 0.0012747227211660126, 0.0015362953087901575, 0.0016649931273053026, 0.0018585660407578078, 0.0022475426964251905, 0.0026089484461833913, 0.0029692211002793224, 0.0032128241522595747, 0.0038398138811831114, 0.00439776346475932, 0.0049973516190680994, 0.005270252711230899],
+            "gauss": [4.7353336e-07, 6.399618e-07, 7.8121997e-07, 1.0049697e-06, 1.3249119e-06, 1.6553706e-06, 2.00708e-06, 2.3940734e-06, 3.2331445e-06, 4.229647e-06, 5.34152e-06, 6.426721e-06, 9.054963e-06, 1.2069547e-05, 1.5684049e-05, 1.9319294e-05, 2.7642136e-05, 3.6832866e-05, 4.7974296e-05, 5.2982676e-05]
+        },
+        "align": 1,
+        "align_motion": 1,
+        "sharpen": 0.0,
+        "guide_noise": 1,
+        "denoise": 1,
+        "correct_local_denoise": 1,
+        "correct_local_sharpen": 1,
+        "correct_local_guide_noise": 1,
+        "local": {
+            "0": {
+                "adrc_low": 1,
+                "adrc_high": 2,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 300,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.9
+                },
+            "1": {
+                    "iso_low": 300,
+                    "iso_high": 350,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 1.0
+                },
+            "2": {
+                    "iso_low": 350,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.98
+                }
+            },
+            "1": {
+                "adrc_low": 2,
+                "adrc_high": 99,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 150,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 1.0
+                },
+                "1": {
+                    "iso_low": 150,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.98
+                }
+            }    
+        }
+    },
+    "TELE_QUAD_1F": {
+        "model": {
+            "path": "/odm/etc/camera/harbo_se_p1_tele_quad_1frame.minn",
+            "version": "v2025.1024",
+            "frame_num": [1],
+            "bayer_pattern": 2,
+            "upscale_ratio": 1,
+            "input_unshuffle_ratio": 2
+        },
+        "frame_consistency": {
+            "luma_threshold": [0.5, 0.2],
+            "sensor_gain_threshold": [99, 1]
+        },
+        "noise_params": {
+            "interp_type": 1,
+            "iso_list": [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 1000, 1200, 1400, 1600, 2000, 2400, 2800, 3200],
+			"shot":[4.0237499318473695e-05, 8.051319509482907e-05, 0.0001208448304082334, 0.00016725733969499097, 0.0002102525585141481, 0.00025275665189547676, 0.000295076497892803, 0.00033590107286739804, 0.000420974149270484, 0.0005035229913853964, 0.0005842991614402121, 0.00066632263259729, 0.0008265328890770136, 0.0009887855325737109, 0.0011482266450777588, 0.0013088287581806699, 0.0016161357793811207, 0.001912496936325385, 0.00220373681757707, 0.002493146361053406],
+			"gauss": [3.3991310348078597e-07, 5.175406808932733e-07, 7.790271897150688e-07, 3.4899517687700207e-07, 3.9478646653046073e-07, 4.4123162441546956e-07, 4.920158335238167e-07, 5.50295702372195e-07, 6.891147126587166e-07, 8.549282555994477e-07, 1.0495076897744538e-06, 1.2645060800878553e-06, 1.7967497596011108e-06, 2.4450152119348585e-06, 3.2009105924186473e-06, 4.057197568087684e-06, 6.1632178542938996e-06, 8.75195491812031e-06, 1.1962902750454697e-05, 1.5697209921036783e-05]
+        },
+        "align": 1,
+        "align_motion": 1,
+        "sharpen": 0.0,
+        "guide_noise": 1,
+        "denoise": 1,
+        "correct_local_denoise": 1,
+        "correct_local_sharpen": 1,
+        "correct_local_guide_noise": 1,
+        "local": {
+            "0": {
+                "adrc_low": 1,
+                "adrc_high": 2,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 300,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 1.0
+                },
+	       "1": {
+                    "iso_low": 300,
+                    "iso_high": 350,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 1.0
+                },
+            "2": {
+                    "iso_low": 350,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.98
+                }
+            },
+            "1": {
+                "adrc_low": 2,
+                "adrc_high": 99,
+                "0": {
+                    "iso_low": 50,
+                    "iso_high": 150,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 1.0
+                },
+                "1": {
+                    "iso_low": 150,
+                    "iso_high": 25600,
+                    "denoise": 1,
+                    "sharpen": 0.0,
+                    "guide_noise": 0.98
+                }
+            }    
+        }
+    }
+    
+}
