@@ -1,0 +1,142 @@
+{
+    "----title----":"原生拍照拍照",
+    "kParameterFlag_FaceLift": {
+        "enable":1.0,
+        "sliding":[0, 1.0],
+        "mapping":[0, 1.0],
+        "male":0.7,
+        "female":1.0,
+        "0_12":0.5,
+        "50_ADD":0.5
+    },  
+    "kParameterFlag_FacialRefine_EyeZoom": {
+        "enable":1.0,
+        "sliding":[0, 0.15,1.0],
+        "mapping":[0, 0.2,1.0],
+        "male":0.5,
+        "female":1.0,
+        "0_12":0.5,
+        "50_ADD":0.5
+    },
+    "kParameterFlag_MakeupEnhance":{
+        "enable":1.0,
+        "sliding":[0,1.0],
+        "mapping" :[0,1.0],
+        "male":1.0,
+        "female":1.0,
+        "use_envlight":1.0
+    },
+    "kParameterFlag_FaceRetouch":{
+        "enable":0.0,
+        "value":0.0,
+        "sliding":[0, 0.2,1.0],
+        "mapping":[0, 0.35,0.9]
+    },
+    "kParameterFlag_HeadNarrow": {
+        "enable":1.0,
+        "sliding":[0, 1.0],
+        "mapping":[0, 0.5],
+        "male":0.5,
+        "female":1.0,
+        "0_12":0.5,
+        "50_ADD":0.5
+    },
+    "kParameterFlag_FacialRefine_SkullEnhance": {
+        "enable":1.0,
+        "sliding":[0, 1.0],
+        "mapping":[0, 1.0]
+    },
+    "kParameterFlag_FacialRefine_Nose": {
+        "enable":1.0,
+        "sliding":[0.0,0.5, 1.0],
+        "mapping":[0.0,0.0,1.0]
+    },
+    "kParameterFlag_FacialRefine_HairLine": {
+        "enable":1.0,
+        "sliding":[0, 0.5, 1.0],
+        "mapping":[0.0, 0.5, 1.0]
+    },
+    "kParameterFlag_FacialRefine_NoseTip": {
+        "enable":0.0,
+        "sliding":[0.0, 1.0],
+        "mapping":[0.0, 1.0]
+    },
+    "kParameterFlag_FacialRefine_Temple": {
+        "enable":0.0,
+        "sliding":[0.0, 1.0],
+        "mapping":[0.0, 1.0]
+    },
+    "kParameterFlag_FacialRefine_CheekBone": {
+        "enable":0.0,
+        "sliding":[0.0, 1.0],
+        "mapping":[0.0, 1.0]
+    },
+    "kParameterFlag_FacialRefine_Jaw": {
+        "enable":0.0,
+        "sliding":[0, 0.5, 1.0],
+        "mapping":[0, 0.5, 0.8]
+    },
+    "kParameterFlag_FacialRefine_Chin": {
+        "enable":0.0,
+        "sliding":[0.0, 1.0],
+        "mapping":[0.0, 1.0]
+    },
+    "kParameterFlag_FacialRefine_MouthSize": {
+        "enable":0.0,
+        "sliding":[0, 0.5, 1.0],
+        "mapping":[0.05, 0.5, 0.8]
+    },
+    "kParameterFlag_MakeupFilterAlpha":{
+        "enable":0.0,
+        "sliding":[0, 1.0],
+        "mapping":[0, 1.0],
+        "male":1.0,
+        "female":1.0,
+        "0_12":0.3,
+        "50_ADD":0.3,
+        "use_envlight":1.0
+    },
+    "kParameterFlag_TeethWhiten":{
+        "enable":1.0,
+        "sliding":[0, 1.0],
+        "mapping":[0, 1.0]
+    },
+    "kParameterFlag_FaceStereoShadow":{
+        "enable":1.0,
+        "sliding":[0, 1.0],
+        "mapping":[0, 1.0],
+        "male":1.0,
+        "female":1.0,
+        "0_12":0.3,
+        "50_ADD":0.3,
+        "use_envlight":1.0
+    },
+    "kParameterFlag_BrightEye":{
+        "enable":1.0,
+        "male":0.5,
+        "female":1.0,
+        "sliding":[0.0, 1.0],
+        "mapping":[0.35, 0.35],
+        "0_12":1.0,
+        "50_ADD":1.0,
+        "use_envlight":1.0
+    },
+    "kParameterFlag_Makeup":{
+        "enable":0.0,
+        "sliding":[0, 1.0],
+        "mapping":[0, 1.0]
+    },
+    "env_light":{
+        "----title----":"普通",
+        "lux_array": [0, 110, 160, 320, 385, 400, 600, 999],
+        "face_shadow_perc":0.001,
+        "straight_line_slope":0.3,
+        "high_threshold":[60, 60, 85, 85, 60, 60, 60, 60],
+        "low_threshold":[30, 30, 35, 35, 30, 30, 30, 30],
+        "step":[0.04, 0.04, 0.02, 0.02, 0.04, 0.04, 0.04, 0.04],
+        "face_shadow_threshold":140,
+        "min_factor":0.3,
+        "max_factor":[1.0, 1.0, 1.0, 1.0, 1.0, 0.9, 0.75, 0.5]
+    },
+    "MakeupFilterResource":"protogenic"
+}

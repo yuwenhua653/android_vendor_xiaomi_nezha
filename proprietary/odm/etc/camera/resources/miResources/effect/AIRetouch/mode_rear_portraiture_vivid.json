@@ -1,0 +1,213 @@
+{
+  "Preview": {
+    "E2ESpotless": {
+      "Enable": false,
+      "DegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.4,
+        "ChildFactor": 0.3,
+        "YouthFactor": 1.0,
+        "MiddleFactor": 1.0,
+        "MiddleElderlyFactor": 1.0,
+        "ElderlyFactor": 0.3
+      }
+    }
+  },
+  "Capture": {
+    "E2ESpotless": {
+      "Enable": true,
+      "ProtectDimple": true,
+      "maxNevus": 3,
+      "bigNevusAreaThresh": 60,
+      "ProtectNevus": true,
+      "NevusConfThresh": 75,
+      "NevusAreaThresh1": 4,
+      "NevusAreaThresh2": 15,
+      "NevusDilateKernel": 1,
+      "NevusBlurKernel": 3,
+      "protectNevusPreProc": true,
+      "protectNevusTh1": 250,
+      "protectNevusTh2": 250,
+      "protectNevusScale": 4,
+      "removeNevusDilateKernel": 7,
+      "removeNevusDilateIter": 3,
+      "removeNevusBlurKernel": 7,
+      "ProtectBackground": true,
+      "DegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.5,
+        "ChildFactor": 0.5,
+        "YouthFactor": 1.0,
+        "MiddleFactor": 1.0,
+        "MiddleElderlyFactor": 1.0,
+        "ElderlyFactor": 0.5,
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.8,
+          1.0
+        ]
+      }
+    },
+    "SkinUnify": {
+      "Enable": true,
+      "BindiProtect": true,
+      "FaceMaskThresh": 120,
+      "DiffThresh1": 0.3,
+      "DiffThresh2": 0.45,
+      "BandiCompressRadio": 0.8,
+      "BandiExpandRadio": 2.0,
+      "BindiAreaThresh": 40,
+      "BindiAreaRatio": 0.3,
+      "BindiWHRatio": 1.7,
+      "DegreeParam": {
+        "FemaleFactor": 0.6,
+        "MaleFactor": 0.3,
+        "ChildFactor": 0.3,
+        "YouthFactor": 1,
+        "MiddleFactor": 1,
+        "MiddleElderlyFactor": 1,
+        "ElderlyFactor": 0.3,
+        "NonlinearUIData": [
+          0.0,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "E2EWrinkle": {
+      "Enable": true,
+      "DarkCircleDegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.7,
+        "ChildFactor": 0.3,
+        "YouthFactor": 1.0,
+        "MiddleFactor": 1.0,
+        "MiddleElderlyFactor": 1.0,
+        "ElderlyFactor": 0.3,
+        "DegreeFactor": 1.0,
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.7,
+          1.0
+        ]
+      },
+      "EyeLineDegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.6,
+        "ChildFactor": 0.3,
+        "YouthFactor": 1.0,
+        "MiddleFactor": 1.0,
+        "MiddleElderlyFactor": 1.0,
+        "ElderlyFactor": 0.3,
+        "DegreeFactor": 1.0,
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.6,
+          1.0
+        ]
+      },
+      "ForeHeadDegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.6,
+        "ChildFactor": 0.3,
+        "YouthFactor": 1.0,
+        "MiddleFactor": 1.0,
+        "MiddleElderlyFactor": 1.0,
+        "ElderlyFactor": 0.3,
+        "DegreeFactor": 1.0,
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.6,
+          1.0
+        ]
+      },
+      "LegalDegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.0,
+        "ChildFactor": 0.3,
+        "YouthFactor": 1.0,
+        "MiddleFactor": 1.0,
+        "MiddleElderlyFactor": 1.0,
+        "ElderlyFactor": 0.3,
+        "DegreeFactor": 1.0,
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.5,
+          0.7
+        ]
+      }
+    },
+    "E2ENeckLine": {
+      "Enable": true,
+      "NeckLineDegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.5,
+        "ChildFactor": 0.3,
+        "YouthFactor": 1.0,
+        "MiddleFactor": 1.0,
+        "MiddleElderlyFactor": 1.0,
+        "ElderlyFactor": 0.3,
+        "DegreeFactor": 1.0,
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "Eyebrow": {
+      "Enable": false
+    },
+    "OilFree": {
+      "Enable": true,
+      "DegreeParam": {
+        "OilFreeFator": {
+          "OilArea": 0.7,
+          "HighLightArea": 0.3
+        }
+      },
+      "luxIndxTresh1": 300,
+      "luxIndxTresh2": 350
+    },
+    "E2EEyesBeauty": {
+      "Enable": true,
+      "degreeFactor": 1.0
+    },
+    "GainMap": {
+      "Enable": true
+    }
+  }
+}

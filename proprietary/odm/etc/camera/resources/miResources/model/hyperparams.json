@@ -1,0 +1,73 @@
+{
+  "QnnType": "qnn2.33",
+  "E2EPreview": {
+    "model_name": "Preview_multi_v4.14.1.minn",
+    "inputs_quant_scale": [ 1.4806845683779102e-05 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 1.4607905541197397e-05 ],
+    "outputs_quant_offset": [ 0 ]
+  },
+  "E2ESpotless": {
+    "model_name": "spotless_1.0.2.minn",
+    "inputs_quant_scale": [ 0.0017546407179906964 ],
+    "inputs_quant_offset": [ -6625 ],
+    "outputs_quant_scale": [ 0.0017546570161357522, 1.5259021896696422e-05 ],
+    "outputs_quant_offset": [ -6626, 0 ]
+  },
+  "E2EWrinkle": {
+    "model_name": "WrinkleNet16_v19.8.1.acc.v4.minn",
+    "inputs_quant_scale": [ 0.003913909196853638 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 1.913997948577162e-06, 8.704007340394324e-06 ],
+    "outputs_quant_offset": [ -7012, -13934 ]
+  },
+  "E2ENeckLine": {
+    "model_name": "NeckLine_v21.14.minn",
+    "inputs_quant_scale": [ 1.5229219570755959e-05 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 1.5229219570755959e-05 ],
+    "outputs_quant_offset": [ 0 ]
+  },
+  "SkinUnify": {
+    "model_name": "skinUnify_unetcc_v7.minn",
+    "inputs_quant_scale": [ 1.5214288396236952e-05 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 1.8065988115267828e-05 ],
+    "outputs_quant_offset": [ -971 ]
+  },
+  "removeNevus": {
+    "model_name": "removeNevus_1.5.6.8.minn",
+    "inputs_quant_scale": [ 0.0015703510725870728, 1.5229219570755959e-05 ],
+    "inputs_quant_offset": [ -26214, 0 ],
+    "outputs_quant_scale": [ 0.00013324613973964006 ],
+    "outputs_quant_offset": [ -31382 ]
+  },
+  "OilFree": {
+    "model_name": "oilFree_model_v5.minn",
+    "inputs_quant_scale": [ 1.5229219570755959e-05 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 1.7126581951742992e-05 ],
+    "outputs_quant_offset": [ -3446 ]
+  },
+  "SkinTuner": {
+    "model_name": "skinTuner_1.1.1.minn",
+    "inputs_quant_scale": [ 1.5229219570755959e-05 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 1.726302070892416e-05 ],
+    "outputs_quant_offset": [ -2911 ]
+  },
+  "lipLines": {
+    "model_name": "lipLines_0.1.0.minn",
+    "inputs_quant_scale": [ 0.000015229219570755959 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 0.00001297082781093195 ],
+    "outputs_quant_offset": [ -34177 ]
+  },
+  "eyesBeauty": {
+    "model_name": "RemovePupilRed_v1.8.minn",
+    "inputs_quant_scale": [ 1.5229219570755959e-05 ],
+    "inputs_quant_offset": [ 0 ],
+    "outputs_quant_scale": [ 1.5293422620743513e-05 ],
+    "outputs_quant_offset": [ -62901 ]
+  }
+}

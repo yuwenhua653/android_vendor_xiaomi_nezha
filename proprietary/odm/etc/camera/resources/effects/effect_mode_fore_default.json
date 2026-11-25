@@ -1,0 +1,10 @@
+{
+    "Preview": {
+        "miAlgo": "effect/effect_mode_native.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_texture_capture_preview.json"
+    },
+    "Capture": {
+        "miAlgo": "effect/effect_mode_native.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_texture_capture_capture.json"
+    }
+}

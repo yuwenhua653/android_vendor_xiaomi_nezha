@@ -1,0 +1,13 @@
+{
+  "Preview": {
+    "FaceStereo": {
+      "Enable": true
+    }
+  },
+  "Capture": {
+    "FaceStereo": {
+      "Enable": true
+    }
+  }
+
+}

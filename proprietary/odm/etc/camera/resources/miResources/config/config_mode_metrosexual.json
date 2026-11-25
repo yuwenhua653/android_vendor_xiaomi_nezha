@@ -1,0 +1,27 @@
+{
+  "Preview": {
+    "GL_Launch": false,
+    "E2E_Launch": {
+      "aiSpotlessEnable": true,
+      "aiSpotlessAccType": 1
+    }
+  },
+  "Capture": {
+    "GL_Launch": false,
+    "E2E_Launch": {
+      "aiSpotlessEnable": true,
+      "aiSkinUnifyEnable": true,
+      "aiWrinkleEnable": true,
+      "aiNeckLineEnable": true,
+      "aiOilFreeEnable": true,
+      "aiSkinTunerEnable": true,
+      "aiLipLinesEnable": false,
+      "aiSpotlessAccType": 1,
+      "aiSkinUnifyAccType": 1,
+      "aiWrinkleAccType": 1,
+      "aiOilFreeAccType": 1,
+      "aiSkinTunerAccType": 1,
+      "aiLipLinesAccType": 1
+    }
+  }
+}

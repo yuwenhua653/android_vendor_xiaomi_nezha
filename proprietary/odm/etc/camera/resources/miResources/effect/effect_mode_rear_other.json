@@ -1,0 +1,8 @@
+{
+  "AIRetouch": {
+    "ConfigurePath": "AIRetouch/mode_rear_other.json"
+  },
+  "FaceRetouch": {
+    "ConfigurePath": "FaceRetouch/mode_rear_other.json"
+  }
+}

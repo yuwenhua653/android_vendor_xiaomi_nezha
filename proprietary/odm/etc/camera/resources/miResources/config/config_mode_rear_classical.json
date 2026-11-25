@@ -1,0 +1,25 @@
+{
+  "Preview": {
+    "GL_Launch": false,
+    "E2E_Launch": {
+      "aiSpotlessEnable": false,
+      "aiSpotlessAccType": 1
+    }
+  },
+  "Capture": {
+    "GL_Launch": false,
+    "E2E_Launch": {
+      "aiSpotlessEnable": true,
+      "aiSkinUnifyEnable": false,
+      "aiWrinkleEnable": true,
+      "aiNeckLineEnable": true,
+      "aiOilFreeEnable": true,
+      "aiEyesBeautyEnable": true,
+      "aiSpotlessAccType": 1,
+      "aiSkinUnifyAccType": 1,
+      "aiWrinkleAccType": 1,
+      "aiOilFreeAccType": 1,
+      "aiEyesBeautyAccType": 1
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "Preview": {
+        "UIMode": 1,
+        "miAlgo": "config/config_mode_rear_other.json",
+        "fuAlgo": "",
+        "fuFace": ""
+    },
+    "Capture": {
+        "UIMode": 1,
+        "miAlgo": "config/config_mode_rear_other.json",
+        "fuAlgo": "",
+        "fuFace": "/fuResources/model/ai_camera_beauty_processor/back_camera_default_capture_project_no_skin_seg.bundle"
+    }
+}

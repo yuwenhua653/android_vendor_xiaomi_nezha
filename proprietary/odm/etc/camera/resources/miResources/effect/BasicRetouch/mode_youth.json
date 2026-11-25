@@ -1,0 +1,70 @@
+{
+  "Preview": {
+    "BrightEye": {
+      "Enable": false,
+      "value": 0.30,
+      "DegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.5,
+        "ChildFactor": 1.0,
+        "YouthFactor": 1.0,
+        "ElderlyFactor": 1.0,
+        "OlderFactor": 1.0
+      }
+    },
+    "WhitenTeeth": {
+      "Enable": false,
+      "LutPath": "model/texture/WhitenTeeth-64.bin",
+      "DegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 1.0,
+        "ChildFactor": 1.0,
+        "YouthFactor": 1.0,
+        "ElderlyFactor": 1.0,
+        "OlderFactor": 1.0,
+        "NonlinearUIData": [
+          0.0,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "Capture": {
+    "BrightEye": {
+      "Enable": false,
+      "value": 0.35,
+      "DegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 0.5,
+        "ChildFactor": 1.0,
+        "YouthFactor": 1.0,
+        "ElderlyFactor": 1.0,
+        "OlderFactor": 1.0
+      }
+    },
+    "WhitenTeeth": {
+      "Enable": false,
+      "LutPath": "model/texture/WhitenTeeth-64.bin",
+      "DegreeParam": {
+        "FemaleFactor": 1.0,
+        "MaleFactor": 1.0,
+        "ChildFactor": 1.0,
+        "YouthFactor": 1.0,
+        "ElderlyFactor": 1.0,
+        "OlderFactor": 1.0,
+        "NonlinearUIData": [
+          0.0,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  }
+}

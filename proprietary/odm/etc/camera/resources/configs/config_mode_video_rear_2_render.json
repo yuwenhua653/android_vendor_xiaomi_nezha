@@ -1,0 +1,14 @@
+{
+    "Preview": {
+        "UIMode": 1,
+        "miAlgo": "",
+        "fuAlgo": "/fuResources/graphics/camera_beauty_video_rear.bundle",
+        "fuFace": ""
+    },
+    "Capture": {
+        "UIMode": 0,
+        "miAlgo": "",
+        "fuAlgo": "",
+        "fuFace": ""
+    }
+}

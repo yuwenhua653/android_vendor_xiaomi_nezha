@@ -1,0 +1,14 @@
+{
+    "Preview": {
+        "UIMode": 1,
+        "miAlgo": "",
+        "fuAlgo": "",
+        "fuFace": ""
+    },
+    "Capture": {
+        "UIMode": 1,
+        "miAlgo": "",
+        "fuAlgo": "/fuResources/graphics/camera_beauty_reshape.bundle",
+        "fuFace": ""
+    }
+}

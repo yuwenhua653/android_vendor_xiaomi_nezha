@@ -1,0 +1,10 @@
+{
+    "Preview": {
+        "miAlgo": "effect/effect_mode_rear_other.json",
+        "fuAlgo": ""
+    },
+    "Capture": {
+        "miAlgo": "effect/effect_mode_rear_portraiture_vivid.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_rear_vivid_retouch.json"
+    }
+}

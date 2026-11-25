@@ -1,0 +1,11 @@
+{
+  "AIRetouch": {
+    "ConfigurePath": "AIRetouch/mode_rear_portraiture_vivid.json"
+  },
+  "BasicRetouch": {
+    "ConfigurePath": "BasicRetouch/mode_rear_portraiture_vivid.json"
+  },
+  "FaceRetouch": {
+    "ConfigurePath": "FaceRetouch/mode_rear_portraiture_vivid.json"
+  }
+}

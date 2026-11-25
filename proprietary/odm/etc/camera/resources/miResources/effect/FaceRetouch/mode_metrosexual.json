@@ -1,0 +1,111 @@
+{
+  "Preview": {
+    "Spotless": {
+      "Enable": false,
+      "PreviewParam": {
+        "faceSkinThreshold": 30,
+        "spotlessDegree": 0.3
+      }
+    },
+    "SkinSmooth": {
+      "Enable": true,
+      "PreviewParam": {
+        "ProcessChannelType": 0,
+        "DsampSize": 360,
+        "BoxRadius": 5,
+        "Eps": 0.005,
+        "DsampRatio": 4,
+        "ReduceBlurAlpha": 1.0,
+        "VarReduceRatio": 0.8,
+        "ScaleFactor": 0.8,
+        "HighlightProtectEnable": true
+      },
+      "DegreeParam": {
+        "FemaleFactor": 100,
+        "MaleFactor": 100,
+        "ChildFactor": 100,
+        "YouthFactor": 100,
+        "ElderlyFactor": 100,
+        "OlderFactor": 100,
+        "NonlinearUIData": [
+          0.0,
+          0.2,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.0,
+          0.7
+        ],
+        "ISO0Factor": 100,
+        "ISO100Factor": 80,
+        "ISO400Factor": 60,
+        "ISO1200Factor": 40,
+        "ISO3200Factor": 20
+      }
+    }
+  },
+  "Capture": {
+    "SkinSmooth": {
+      "Enable": true,
+      "SkinSmoothType": 0,
+      "ClassicalParam": {
+        "DsampSize": 224,
+        "BoxRadius": 7,
+        "Eps": 0.001,
+        "DsampRatio": 4,
+        "BlurWeightType": 1,
+        "HighlightProtectEnable": true
+      }
+    },
+    "FaceSkinSmooth": {
+      "Enable": true,
+      "SkinSmoothType": 0,
+      "ClassicalParam": {
+        "DsampSize": 384,
+        "BoxRadius": 11,
+        "Eps": 0.04,
+        "DsampRatio": 4,
+        "BlurWeightType": 1,
+        "HighlightProtectEnable": true,
+        "SmallFaceRatioThresh": 0.04,
+        "SmallFaceFactor": 0.6,
+        "RemoveBlackheadEnable": true
+      }
+    },
+    "bodySkinTuner": {
+      "Enable": true,
+      "NonlinearUIData": [
+        0.0,
+        1.0
+      ],
+      "NonlinearValueData": [
+        0.2,
+        0.2
+      ]
+    },
+    "DegreeParam": {
+      "FemaleFactor": 100,
+      "MaleFactor": 100,
+      "ChildFactor": 30,
+      "YouthFactor": 100,
+      "ElderlyFactor": 100,
+      "OlderFactor": 30,
+      "NonlinearUIData": [
+        0.0,
+        0.2,
+        1.0
+      ],
+      "NonlinearValueData": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "ISO0Factor": 100,
+      "ISO100Factor": 80,
+      "ISO400Factor": 60,
+      "ISO1200Factor": 40,
+      "ISO3200Factor": 20
+    }
+  }
+}

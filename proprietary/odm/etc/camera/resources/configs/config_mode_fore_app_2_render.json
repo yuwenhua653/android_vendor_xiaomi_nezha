@@ -1,0 +1,14 @@
+{
+    "Preview": {
+        "UIMode": 0,
+        "miAlgo": "",
+        "fuAlgo": "/fuResources/graphics/camera_beauty_blur.bundle",
+        "fuFace": ""
+    },
+    "Capture": {
+        "UIMode": 0,
+        "miAlgo": "",
+        "fuAlgo": "",
+        "fuFace": ""
+    }
+}

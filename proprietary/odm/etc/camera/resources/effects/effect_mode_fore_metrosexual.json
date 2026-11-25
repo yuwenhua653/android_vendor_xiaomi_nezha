@@ -1,0 +1,10 @@
+{
+    "Preview": {
+        "miAlgo": "effect/effect_mode_metrosexual.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_metrosexual_capture_preview.json"
+    },
+    "Capture": {
+        "miAlgo": "effect/effect_mode_metrosexual.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_metrosexual_capture_capture.json"
+    }
+}

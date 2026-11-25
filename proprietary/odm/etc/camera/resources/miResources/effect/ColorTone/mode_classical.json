@@ -1,0 +1,12 @@
+{
+  "Preview": {
+    "ColorTone": {
+      "Enable": true
+    }
+  },
+  "Capture": {
+    "ColorTone": {
+      "Enable": true
+    }
+  }
+}

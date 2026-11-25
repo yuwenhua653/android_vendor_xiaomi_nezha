@@ -1,0 +1,10 @@
+{
+    "Preview": {
+        "miAlgo": "effect/effect_mode_moistening.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_moistening_capture_preview.json"
+    },
+    "Capture": {
+        "miAlgo": "effect/effect_mode_moistening.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_moistening_capture_capture.json"
+    }
+}

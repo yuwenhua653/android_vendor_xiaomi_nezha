@@ -1,0 +1,38 @@
+{
+  "Preview": {
+    "SkinTone": {
+      "Enable": false,
+      "LutPath": "model/texture/SkinTone-moi-64.bin",
+      "DegreeParam": {
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.3,
+          1.0
+        ]
+      }
+    }
+  },
+  "Capture": {
+    "SkinTone": {
+      "Enable": true,
+      "LutPath": "model/texture/SkinTone-moi-64.bin",
+      "DegreeParam": {
+        "NonlinearUIData": [
+          0.0,
+          0.3,
+          1.0
+        ],
+        "NonlinearValueData": [
+          0.0,
+          0.3,
+          1.0
+        ]
+      }
+    }
+  }
+}

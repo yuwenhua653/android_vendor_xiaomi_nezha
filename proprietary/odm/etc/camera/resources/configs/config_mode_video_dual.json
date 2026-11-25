@@ -1,0 +1,14 @@
+{
+    "Preview": {
+        "UIMode": 0,
+        "miAlgo": "config/config_mode_native.json",
+        "fuAlgo": "",
+        "fuFace": ""
+    },
+    "Capture": {
+        "UIMode": 0,
+        "miAlgo": "",
+        "fuAlgo": "",
+        "fuFace": ""
+    }
+}

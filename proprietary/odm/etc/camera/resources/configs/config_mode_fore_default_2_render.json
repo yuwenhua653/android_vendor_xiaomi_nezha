@@ -1,0 +1,14 @@
+{
+    "Preview": {
+        "UIMode": 0,
+        "miAlgo": "",
+        "fuAlgo": "/fuResources/graphics/camera_beauty_all_feature.bundle",
+        "fuFace": ""
+    },
+    "Capture": {
+        "UIMode": 0,
+        "miAlgo": "config/config_mode_native.json",
+        "fuAlgo": "/fuResources/graphics/camera_beauty_all_feature.bundle",
+        "fuFace": "/fuResources/model/ai_camera_beauty_processor/front_camera_default_capture_project_no_face_detect_no_skin_seg.bundle"
+    }
+}

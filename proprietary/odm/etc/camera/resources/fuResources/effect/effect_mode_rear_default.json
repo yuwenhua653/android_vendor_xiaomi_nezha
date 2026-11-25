@@ -1,0 +1,11 @@
+{
+    "----title----":"后置默认 仅磨皮",
+
+    "kParameterFlag_FaceRetouchV2":{
+        "enable":1.0,
+        "value":0.0,
+        "sliding":[0, 0.1,1.0],
+        "mapping":[0, 0.1,1.0]
+    }
+ 
+}

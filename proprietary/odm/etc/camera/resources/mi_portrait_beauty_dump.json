@@ -1,0 +1,41 @@
+{
+    "----title----": "配置fw_dump属性打开时，需要dump的具体内容。",
+    "capture": {
+        "##dump_dir##": "dump文件将保存至指定子目录。",
+        "dump_dir": "mibeauty_capture",
+        "##basic_info##": "复现实拍环境所需的基本信息。",
+        "basic_info": true,
+        "##semantic##": "语义信息。",
+        "semantic": true,
+        "##image_input##": "输入图像。",
+        "image_input": true,
+        "##image_mi_output##": "miRender的输出，也是fuRender的输入。",
+        "image_mi_output": true,
+        "##image_output##": "fuRender的输出。",
+        "image_output": true,
+        "##gainmap_input##": "gainmap输入。",
+        "gainmap_input": true,
+        "##gainmap_mi_output##": "miRender的gainmap输出。",
+        "gainmap_mi_output": true,
+        "##gainmap_fu_input##": "fuRender的gainmap输入。",
+        "gainmap_fu_input": true,
+        "##gainmap_output##": "fuRender的gainmap输出",
+        "gainmap_output": true,
+        "##offset_map##": "美型偏移量",
+        "offset_map": true
+    },
+    "preview": {
+        "##dump_dir##": "dump文件将保存至指定子目录。",
+        "dump_dir": "mibeauty_preview",
+        "##basic_info##": "复现实拍环境所需的基本信息。",
+        "basic_info": true,
+        "##semantic##": "语义信息。",
+        "semantic": true,
+        "##image_input##": "输入图像。",
+        "image_input": true,
+        "##image_mi_output##": "miRender的输出，也是fuRender的输入。",
+        "image_mi_output": true,
+        "##image_output##": "fuRender的输出。",
+        "image_output": true
+    }
+}

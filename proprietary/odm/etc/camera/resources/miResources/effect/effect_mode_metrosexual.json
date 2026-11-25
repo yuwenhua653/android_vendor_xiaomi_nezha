@@ -1,0 +1,20 @@
+{
+  "AIRetouch": {
+    "ConfigurePath": "AIRetouch/mode_metrosexual.json"
+  },
+  "BasicRetouch": {
+    "ConfigurePath": "BasicRetouch/mode_metrosexual.json"
+  },
+  "ColorTone": {
+    "ConfigurePath": "ColorTone/mode_native.json"
+  },
+  "FaceRetouch": {
+    "ConfigurePath": "FaceRetouch/mode_metrosexual.json"
+  },
+  "FaceStereo": {
+    "ConfigurePath": "FaceStereo/mode_native.json"
+  },
+  "SkinTone": {
+    "ConfigurePath": "SkinTone/mode_metrosexual.json"
+  }
+}

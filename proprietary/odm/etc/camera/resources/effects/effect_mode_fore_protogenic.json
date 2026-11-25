@@ -1,0 +1,10 @@
+{
+    "Preview": {
+        "miAlgo": "effect/effect_mode_protogenic.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_protogenic_capture_preview.json"
+    },
+    "Capture": {
+        "miAlgo": "effect/effect_mode_protogenic.json",
+        "fuAlgo": "/fuResources/effect/effect_mode_protogenic_capture_capture.json"
+    }
+}
