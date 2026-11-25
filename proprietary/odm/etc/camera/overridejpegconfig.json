@@ -1,0 +1,784 @@
+[
+  {
+    "CameraRoleId": 4294967294,
+    "FrameworkId": 4294967294,
+    "CameraName": "default",
+    "FormatISOFunction": {
+      "Enable": true,
+      "FormatISOArray": [
+        0, 50, 64, 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000,
+        1250, 1600, 2000, 2500, 3200, 4000, 5000, 6400, 8000, 10000, 12800, 16000,
+        20000, 25000, 32000, 40000, 50000
+      ]
+    },
+    "ImageStyleFunction": {
+      "Enable": true,
+      "ImageStyleExifTag": {
+        "tagId": 34975,
+        "tagType": "byte",
+        "tagCount": 1,
+        "tagDefault": 255
+      },
+      "ImageStyleModeArray": {
+        "RecordVideo": {
+          "AppMode": 162,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "ProVideo": {
+          "AppMode": 180,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "StreetMode": {
+          "AppMode": 191,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "PortraitMode": {
+          "AppMode": 171,
+          "Type": "Add",
+          "ImageStyleCode": 2
+        }
+      }
+    }
+  },
+  {
+    "CameraRoleId": 0,
+    "FrameworkId": 2,
+    "CameraName": "wide",
+    "FormatISOFunction": {
+      "Enable": true,
+      "FormatISOArray": [
+        0, 50, 64, 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000,
+        1250, 1600, 2000, 2500, 3200, 4000, 5000, 6400, 8000, 10000, 12800, 16000,
+        20000, 25000, 32000, 40000, 50000
+      ]
+    },
+    "ImageStyleFunction": {
+      "Enable": true,
+      "ImageStyleExifTag": {
+        "tagId": 34975,
+        "tagType": "byte",
+        "tagCount": 1,
+        "tagDefault": 255
+      },
+      "ImageStyleModeArray": {
+        "RecordVideo": {
+          "AppMode": 162,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "ProVideo": {
+          "AppMode": 180,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "StreetMode": {
+          "AppMode": 191,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "PortraitMode": {
+          "AppMode": 171,
+          "Type": "Add",
+          "ImageStyleCode": 2
+        }
+      }
+    },
+    "35mmEFLFunction": {
+      "Enable": true,
+      "35MMEFLCalculate": [
+        {
+          "Priority" : 100,
+          "AppMode": [],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.200000, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.500000, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.116667, "35mmEFL": 48.300000},
+            {"ZoomRatio": 2.233333, "35mmEFL": 50.600000},
+            {"ZoomRatio": 2.350000, "35mmEFL": 52.900000},
+            {"ZoomRatio": 2.466667, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.583333, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.816667, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.933333, "35mmEFL": 64.400000},
+            {"ZoomRatio": 3.050000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.166667, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.283333, "35mmEFL": 73.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.481818, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.563636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.645454, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.727272, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.809091, "35mmEFL": 85.000000},
+            {"ZoomRatio": 3.890909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 3.972727, "35mmEFL": 90.000000},
+            {"ZoomRatio": 4.054545, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.136363, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.218181, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 8.600000, "35mmEFL": 200.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 17.200001, "35mmEFL": 400.000000},
+            {"ZoomRatio": 20.000000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 30.000000, "35mmEFL": 690.000000}
+          ]
+        },
+        {
+          "Priority" : 101,
+          "AppMode": [],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.200000, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.500000, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.400000, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.500000, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.600000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.800000, "35mmEFL": 64.400000},
+            {"ZoomRatio": 2.900000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.000000, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.200000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.300000, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.500000, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.600000, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.700000, "35mmEFL": 85.000000},
+            {"ZoomRatio": 4.000000, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.100000, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.200000, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000}
+          ]
+        },
+        {
+          "Priority" : 102,
+          "AppMode": [167, 180],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.200000, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.500000, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.400000, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.500000, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.600000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.800000, "35mmEFL": 64.400000},
+            {"ZoomRatio": 2.900000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.000000, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.200000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.300000, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.500000, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.600000, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.700000, "35mmEFL": 85.000000},
+            {"ZoomRatio": 4.000000, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.100000, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.200000, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000}
+          ]
+        },
+        {
+          "Priority" : 103,
+          "AppMode": [225],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=d1T8sH",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.217161, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.521452, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.116667, "35mmEFL": 48.300000},
+            {"ZoomRatio": 2.174427, "35mmEFL": 50.000000},
+            {"ZoomRatio": 2.233333, "35mmEFL": 50.600000},
+            {"ZoomRatio": 2.350000, "35mmEFL": 52.900000},
+            {"ZoomRatio": 2.466667, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.583333, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.816667, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.933333, "35mmEFL": 64.400000},
+            {"ZoomRatio": 3.050000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.166667, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.283333, "35mmEFL": 73.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.481818, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.563636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.645454, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.727272, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.809091, "35mmEFL": 85.000000},
+            {"ZoomRatio": 3.890909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 3.960000, "35mmEFL": 90.000000},
+            {"ZoomRatio": 4.054545, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.136363, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.218181, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 5.870126, "35mmEFL": 135.000000},
+            {"ZoomRatio": 8.600000, "35mmEFL": 200.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 17.200001, "35mmEFL": 400.000000},
+            {"ZoomRatio": 20.000000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 30.000000, "35mmEFL": 690.000000}
+          ]
+        },
+        {
+          "Priority" : 104,
+          "AppMode": [65535],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 3.000000, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.200000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.300000, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.500000, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.600000, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.700000, "35mmEFL": 85.000000},
+            {"ZoomRatio": 4.000000, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.100000, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.200000, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "CameraRoleId": 21,
+    "FrameworkId": 3,
+    "CameraName": "ultra",
+    "FormatISOFunction": {
+      "Enable": true,
+      "FormatISOArray": [
+        0, 50, 64, 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000,
+        1250, 1600, 2000, 2500, 3200, 4000, 5000, 6400, 8000, 10000, 12800, 16000,
+        20000, 25000, 32000, 40000, 50000
+      ]
+    },
+    "ImageStyleFunction": {
+      "Enable": true,
+      "ImageStyleExifTag": {
+        "tagId": 34975,
+        "tagType": "byte",
+        "tagCount": 1,
+        "tagDefault": 255
+      },
+      "ImageStyleModeArray": {
+        "RecordVideo": {
+          "AppMode": 162,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "ProVideo": {
+          "AppMode": 180,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "StreetMode": {
+          "AppMode": 191,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "PortraitMode": {
+          "AppMode": 171,
+          "Type": "Add",
+          "ImageStyleCode": 2
+        }
+      }
+    },
+    "35mmEFLFunction": {
+      "Enable": true,
+      "35MMEFLCalculate": [
+        {
+          "Priority" : 100,
+          "AppMode": [],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.200000, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.500000, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.116667, "35mmEFL": 48.300000},
+            {"ZoomRatio": 2.233333, "35mmEFL": 50.600000},
+            {"ZoomRatio": 2.350000, "35mmEFL": 52.900000},
+            {"ZoomRatio": 2.466667, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.583333, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.816667, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.933333, "35mmEFL": 64.400000},
+            {"ZoomRatio": 3.050000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.166667, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.283333, "35mmEFL": 73.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.481818, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.563636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.645454, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.727272, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.809091, "35mmEFL": 85.000000},
+            {"ZoomRatio": 3.890909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 3.972727, "35mmEFL": 90.000000},
+            {"ZoomRatio": 4.054545, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.136363, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.218181, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 8.600000, "35mmEFL": 200.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 17.200001, "35mmEFL": 400.000000},
+            {"ZoomRatio": 20.000000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 30.000000, "35mmEFL": 690.000000}
+          ]
+        },
+        {
+          "Priority" : 101,
+          "AppMode": [],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 1.000000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 1.166667, "35mmEFL": 16.000000},
+            {"ZoomRatio": 1.333333, "35mmEFL": 19.000000},
+            {"ZoomRatio": 1.666667, "35mmEFL": 23.000000},
+            {"ZoomRatio": 3.333333, "35mmEFL": 46.000000}
+          ]
+        },
+        {
+          "Priority" : 102,
+          "AppMode": [167, 180],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 1.000000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 1.166667, "35mmEFL": 16.000000},
+            {"ZoomRatio": 1.333333, "35mmEFL": 19.000000},
+            {"ZoomRatio": 1.666667, "35mmEFL": 23.000000},
+            {"ZoomRatio": 3.333333, "35mmEFL": 46.000000}
+          ]
+        },
+        {
+          "Priority" : 103,
+          "AppMode": [225],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=d1T8sH",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.217161, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.521452, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.116667, "35mmEFL": 48.300000},
+            {"ZoomRatio": 2.174427, "35mmEFL": 50.000000},
+            {"ZoomRatio": 2.233333, "35mmEFL": 50.600000},
+            {"ZoomRatio": 2.350000, "35mmEFL": 52.900000},
+            {"ZoomRatio": 2.466667, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.583333, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.816667, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.933333, "35mmEFL": 64.400000},
+            {"ZoomRatio": 3.050000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.166667, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.283333, "35mmEFL": 73.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.481818, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.563636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.645454, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.727272, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.809091, "35mmEFL": 85.000000},
+            {"ZoomRatio": 3.890909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 3.960000, "35mmEFL": 90.000000},
+            {"ZoomRatio": 4.054545, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.136363, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.218181, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 5.870126, "35mmEFL": 135.000000},
+            {"ZoomRatio": 8.600000, "35mmEFL": 200.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 17.200001, "35mmEFL": 400.000000},
+            {"ZoomRatio": 20.000000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 30.000000, "35mmEFL": 690.000000}
+          ]
+        },
+        {
+          "Priority" : 104,
+          "AppMode": [65535],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 3.000000, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.200000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.300000, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.500000, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.600000, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.700000, "35mmEFL": 85.000000},
+            {"ZoomRatio": 4.000000, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.100000, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.200000, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "CameraRoleId": 20,
+    "FrameworkId": 4,
+    "CameraName": "tele",
+    "FormatISOFunction": {
+      "Enable": true,
+      "FormatISOArray": [
+        0, 50, 64, 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000,
+        1250, 1600, 2000, 2500, 3200, 4000, 5000, 6400, 8000, 10000, 12800, 16000,
+        20000, 25000, 32000, 40000, 50000
+      ]
+    },
+    "ImageStyleFunction": {
+      "Enable": true,
+      "ImageStyleExifTag": {
+        "tagId": 34975,
+        "tagType": "byte",
+        "tagCount": 1,
+        "tagDefault": 255
+      },
+      "ImageStyleModeArray": {
+        "RecordVideo": {
+          "AppMode": 162,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "ProVideo": {
+          "AppMode": 180,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "StreetMode": {
+          "AppMode": 191,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "PortraitMode": {
+          "AppMode": 171,
+          "Type": "Add",
+          "ImageStyleCode": 2
+        }
+      }
+    },
+    "35mmEFLFunction": {
+      "Enable": true,
+      "35MMEFLCalculate": [
+        {
+          "Priority" : 100,
+          "AppMode": [],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.200000, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.500000, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.116667, "35mmEFL": 48.300000},
+            {"ZoomRatio": 2.233333, "35mmEFL": 50.600000},
+            {"ZoomRatio": 2.350000, "35mmEFL": 52.900000},
+            {"ZoomRatio": 2.466667, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.583333, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.816667, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.933333, "35mmEFL": 64.400000},
+            {"ZoomRatio": 3.050000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.166667, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.283333, "35mmEFL": 73.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.481818, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.563636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.645454, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.727272, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.809091, "35mmEFL": 85.000000},
+            {"ZoomRatio": 3.890909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 3.972727, "35mmEFL": 90.000000},
+            {"ZoomRatio": 4.054545, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.136363, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.218181, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 8.600000, "35mmEFL": 200.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 17.200001, "35mmEFL": 400.000000},
+            {"ZoomRatio": 20.000000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 30.000000, "35mmEFL": 690.000000}
+          ]
+        },
+        {
+          "Priority" : 101,
+          "AppMode": [],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 1.062500, "35mmEFL": 75.000000},
+            {"ZoomRatio": 1.088068, "35mmEFL": 77.000000},
+            {"ZoomRatio": 1.113636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 1.139205, "35mmEFL": 81.000000},
+            {"ZoomRatio": 1.164773, "35mmEFL": 83.000000},
+            {"ZoomRatio": 1.190341, "35mmEFL": 85.000000},
+            {"ZoomRatio": 1.215909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 1.241477, "35mmEFL": 90.000000},
+            {"ZoomRatio": 1.267045, "35mmEFL": 92.000000},
+            {"ZoomRatio": 1.292614, "35mmEFL": 95.000000},
+            {"ZoomRatio": 1.318182, "35mmEFL": 98.000000},
+            {"ZoomRatio": 1.343750, "35mmEFL": 100.000000},
+            {"ZoomRatio": 1.562500, "35mmEFL": 115.000000},
+            {"ZoomRatio": 2.687500, "35mmEFL": 200.000000},
+            {"ZoomRatio": 3.125000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 6.250000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 9.375000, "35mmEFL": 690.000000},
+            {"ZoomRatio": 14.312500, "35mmEFL": 1000.000000}
+          ]
+        },
+        {
+          "Priority" : 102,
+          "AppMode": [167],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 1.062500, "35mmEFL": 75.000000},
+            {"ZoomRatio": 1.088068, "35mmEFL": 77.000000},
+            {"ZoomRatio": 1.113636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 1.139205, "35mmEFL": 81.000000},
+            {"ZoomRatio": 1.164773, "35mmEFL": 83.000000},
+            {"ZoomRatio": 1.190341, "35mmEFL": 85.000000},
+            {"ZoomRatio": 1.215909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 1.241477, "35mmEFL": 90.000000},
+            {"ZoomRatio": 1.267045, "35mmEFL": 92.000000},
+            {"ZoomRatio": 1.292614, "35mmEFL": 95.000000},
+            {"ZoomRatio": 1.318182, "35mmEFL": 98.000000},
+            {"ZoomRatio": 1.343750, "35mmEFL": 100.000000},
+            {"ZoomRatio": 1.562500, "35mmEFL": 115.000000},
+            {"ZoomRatio": 2.687500, "35mmEFL": 200.000000},
+            {"ZoomRatio": 3.125000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 6.250000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 9.375000, "35mmEFL": 690.000000},
+            {"ZoomRatio": 14.312500, "35mmEFL": 1000.000000}
+          ]
+        },
+        {
+          "Priority" : 103,
+          "AppMode": [180, 162, 231],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "XMZoomRatioDataSource":1,
+          "XMSupportUserZoomRatio":1,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 3.000000, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.200000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.300000, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.500000, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.600000, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.700000, "35mmEFL": 85.000000},
+            {"ZoomRatio": 4.000000, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.100000, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.200000, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000}
+          ]
+        },
+        {
+          "Priority" : 104,
+          "AppMode": [225],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=d1T8sH",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 1.217161, "35mmEFL": 28.000000},
+            {"ZoomRatio": 1.521452, "35mmEFL": 35.000000},
+            {"ZoomRatio": 2.000000, "35mmEFL": 46.000000},
+            {"ZoomRatio": 2.116667, "35mmEFL": 48.300000},
+            {"ZoomRatio": 2.174427, "35mmEFL": 50.000000},
+            {"ZoomRatio": 2.233333, "35mmEFL": 50.600000},
+            {"ZoomRatio": 2.350000, "35mmEFL": 52.900000},
+            {"ZoomRatio": 2.466667, "35mmEFL": 55.200000},
+            {"ZoomRatio": 2.583333, "35mmEFL": 57.500000},
+            {"ZoomRatio": 2.700000, "35mmEFL": 59.800000},
+            {"ZoomRatio": 2.816667, "35mmEFL": 62.100000},
+            {"ZoomRatio": 2.933333, "35mmEFL": 64.400000},
+            {"ZoomRatio": 3.050000, "35mmEFL": 66.700000},
+            {"ZoomRatio": 3.166667, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.283333, "35mmEFL": 73.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.481818, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.563636, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.645454, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.727272, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.809091, "35mmEFL": 85.000000},
+            {"ZoomRatio": 3.890909, "35mmEFL": 87.000000},
+            {"ZoomRatio": 3.960000, "35mmEFL": 90.000000},
+            {"ZoomRatio": 4.054545, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.136363, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.218181, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000},
+            {"ZoomRatio": 5.000000, "35mmEFL": 115.000000},
+            {"ZoomRatio": 5.870126, "35mmEFL": 135.000000},
+            {"ZoomRatio": 8.600000, "35mmEFL": 200.000000},
+            {"ZoomRatio": 10.000000, "35mmEFL": 230.000000},
+            {"ZoomRatio": 17.200001, "35mmEFL": 400.000000},
+            {"ZoomRatio": 20.000000, "35mmEFL": 460.000000},
+            {"ZoomRatio": 30.000000, "35mmEFL": 690.000000}
+          ]
+        },
+        {
+          "Priority" : 105,
+          "AppMode": [65535],
+          "OperationMode": [],
+          "IsMultiCamera": true,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 0.600000, "35mmEFL": 14.000000},
+            {"ZoomRatio": 0.700000, "35mmEFL": 16.000000},
+            {"ZoomRatio": 0.800000, "35mmEFL": 19.000000},
+            {"ZoomRatio": 0.900000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.000000, "35mmEFL": 23.000000},
+            {"ZoomRatio": 3.000000, "35mmEFL": 70.000000},
+            {"ZoomRatio": 3.200000, "35mmEFL": 75.000000},
+            {"ZoomRatio": 3.300000, "35mmEFL": 77.000000},
+            {"ZoomRatio": 3.400000, "35mmEFL": 79.000000},
+            {"ZoomRatio": 3.500000, "35mmEFL": 81.000000},
+            {"ZoomRatio": 3.600000, "35mmEFL": 83.000000},
+            {"ZoomRatio": 3.700000, "35mmEFL": 85.000000},
+            {"ZoomRatio": 4.000000, "35mmEFL": 92.000000},
+            {"ZoomRatio": 4.100000, "35mmEFL": 95.000000},
+            {"ZoomRatio": 4.200000, "35mmEFL": 98.000000},
+            {"ZoomRatio": 4.300000, "35mmEFL": 100.000000}
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "CameraRoleId": 1,
+    "FrameworkId": 1,
+    "CameraName": "front",
+    "FormatISOFunction": {
+      "Enable": true,
+      "FormatISOArray": [
+        0, 50, 64, 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000,
+        1250, 1600, 2000, 2500, 3200, 4000, 5000, 6400, 8000, 10000, 12800, 16000,
+        20000, 25000, 32000, 40000, 50000
+      ]
+    },
+    "ImageStyleFunction": {
+      "Enable": false,
+      "ImageStyleExifTag": {
+        "tagId": 34975,
+        "tagType": "byte",
+        "tagCount": 1,
+        "tagDefault": 255
+      },
+      "ImageStyleModeArray": {
+        "RecordVideo": {
+          "AppMode": 162,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "ProVideo": {
+          "AppMode": 180,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "StreetMode": {
+          "AppMode": 191,
+          "Type": "Override",
+          "ImageStyleCode": 255
+        },
+        "PortraitMode": {
+          "AppMode": 171,
+          "Type": "Add",
+          "ImageStyleCode": 2
+        }
+      }
+    },
+    "35mmEFLFunction": {
+      "Enable": true,
+      "35MMEFLCalculate": [
+        {
+          "Priority" : 100,
+          "AppMode": [],
+          "OperationMode": [],
+          "IsMultiCamera": false,
+          "35mmEFLPairURL": "https://xiaomi.f.mioffice.cn/sheets/shtk4Rq6J7l1WNoQAGoU0ZSHMCd?sheet=3AcGGW",
+          "35mmEFLPair": [
+            {"ZoomRatio": 1.000000, "35mmEFL": 21.000000},
+            {"ZoomRatio": 1.250000, "35mmEFL": 26.000000}
+          ]
+        }
+      ]
+    }
+  }
+]
+

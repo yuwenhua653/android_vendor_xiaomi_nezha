@@ -1,0 +1,71 @@
+{
+        "patch_50m_1024.minn": "model_high_50m_251122_ptq_251127.minn",
+        "patch50m_768.minn": "model_high2048_patch_768_251016_ptq_251019.minn",
+        "minimum_length_ratio_50m_throd": 0.025,
+        "minimum_area_50m_throd": 40000,
+        "minimum_length_ratio_200m_throd": 0.025,
+        "minimum_area_200m_throd": 160000,
+        "SIZE_200M50M_TO_12M_MIN_W": 2000,
+        "SIZE_200M50M_TO_12M_MIN_H": 2000,
+        "NIQE_50M_THROD1": 5.0,
+        "NIQE_50M_THROD2": 20.0,
+        "preprocess_switch_for_facesr_50m": true,
+        "gauss_kernel_sz_50m": 5,
+        "gauss_kernel_sigma_50m": 3,
+
+        "border_forpatch_larger_h":{
+                "top":0.8,
+                "bottom":0.25,
+                "left":0.3,
+                "right":0.3
+        },
+        "border_forpatch_larger_w":{
+                "top":0.8,
+                "bottom":0.3,
+                "left":0.2,
+                "right":0.2
+        },
+
+
+        "weight_forMerge_50m": {
+                "face_weight_name": [
+                        "background",
+                        "neck",
+                        "hair",
+                        "skin",
+                        "eyebrow",
+                        "eye",
+                        "lip",
+                        "tooth+mouth",
+                        "nose",
+                        "ear",
+                        "glass"
+                ],
+                "scene_facesr_high_50m": [
+                        0.0,
+                        0.4,
+                        0.7,
+                        0.4,
+                        0.7,
+                        0.8,
+                        0.5,
+                        0.5,
+                        0.4,
+                        0.7,
+                        0.7
+                ],
+                "scene_facesr_low_50m": [
+                        0.0,
+                        0.4,
+                        0.6,
+                        0.5,
+                        0.6,
+                        0.6,
+                        0.6,
+                        0.5,
+                        0.5,
+                        0.7,
+                        0.6
+                ]
+        }
+}
