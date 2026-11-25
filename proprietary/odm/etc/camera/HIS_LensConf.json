@@ -1,0 +1,355 @@
+{
+    "phoneID": 1,
+    "version": "20251203 v1.5.7 P1",
+    "lensMap": {
+        "num": 4,
+        "lensMapIndex": [0,1,20,21],
+        "lensIdArr": [0,1,6,3]
+    },
+    "oisCheckMode": false,
+    "0": {
+        "name": "wideLensConf",
+        "switch": {
+            "debugEnableHIS": true,
+            "gridMTK_WPE": false,
+            "gridQCOM_ICA": true,
+            "debug_OPT_FixedOrientation": -1,
+            "debug_OPT_EnableBlackCornerLimit": true,
+            "useRecoverOISFilter": false,
+            "selfieMode": false,
+            "oisEnabled": true,
+            "ifovcEnabled": true,
+            "ifovcEnableScaling": true,
+            "accEnableLevelMode": true,
+            "SatEnableMode": true,
+            "disEnableMode": true,
+            "earlyCropMode": true,
+            "lowLightComp": false,
+            "frameBlurLimitforMarginEnable": false,
+            "dynamicZoomforMarginEnable": false,
+            "useLogQEnabled": false
+        },
+        "frame": {
+            "enableAdaptiveLDC": true,
+            "frmWidth": 1920,
+            "frmHeight": 1080,
+            "frmWidthBefCrop": 1920,
+            "frmHeightBefCrop": 1440,
+            "gridCntH": 23,
+            "gridCntV": 23,
+            "gridCntHapi": 35,
+            "gridCntVapi": 27
+        },
+        "gyro": {
+            "gyroMinusShutter": -445842,
+            "gyroAvgInterval": 1974130,
+            "gyroXOnCamCord": 2,
+            "gyroYOnCamCord": 1,
+            "gyroZOnCamCord": 3,
+            "calGyroTSDelayVSFrm": 3442027
+        },
+        "hall": {
+            "hallSupplierNum": 2,
+            "1": {
+                "useFactoryCalibParams": true,
+                "oisHallTSAvgInterval": 1886693,
+                "oisHallTSDelay": 359615,
+                "oisHallXOnCamCord": -1,
+                "oisHallYOnCamCord": 2,
+                "oisPixelPerHallLSB_X": 0.0032032039605971565,
+                "oisPixelPerHallLSB_Y": 0.0036962726657692466,
+                "factoryCalibScale": 1920.0
+            },
+            "2": {
+                "useFactoryCalibParams": true,
+                "oisHallTSAvgInterval": 1886693,
+                "oisHallTSDelay": -1574753,
+                "oisHallXOnCamCord": -2,
+                "oisHallYOnCamCord": -1,
+                "oisPixelPerHallLSB_X": 0.00619023366800762,
+                "oisPixelPerHallLSB_Y": 0.006696256953753749
+            }
+        },
+        "ldc": {
+            "calLDCD2UGrid": true,
+            "largeDistortionLens": true,
+            "calFocalLength": 1296.8227695695539,
+            "LDCGridSizeH": 49,
+            "LDCGridSizeV": 28,
+            "LDCCameraMatrix": [1286.70775661334, 0, 959.5, 0, 1286.70775661334, 719.5, 0, 0, 1],
+            "LDCDistCoeff": [-15.5626343620642, 635.35710485551, 0, 0, 0.6204366701278293, -15.54265495007812, 628.6220075371449, 0, 0, 0, 0, 0, 0, 0],
+            "LDCCameraMatrix_Near": [1425.185047827333, 0, 959.5, 0, 1425.185047827333, 719.5, 0, 0, 1],
+            "LDCDistCoeff_Near": [-8.865076834061835, 108.3584111861873, 0, 0, -3.271663092849389, -9.044569234080116, 109.5707320011966, 0, 0, 0, 0, 0, 0, 0]
+        },
+        "fovc": {
+            "ifovcCalAfcode": [899, 800, 700, 600, 500, 400, 300, 200, 100, 0],
+            "ifovcCalScaleRation": [1.0104891784298773, 1.0, 0.9887058212443945, 0.9768196804158935, 0.9655981348525687, 0.9541872402106354, 0.94350896286708, 0.9317153915103873, 0.9208596983279124, 0.9097774023116415],
+            "ifovcCalDelayVSFrm": -2804405,
+            "ifovcMaxCode": 899
+        },
+        "param": {
+            "disMinAfDistance": 0.38,
+            "disMaxAfVarance": 0.10,
+            "dynamicMarginFlag": 0,
+            "dynamicMarginEndZoom": 1,
+            "lowLightCompDarkStabRatio": 0.9,
+            "lowLightCompDarkExpoDur": 20000000,
+            "lensOriginZoomRatio": 1.0
+        }
+    },
+    "1": {
+        "name": "FrontLensConf",
+        "switch": {
+            "debugEnableHIS": true,
+            "gridMTK_WPE": false,
+            "gridQCOM_ICA": true,
+            "debug_OPT_FixedOrientation": -1,
+            "debug_OPT_EnableBlackCornerLimit": true,
+            "useRecoverOISFilter": false,
+            "selfieMode": true,
+            "oisEnabled": false,
+            "ifovcEnabled": false,
+            "ifovcEnableScaling": false,
+            "accEnableLevelMode": false,
+            "SatEnableMode": false,
+            "disEnableMode": false,
+            "earlyCropMode": false,
+            "lowLightComp": false,
+            "frameBlurLimitforMarginEnable": false,
+            "dynamicZoomforMarginEnable": false
+        },
+        "frame": {
+            "enableAdaptiveLDC": true,
+            "frmWidth": 1920,
+            "frmHeight": 1080,
+            "frmWidthBefCrop": 1920,
+            "frmHeightBefCrop": 1440,
+            "gridCntH": 11,
+            "gridCntV": 11,
+            "gridCntHapi": 35,
+            "gridCntVapi": 27
+        },
+        "gyro": {
+            "gyroMinusShutter": -56653,
+            "gyroAvgInterval": 1974130,
+            "gyroXOnCamCord": -2,
+            "gyroYOnCamCord": 1,
+            "gyroZOnCamCord": -3,
+            "calGyroTSDelayVSFrm": 3442027
+        },
+        "hall": {
+            "oisHallTSAvgInterval": 1893675,
+            "oisHallTSDelay": -147061,
+            "oisHallXOnCamCord": -1,
+            "oisHallYOnCamCord": 2,
+            "oisPixelPerHallLSB_X": 0.015498674061858893,
+            "oisPixelPerHallLSB_Y": 0.015533616551987428,
+            "xGainTele5": -1.17,
+            "yGainTele5": -0.604,
+            "wOffsetTele5": 0,
+            "hOffsetTele5": 0,
+            "normalVectorTele5": [0,0.707106781,0.707106781]
+        },
+        "ldc": {
+            "calLDCD2UGrid": true,
+            "largeDistortionLens": false,
+            "calFocalLength": 1334.5882151599726,
+            "LDCGridSizeH": 49,
+            "LDCGridSizeV": 28,
+            "LDCCameraMatrix": [1484.731050445164, 0, 959.5, 0, 1484.731050445164, 719.5, 0, 0, 1],
+            "LDCDistCoeff": [9.840277909032659, 167.8402430000572, 0, 0, -1.31165051578515, 9.757550091204518, 165.1637040164466, 0, 0, 0, 0, 0, 0, 0],
+            "LDCCameraMatrix_Near": [1368.736393558478, 0, 959.5, 0, 1368.736393558478, 719.5, 0, 0, 1],
+            "LDCDistCoeff_Near": [-4.622668083115571, 11.94182815760164, 0, 0, -0.03198402936752202, -4.610977874697648, 11.93581778678492, 0, 0, 0, 0, 0, 0, 0]
+        },
+        "fovc": {
+            "ifovcCalAfcode": [899, 800, 700, 600, 500, 400, 300, 200, 100, 0],
+            "ifovcCalScaleRation": [1.00587063,  0.99296247,  0.97917723,  0.96568471,  0.95009768, 0.93833675,  0.93070218,  0.91592146,  0.90513343,  0.89491617],
+            "ifovcCalDelayVSFrm": 9376162,
+            "ifovcMaxCode": 899
+        },
+        "param": {
+            "disMinAfDistance": 0.5,
+            "disMaxAfVarance": 0.5,
+            "dynamicMarginFlag": 0,
+            "dynamicMarginEndZoom": 1,
+            "lowLightCompDarkStabRatio": 0.9,
+            "lowLightCompDarkExpoDur": 20000000
+        }
+
+    },
+    "6": {
+        "name": "TeleOpticalLensConf",
+        "switch": {
+            "debugEnableHIS": true,
+            "gridMTK_WPE": false,
+            "gridQCOM_ICA": true,
+            "debug_OPT_FixedOrientation": -1,
+            "debug_OPT_EnableBlackCornerLimit": true,
+            "useRecoverOISFilter": true,
+            "selfieMode": false,
+            "oisEnabled": true,
+            "ifovcEnabled": false,
+            "ifovcEnableScaling": false,
+            "accEnableLevelMode": true,
+            "SatEnableMode": true,
+            "disEnableMode": true,
+            "teleVideoDIS": false,
+            "earlyCropMode": false,
+            "lowLightComp": false,
+            "frameBlurLimitforMarginEnable": false,
+            "dynamicZoomforMarginEnable": false,
+            "alignNormalIszMargin": true,
+            "useLogQEnabled": false
+        },
+        "frame": {
+            "enableAdaptiveLDC": true,
+            "frmWidth": 1920,
+            "frmHeight": 1080,
+            "frmWidthBefCrop": 1920,
+            "frmHeightBefCrop": 1440,
+            "gridCntH": 11,
+            "gridCntV": 11,
+            "gridCntHapi": 35,
+            "gridCntVapi": 27
+        },
+        "gyro": {
+            "gyroMinusShutter": -406631,
+            "gyroAvgInterval": 1974130,
+            "gyroXOnCamCord": 2,
+            "gyroYOnCamCord": 1,
+            "gyroZOnCamCord": 3,
+            "calGyroTSDelayVSFrm": 3442027
+        },
+        "hall": {
+            "oisMode": 1,
+            "oisHallTSAvgInterval": 1873193,
+            "oisHallTSDelay": 413444,
+            "oisHallXOnCamCord": 1,
+            "oisHallYOnCamCord": 2,
+            "oisPixelPerHallLSB_X": 70.8923248554978,
+            "oisPixelPerHallLSB_Y": 67.3498658666123,
+            "xGainTele5": -0.990,
+            "yGainTele5": -0.482,
+            "wOffsetTele5": 0,
+            "hOffsetTele5": 0,
+            "wOffsetTele": 0,
+            "hOffsetTele": 0,
+            "normalVectorTele5": [0,0.707106781,0.707106781]
+        },
+        "ldc": {
+            "calLDCD2UGrid": true,
+            "largeDistortionLens": false,
+            "calFocalLength": 5491.09631633033,
+            "calFocalLengthTele": 1276.99914333263,
+            "LDCGridSizeH": 49,
+            "LDCGridSizeV": 28,
+            "LDCCameraMatrix": [5547.389673626532, 0, 959.5, 0, 5547.389673626532, 719.5, 0, 0, 1],
+            "LDCDistCoeff": [-6.565270011062458, -61.87888768077539, 0, 0, -24.08800675423867, -6.847144730107233, -60.04333944407844, 0, 0, 0, 0, 0, 0, 0],
+            "LDCCameraMatrix_Near": [3766.818548355835, 0, 959.5, 0, 3766.818548355835, 719.5, 0, 0, 1],
+            "LDCDistCoeff_Near": [-19.05536538771619, 102.5927657921945, 0, 0, 18.27738148548536, -19.22787941844368, 105.9489535678012, 0, 0, 0, 0, 0, 0, 0]
+        },
+        "fovc": {
+            "ifovcCalAfcode": [899, 800, 700, 600, 500, 400, 300, 200, 100, 0],
+            "ifovcCalScaleRation": [1.009365929616380, 1.0, 0.990190944315738, 0.978291237088499, 0.964974579143476, 0.953156620658952, 0.940948008654119, 0.930218154378063, 0.920533032956186, 0.912668965355931],
+            "ifovcCalDelayVSFrm": -14412091,
+            "ifovcMaxCode": 899
+        },
+        "param": {
+            "disMinAfDistance": 0.5,
+            "disMaxAfVarance": 0.5,
+            "dynamicMarginFlag": 3,
+            "dynamicMarginEndZoom": 1,
+            "lowLightCompDarkStabRatio": 0.9,
+            "lowLightCompDarkExpoDur": 20000000,
+            "binningMaxOFECropUserZoom": 15,
+            "maxOptZoomRatio": 4.299,
+            "minOptZoomRatio": 3.075,
+            "lensOriginZoomRatio": 4.3,
+            "teleOriginalZoom": 4.3,
+            "disMaxShiftDiffGyro": 15,
+            "disMinGradAbsMean": 40,
+            "expGain": 0.5
+        }
+    },
+    "3": {
+        "name": "UWLensConf",
+        "switch": {
+            "debugEnableHIS": true,
+            "gridMTK_WPE": false,
+            "gridQCOM_ICA": true,
+            "debug_OPT_FixedOrientation": -1,
+            "debug_OPT_EnableBlackCornerLimit": true,
+            "useRecoverOISFilter": false,
+            "selfieMode": false,
+            "oisEnabled": false,
+            "ifovcEnabled": true,
+            "ifovcEnableScaling": true,
+            "accEnableLevelMode": true,
+            "SatEnableMode": true,
+            "disEnableMode": false,
+            "earlyCropMode": true,
+            "lowLightComp": false,
+            "frameBlurLimitforMarginEnable": false,
+            "dynamicZoomforMarginEnable": false,
+            "useLogQEnabled": false
+        },
+        "frame": {
+            "enableAdaptiveLDC": true,
+            "frmWidth": 1920,
+            "frmHeight": 1200,
+            "frmWidthBefCrop": 1920,
+            "frmHeightBefCrop": 1440,
+            "gridCntH": 11,
+            "gridCntV": 11,
+            "gridCntHapi": 35,
+            "gridCntVapi": 27
+        },
+        "gyro": {
+            "gyroMinusShutter": 72741,
+            "gyroAvgInterval": 1974130,
+            "gyroXOnCamCord": 2,
+            "gyroYOnCamCord": 1,
+            "gyroZOnCamCord": 3,
+            "calGyroTSDelayVSFrm": 3442027
+        },
+        "hall": {
+            "oisHallTSAvgInterval": 1873193,
+            "oisHallTSDelay": 311914,
+            "oisHallXOnCamCord": 2,
+            "oisHallYOnCamCord": -1,
+            "oisPixelPerHallLSB_X": 0.009125829091919987,
+            "oisPixelPerHallLSB_Y": 0.009125829091919987,
+            "xGainTele5": -1.17,
+            "yGainTele5": -0.604,
+            "wOffsetTele5": 0,
+            "hOffsetTele5": 0,
+            "normalVectorTele5": [0,0.707106781,0.707106781]
+        },
+        "ldc": {
+            "calLDCD2UGrid": true,
+            "largeDistortionLens": false,
+            "calFocalLength": 797.6155502318379,
+            "LDCGridSizeH": 49,
+            "LDCGridSizeV": 28,
+            "LDCCameraMatrix": [777.6506209207962, 0, 959.5, 0, 777.6506209207962, 719.5, 0, 0, 1],
+            "LDCDistCoeff": [-1.133208200216051, 0.3555489256785566, 0, 0, 0.0005170209811578467, -1.134916528240027, 0.3573184764955425, 0, 0, 0, 0, 0, 0, 0],
+            "LDCCameraMatrix_Near": [822.8339720248567, 0, 959.5, 0, 822.8339720248567, 719.5, 0, 0, 1],
+            "LDCDistCoeff_Near": [-1.10299069637645, 0.3799183727246741, 0, 0, -0.003487288351510245, -1.098424426157268, 0.3720114923437491, 0, 0, 0, 0, 0, 0, 0]
+        },
+        "fovc": {
+            "ifovcCalAfcode": [399, 350, 300, 250, 200, 150, 100, 50, 0],
+            "ifovcCalScaleRation": [1.0043738285070725, 1.0, 0.9947982256585423, 0.9905352377261354, 0.9848070903195252, 0.9786405249410324, 0.9728555110405128, 0.9662620645012546, 0.9600011964017886],
+            "ifovcCalDelayVSFrm": 11380948,
+            "ifovcMaxCode": 399
+        },
+        "param": {
+            "disMinAfDistance": 0.5,
+            "disMaxAfVarance": 0.5,
+            "dynamicMarginFlag": 0,
+            "dynamicMarginEndZoom": 1,
+            "lowLightCompDarkStabRatio": 0.9,
+            "lowLightCompDarkExpoDur": 20000000,
+            "lensOriginZoomRatio": 0.6
+        }
+    }
+}
