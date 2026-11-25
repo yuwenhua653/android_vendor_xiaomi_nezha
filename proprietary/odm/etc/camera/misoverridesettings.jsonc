@@ -1,0 +1,24 @@
+{
+    "DfxNcsCheckCondition": {
+        "CameraRoleWithGyro": [0, 1, 21, 20], // wide, front, ultra wide, tele
+        "CameraRoleWithAccel": [],
+        "CameraRoleWithGravity": [],
+        "CameraRoleWithAf": [],
+        "CameraRoleWithOis": [0, 20] // wide, tele
+    },
+    "DfxCheckProperty": {
+        "NcsErrorCountThreshold": 10,
+        "NcsContinuousThreshold": 2,
+        "AlgoResultErrorCountThreshold": 3,
+        "AlgoResultContinuousThreshold": 2
+    },
+    "OSDEnabled": 0,
+    "disableEvaScaler": 0,
+    "DeblurDebug": 0,
+    "DeblurYuvDump": 0,
+    // NCS sampling rate, unit: Hz
+    "ncsRates": {
+        "gyro": 416.0,
+        "accel": 416.0
+    }
+}
