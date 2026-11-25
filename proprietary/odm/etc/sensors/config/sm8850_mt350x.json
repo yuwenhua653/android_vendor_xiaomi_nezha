@@ -1,0 +1,117 @@
+{
+  "config":{
+    "hw_platform": ["MTP", "QRD", "Dragon", "Surf", "HDK", "RCM"],
+    "soc_id": ["660"]
+  },
+  "mt350x":{
+    "owner": "sns_mt350x",
+    ".focus_ring":{
+      "owner": "sns_mt350x",
+      ".config":{
+        "owner": "sns_mt350x",
+        "is_dri":{ "type": "int", "ver": "0",
+          "data": "1"
+        },
+        "hw_id":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "res_idx":{ "type": "int", "ver": "0",
+          "data": "0"
+        },
+        "sync_stream":{ "type": "int", "ver": "0",
+          "data": "0"
+        }
+      }
+    }
+  },
+  "mt350x_platform":{
+    "owner": "sns_mt350x",
+    ".config":{
+      "owner": "sns_mt350x",
+      "bus_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "bus_instance":{ "type": "int", "ver": "0",
+        "data": "4"
+      },
+      "slave_config":{ "type": "int", "ver": "0",
+        "data": "117"
+      },
+      "min_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "400"
+      },
+      "max_bus_speed_khz":{ "type": "int", "ver": "0",
+        "data": "400"
+      },
+      "reg_addr_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "dri_irq_num":{ "type": "int", "ver": "0",
+        "data": "55"
+      },
+      "irq_pull_type":{ "type": "int", "ver": "0",
+        "data": "3"
+      },
+      "irq_is_chip_pin":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "irq_drive_strength":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "irq_trigger_type":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "num_rail":{ "type": "int", "ver": "0",
+        "data": "3"
+      },
+      "rail_on_state":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "vdd_rail":{ "type": "str", "ver": "0",
+        "data": "L15B_E0"
+      },
+      "vddio_rail":{ "type": "str", "ver": "0",
+        "data": "L14B_E0"
+      },
+      "clk_in_rail":{ "type": "str", "ver": "0",
+        "data": "L11B_E0"
+      },
+      "rigid_body_type":{ "type": "int", "ver": "0",
+      "data": "0"
+      }
+    },
+    ".focus_ring":{
+      "owner": "sns_mt350x",
+      ".fac_cal":{
+        "owner": "sns_mt350x",
+        "scale":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        },
+        "target":{ "type": "flt", "ver": "0",
+          "data": "4320.0"
+        }
+      },
+      ".algo_cfg":{
+        "owner": "sns_mt350x",
+        "rotation_low_spec":{ "type": "flt", "ver": "1",
+          "data": "30.0"
+        },
+        "rotation_high_spec":{ "type": "flt", "ver": "0",
+          "data": "90.0"
+        },
+        "rotation_whole_time":{ "type": "flt", "ver": "1",
+          "data": "1500.0"
+        },
+        "rotation_inter_time":{ "type": "flt", "ver": "2",
+          "data": "350.0"
+        },
+        "cam_threshold":{ "type": "flt", "ver": "1",
+          "data": "6.0"
+        },
+        "time_threshold":{ "type": "flt", "ver": "0",
+          "data": "1.0"
+        }
+      }
+    }
+  }
+}

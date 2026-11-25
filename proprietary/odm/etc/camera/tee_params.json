@@ -1,0 +1,265 @@
+{
+    "global": {
+        "processing_mode": "PARALLEL",
+        "bypass_rules": [
+            {
+                "sensor_types": ["WIDE", "ULTRA_WIDE", "FRONT_WIDE", "FRONT_ULTRA_WIDE"],
+                "enabled": true
+            },
+            {
+                "zoom_ranges": [
+                    {"min": -99.0, "max": 3.2}
+                ],
+                "enabled": true
+            },
+            {
+                "sensor_types": ["TELE", "SUPER_TELE"],
+                "sensor_modes": ["QUAD"],
+                "zoom_ranges": [
+                    {"min": 4.3, "max": 20.0}
+                ],
+                "enabled": false
+            }
+        ]
+    },
+    "parameter_sets": [
+        {
+            "name": "default_wide",
+            "sensor_types": ["WIDE", "ULTRA_WIDE", "FRONT_WIDE", "FRONT_ULTRA_WIDE"],
+            "llf": {
+                "enabled": true,
+                "sigma": 0.05,
+                "fact": 0.5,
+                "n": 10
+            },
+            "iebpt": {
+                "enabled": true,
+                "radius": 3,
+                "sigma1": [1.0, 2.0, 4.0],
+                "weights": [3.5, 0.25, 0.25]
+            },
+            "fusion": {
+                "shot_noise": 0.0000408,
+                "gauss_noise_variance": 0.00000050,
+                "mask_thr": 1023.0,
+                "alpha": {
+                    "default": 0.05,
+                    "4x": 0.05,
+                    "10x": 0.05,
+                    "20x": 0.05,
+                    "4x_quad": 0.05,
+                    "10x_quad": 0.05,
+                    "20x_quad": 0.05,
+                    "4x_face": 0.05,
+                    "10x_face": 0.05,
+                    "20x_face": 0.05,
+                    "4x_concert": 0.05,
+                    "10x_concert": 0.05,
+                    "20x_concert": 0.05
+                },
+                "mask_thr1": 51,
+                "fusion_weights": {
+                    "default": 2.0,
+                    "4x": 2.0,
+                    "10x": 2.0,
+                    "20x": 2.0,
+                    "4x_quad": 2.0,
+                    "10x_quad": 2.0,
+                    "20x_quad": 2.0,
+                    "4x_face": 2.0,
+                    "10x_face": 2.0,
+                    "20x_face": 2.0,
+                    "4x_concert": 2.0,
+                    "10x_concert": 2.0,
+                    "20x_concert": 2.0
+                }
+            },
+            "pqe": {
+                "models": {
+                    "default": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "10x": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "20x": {
+                        "model_path": "/odm/etc/camera/pqe_model_20x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x_quad": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x_quad.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "10x_quad": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_quad.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "20x_quad": {
+                        "model_path": "/odm/etc/camera/pqe_model_20x_quad.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x_face": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x_face.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "10x_face": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_face.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "20x_face": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_face.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x_concert": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x_face.minn",
+                        "edge_blend_weight": 0.1
+                    },
+                    "10x_concert": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_face.minn",
+                        "edge_blend_weight": 0.1
+                    },
+                    "20x_concert": {
+                        "model_path": "/odm/etc/camera/pqe_model_20x_face.minn",
+                        "edge_blend_weight": 0.1
+                    }
+                },
+                "zoom_thresholds": {
+                    "4x": 1.0,
+                    "10x": 4.5, 
+                    "20x": 10.5
+                },
+                "input_channels": 1,
+                "sharp_sigma": 0.1,
+                "noise_sigma": 0.1
+            },
+            "general": {
+                "dump_level": 1
+            }
+        },
+        {
+            "name": "default_tele",
+            "sensor_types": ["TELE", "SUPER_TELE"],
+            "llf": {
+                "enabled": true,
+                "sigma": 0.05,
+                "fact": 0.5,
+                "n": 10
+            },
+            "iebpt": {
+                "enabled": true,
+                "radius": 3,
+                "sigma1": [1.0, 2.0, 4.0],
+                "weights": [0.5, 0.25, 0.25]
+            },
+            "fusion": {
+                "shot_noise": 0.0000408,
+                "gauss_noise_variance": 0.00000050,
+                "mask_thr": 1023.0,
+                "alpha": {
+                    "default": 0.05,
+                    "4x": 0.08,
+                    "10x": 0.05,
+                    "20x": 0.05,
+                    "4x_quad": 0.08,
+                    "10x_quad": 0.07,
+                    "20x_quad": 0.07,
+                    "4x_face": 0.05,
+                    "10x_face": 0.05,
+                    "20x_face": 0.05,
+                    "4x_concert": 0.05,
+                    "10x_concert": 0.05,
+                    "20x_concert": 0.05
+                },
+                "mask_thr1": 51,
+                "fusion_weights": {
+                    "default": 2.0,
+                    "4x": 2.3,
+                    "10x": 2.0,
+                    "20x": 2.0,
+                    "4x_quad": 2.0,
+                    "10x_quad": 2.0,
+                    "20x_quad": 2.0,
+                    "4x_face": 2.0,
+                    "10x_face": 2.0,
+                    "20x_face": 2.0,
+                    "4x_concert": 2.0,
+                    "10x_concert": 2.0,
+                    "20x_concert": 2.0
+                }
+            },
+            "pqe": {
+                "models": {
+                    "default": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "10x": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "20x": {
+                        "model_path": "/odm/etc/camera/pqe_model_20x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x_quad": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x_quad.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "10x_quad": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_face.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "20x_quad": {
+                        "model_path": "/odm/etc/camera/pqe_model_20x_quad.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x_face": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "10x_face": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_face.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "20x_face": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_face.minn",
+                        "edge_blend_weight": 0.0
+                    },
+                    "4x_concert": {
+                        "model_path": "/odm/etc/camera/pqe_model_4x_face.minn",
+                        "edge_blend_weight": 0.1
+                    },
+                    "10x_concert": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_quad.minn",
+                        "edge_blend_weight": 0.1
+                    },
+                    "20x_concert": {
+                        "model_path": "/odm/etc/camera/pqe_model_10x_quad.minn",
+                        "edge_blend_weight": 0.1
+                    }
+                },
+                "zoom_thresholds": {
+                    "4x": 1.0,
+                    "10x": 6.0,
+                    "20x": 35.0
+                },
+                "input_channels": 1,
+                "sharp_sigma": 0.1,
+                "noise_sigma": 0.1
+            },
+            "general": {
+                "dump_level": 0
+            }
+        }
+    ]
+}

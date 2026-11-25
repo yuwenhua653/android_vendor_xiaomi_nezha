@@ -1,0 +1,469 @@
+/*
+device:goku
+*/
+
+{
+    // SAT fallback settings
+    "SatFallback": {
+        "satFallbackSwitch": 3,
+        "disFbZoomRatio": "1:3.4:3.4:20.0|0:0:3.4:20.0",
+        "luxFbZoomRatio": "1:3.4:3.4:20.0|0:0:3.4:20.0",
+        "satFallbackUT2T": "0:0:9999:9999|0:0:9999:9999",
+        "satFallbackUT2W": "0:0:9999:9999|0:0:9999:9999",
+        "satFallbackT2W": "30:40:560:530|30:40:530:500",
+        "satFallbackW2UW": "13:19:480:530|0:0:9999:9999",
+        "satFallbackDelta": "5:10:0:0:0|5:10:0:0:0",
+
+        // bokeh
+        "satBokehFallbackSwitch": 2,
+        "disBokehFbZoomRatio": "0:0:0:0:0:0:0:0|0:0:0:0:0:0:0:0",
+        "luxBokehFbZoomRatio": "0:0:3.4:6.1:0:0:0:0|0:0:0:0:0:0:0:0",
+        "satBokehFallbackUT2T": "0:0:9999:9999|0:0:9999:9999",
+        "satBokehFallbackUT2W": "0:0:9999:9999|0:0:9999:9999",
+        "satBokehFallbackT2W": "0:0:520:480|0:0:9999:9999"
+    },
+    // InSensorZoom settings
+    "InSensorZoom": {
+        "enableInSensorZoom": true,
+        // Wide: 0x02 Tele3x: 0x04 Tele5x: 0x08
+        "ISZEnableCameraRole": 6,
+        // Zoom support range threshold: Wide , Tele , UltraTele, todo:static meta
+        "ISZThresholdZoomRange": "2.0:19.9999:8.6:120.1:0:0",
+        // Correponding sensor condition threshold: Wide , Tele , UltraTele
+        "ISZThresholdInterval": "1:360:400|1:340:370",
+        // Video correponding sensor condition threshold: Wide , Tele , UltraTele
+        "VideoISZThresholdInterval": "1:360:400|1:340:370",
+        "enableVideoISZ": "0:1:1:0"
+    },
+    // BinningModeWide settings
+    "BinningModeWide": {
+        "wideSHDRModeSwitchThre": "1:305:315:4:5|1:190:230:3:4",
+        "wideDXGModeSwitchThre": "1:368:380:3.8:4.6|1:390:410:2.5:3.5",
+        "wideCMSModeSwitchThre": "0:9999:9999:9999:9999|0:9999:9999:9999:9999",
+        "wideDxgModeExptimeMin": 21332,
+        // Ratio support range DXG: UW, Wide , Tele , UltraTele
+        "DXGModeRatioRange": "0:0|1.0:1.9999|0:0|0:0",
+        // Ratio support range SHDR: UW, Wide , Tele , UltraTele
+        "SHDRModeRatioRange": "0:0|1.0:1.9999|0:0|0:0"
+    },
+    "TOFConfig":{
+        "IsSet": true,
+        "TOFFov":"43.5:43.5",
+        // Uw | Wide | Tele | Tele4x (Tele4x Is Invalid)
+        "SensorTOFSetting":"3.27:-8.88:101.4:84.7|3.27:-26.88:72.8:58|-20.63:-32.03:28.57:21.72|-13.39:-3.46:20.53:15.52"
+    },
+    "StarScene": {
+        ///<  Version: 1/ 2
+        "IsSupport": true
+    },
+    "SATModeSwitch": {
+        ///<  Version: 1/ 2
+        "Version2Support": true
+    },
+    "SensorEnableDXGThreshold": {
+        //lux:adrc:Is support DXG:Is sopprt follow last sensor adrc
+        "CameraRoleUltraWide":"380:3.5:0:1",
+        "CameraRoleWide":"520:3.5:0:1",
+        "CameraRoleTele":"450:3.5:0:1",
+        "CameraRoleTele4X":"500:4.5:0:1"
+    },
+    // UltraWideSwitchModeNum settings
+    // --ModeType: The modeType corresponding to this mode, for specific definitions, refer to the McxSensorModeType enumeration class
+    // --KeepConut: The number of frames that this mode needs to meet the threshold switching condition
+    // --zoomratioMin: The minimum zoom ratio supported by this mode switching rule
+    // --zoomratioMax: The maximum zoom ratio supported by this mode switching rule
+    // --luxindexMin: Defines the minimum luxindex threshold to enter this mode
+    // --luxindexMax: Defines the maximum luxindex threshold for entering this mode
+    // --adrcgainMin: Defines the minimum adrcgain threshold to enter this mode
+    // --adrcgainMax: Defines the maximum adrcgain threshold for entering this mode
+    // -- luxMinRange: Parameter definition of luxindexMin protection interval, actual protection interval  luxindexMin+-  luxMinRange
+    // -- luxMaxRange: Parameter definition of luxindexMax protection interval, actual protection interval  luxindexMax+-  luxMaxRange
+    // -- adrcMinRange: Define the parameter definition of adrcgainMin protection zone, the actual protection zone  adrcMin+-  adrcgainMinRange
+    // -- adrcMaxRange: Define the parameters of adrcgainMax protection interval, actual protection interval  adrcMax+-  adrcgainMaxRange
+    "CameraRoleUltraWideSwitchModelist": {
+        //< captureModeNum | video30FPSModeNum | motionCaptureModeNum | video60FPSModeNum | documentMode | streetPhotographyMode | subCaptureModeNum | subScreenVid30ModeNum | subScreenVid60ModeNum | bokehMasterModeNum | bokenSlaveModeNum | LegendModeNum>
+        "SwitchModeNum":"1:3:0:1:1:0:0:0:0:0:2:1"
+    },
+    // UltraWideSwitchModeLegendlist settings
+    "CameraRoleUltraWideLegendCaselist": {
+        "modeSwitch0":"0:6:0.6:9999:0:9999:0:9999:0:0:0:0"
+    },
+    // UltraWideSwitchModeCapturelist settings
+    "CameraRoleUltraWideCaptureCaselist": {
+        "modeSwitch0":"0:6:0.6:9999:0:9999:0:9999:0:0:0:0"
+    },
+    // UltraWideSwitchModeVideo30list settings
+    "CameraRoleUltraWideVideo30FPSCaselist": {
+        "modeSwitch0":"10:6:0.6:9999:0:370:3:9999:0:10:0.5:0",
+        "modeSwitch1":"0:6:0.6:9999:0:9999:0:3:0:0:0:0.5",
+        "modeSwitch2":"0:6:0.6:9999:370:9999:3:9999:10:0:0.5:0"
+    },
+    // UltraWideSwitchModeVideo60list settings
+    "CameraRoleUltraWideVideo60FPSCaselist": {
+        "modeSwitch0":"0:6:0.6:9999:0:9999:0:9999:0:0:0:0"
+    },
+    // UltraWideSwitchModeDocumentCaselist settings
+    "CameraRoleUltraWideDocumentCaselist": {
+        "modeSwitch0":"0:6:0.6:9999:0:9999:0:9999:0:0:0:0"
+    },
+    // UltraWideSwitchModeStreetPhotographyCaselist settings
+    "CameraRoleUltraWideStreetPhotographyCaselist": {
+    },
+    "CameraRoleUltraWideBokehMasterCaselist": {
+
+    },
+    "CameraRoleUltraWideBokehSlaveCaselist": {
+        "modeSwitch0":"0:6:1:3:0:9999:0:9999:0:0:0:0",
+        "modeSwitch1":"0:6:3:6.0001:460:9999:0:9999:0:0:0:0"
+    },
+    // WideSwitchModeNum settings
+    "CameraRoleWideSwitchModelist": {
+        //< captureModeNum | video30FPSModeNum | motionCaptureModeNum | video60FPSModeNum | documentMode | streetPhotographyMode | subCaptureModeNum | subScreenVid30ModeNum | subScreenVid60ModeNum | bokehMasterModeNum | bokenSlaveModeNum | LegendModeNum>
+        "SwitchModeNum":"9:8:9:8:3:11:0:0:0:4:1:3"
+    },
+    // WideSwitchModeCapturelist settings
+    "CameraRoleWideCaptureCaselist": {
+        "modeSwitch0":"5:6:2:9999:0:470:0:4:0:15:0:0",
+        "modeSwitch1":"11:1:1:2:0:520:14.75:9999:0:10:0.75:0",
+        "modeSwitch2":"10:6:1:2:0:520:4:14.75:0:10:0.5:0.75",
+        "modeSwitch3":"10:6:2:9999:470:520:4:9999:15:10:0.5:0",
+        "modeSwitch4":"10:6:2:9999:0:470:4.5:9999:0:15:0.5:0",
+        "modeSwitch5":"0:6:1:2:520:9999:0:9999:10:0:0:0",
+        "modeSwitch6":"0:6:1:2:0:520:0:4:0:10:0:0.5",
+        "modeSwitch7":"0:6:2:9999:470:520:0:4:15:10:0:0.5",
+        "modeSwitch8":"0:6:2:9999:520:9999:0:9999:10:0:0:0"
+    },
+    // WideSwitchModeLegendlist settings
+    "CameraRoleWideLegendCaselist": {
+        "modeSwitch0":"5:6:2:9999:0:470:0:9999:0:15:0:0",
+        "modeSwitch1":"0:6:1:2:0:9999:0:9999:0:0:0:0",
+        "modeSwitch2":"0:6:2:9999:470:9999:0:9999:15:0:0:0"
+    },
+    // WideSwitchModeVideo30list settings
+    "CameraRoleWideVideo30FPSCaselist": {
+        "modeSwitch0":"5:6:2:9999:0:380:0:3:0:20:0:0.5",
+        "modeSwitch1":"12:6:2:9999:0:380:3:9999:0:20:0.5:0",
+        "modeSwitch2":"11:1:1:2:0:9999:14.75:9999:0:10:0.75:0",
+        "modeSwitch3":"10:6:2:9999:0:380:3:9999:0:20:0.5:0",
+        "modeSwitch4":"10:6:2:9999:380:9999:3:9999:20:0:0.5:0",
+        "modeSwitch5":"10:6:1:2:0:9999:3:14.75:0:10:0.5:0.75",
+        "modeSwitch6":"0:6:1:2:0:9999:0:3:0:10:0:0.5",
+        "modeSwitch7":"0:6:2:9999:380:9999:0:3:20:0:0:0.5"
+    },
+    // WideSwitchModeMotionCapturelist settings
+    "CameraRoleWideMotionCapturelist": {
+        "modeSwitch0":"5:6:2:10.0001:0:350:1:4:0:10:0:0.5",
+        "modeSwitch1":"8:6:1:2:0:500:1:4:0:10:0:0.5",
+        "modeSwitch2":"8:6:2:10.0001:350:435:1:4:10:15:0:0.5",
+        "modeSwitch3":"11:1:1:2:0:365:14.75:9999:0:15:0.75:0",
+        "modeSwitch4":"10:6:1:2:0:500:4:14.75:0:10:0.5:0.75",
+        "modeSwitch5":"10:6:1:2:365:500:14.75:9999:15:10:0.75:0",
+        "modeSwitch6":"10:6:2:10.0001:0:435:4:9999:0:15:0.5:0",
+        "modeSwitch7":"0:6:2:10.0001:435:9999:1:9999:15:0:0:0",
+        "modeSwitch8":"0:6:1:2:500:9999:1:9999:10:0:0:0"
+    },
+    // WideSwitchModeVideo60list settings
+    "CameraRoleWideVideo60FPSCaselist": {
+        "modeSwitch0":"5:6:2:9999:0:380:0:3:0:20:0:0.5",
+        "modeSwitch1":"12:6:2:9999:0:380:3:9999:0:20:0.5:0",
+        "modeSwitch2":"11:1:1:2:0:9999:14.75:9999:0:10:0.75:0",
+        "modeSwitch3":"10:6:2:9999:0:380:3:9999:0:20:0.5:0",
+        "modeSwitch4":"10:6:2:9999:380:9999:3:9999:20:0:0.5:0",
+        "modeSwitch5":"10:6:1:2:0:9999:3:14.75:0:10:0.5:0.75",
+        "modeSwitch6":"0:6:1:2:0:9999:0:3:0:10:0:0.5",
+        "modeSwitch7":"0:6:2:9999:380:9999:0:3:20:0:0:0.5"
+    },
+    // WideSwitchModeDocumentCaselist settings
+    "CameraRoleWideDocumentCaselist": {
+        "modeSwitch0":"5:6:2:9999:0:425:0:9999:0:25:0:0",
+        "modeSwitch1":"0:6:1:2:0:9999:0:9999:0:0:0:0",
+        "modeSwitch2":"0:6:2:9999:425:9999:0:9999:25:0:0:0"
+    },
+    // WideSwitchModeStreetPhotographyCaselist settings
+    "CameraRoleWideStreetPhotographyCaselist": {
+        "modeSwitch0":"5:6:2:9999:0:440:0:4:0:10:0:0",
+        "modeSwitch1":"11:1:1:1.25:0:440:14.75:9999:0:10:0.75:0",
+        "modeSwitch2":"10:6:1.25:2:0:520:4:9999:0:10:0.5:0",
+        "modeSwitch3":"10:6:1:1.25:0:520:4:14.75:0:10:0.5:0.75",
+        "modeSwitch4":"10:6:1:1.25:440:520:14.75:9999:10:10:0.75:0",
+        "modeSwitch5":"10:6:2:9999:0:440:4.5:9999:0:10:0.5:0",
+        "modeSwitch6":"0:6:1.25:2:0:520:0:4:0:10:0:0.5",
+        "modeSwitch7":"0:6:1.25:2:520:9999:0:9999:10:0:0:0",
+        "modeSwitch8":"0:6:2:9999:440:9999:0:9999:10:0:0:0",
+        "modeSwitch9":"0:6:1:1.25:0:520:0:4:0:10:0:0.5",
+        "modeSwitch10":"0:6:1:1.25:520:9999:0:9999:10:0:0:0"
+    },
+    // WideSwitchModeSubCapturelist settings
+    "CameraRoleWideSubCaptureCaselist": {
+    },
+    // WideSwitchModeSubScreenVid30list settings
+    "CameraRoleWideSubScreenVid30Caselist": {
+    },
+    // WideSwitchModeSubScreenVid60list settings
+    "CameraRoleWideSubScreenVid60Caselist": {
+    },
+    "CameraRoleWideBokehMasterCaselist": {
+        "modeSwitch0":"5:6:2:3:0:460:0:9999:0:50:0:0",
+        "modeSwitch1":"0:6:1:2:0:9999:0:9999:0:0:0:0",
+        "modeSwitch2":"0:6:2:3:460:9999:0:9999:50:0:0:0",
+        "modeSwitch3":"0:6:3:6.0001:460:9999:0:9999:0:0:0:0"
+    },
+    "CameraRoleWideBokehSlaveCaselist": {
+        "modeSwitch0":"5:6:3:6.0001:0:460:0:9999:0:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeNum settings
+    "CameraRoleTeleSwitchModelist": {
+        //< captureModeNum | video30FPSModeNum | motionCaptureModeNum | video60FPSModeNum | documentMode | streetPhotographyMode | subCaptureModeNum | subScreenVid30ModeNum | subScreenVid60ModeNum | bokehMasterModeNum | bokenSlaveModeNum | LegendModeNum>
+        "SwitchModeNum":"6:5:7:5:3:3:0:0:0:1:0:3"
+    },
+    // CameraRoleTeleSwitchModeCapturelist settings
+    "CameraRoleTeleCaptureCaselist": {
+        "modeSwitch0":"5:6:8.6:9999:0:470:0:4.8:0:15:0:0",
+        "modeSwitch1":"10:6:3.4:8.6:0:520:4:9999:0:10:0.5:0",
+        "modeSwitch2":"10:6:8.6:9999:0:470:5:9999:0:15:0.2:0",
+        "modeSwitch3":"0:6:3.4:8.6:0:520:0:4:0:10:0:0.5",
+        "modeSwitch4":"0:6:3.4:8.6:520:9999:0:9999:10:0:0:0",
+        "modeSwitch5":"0:6:8.6:9999:470:9999:0:9999:15:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeLegendlist settings
+    "CameraRoleTeleLegendCaselist": {
+        "modeSwitch0":"5:6:8.6:9999:0:470:0:9999:0:15:0:0",
+        "modeSwitch1":"0:6:3.4:8.6:0:9999:0:9999:0:0:0:0",
+        "modeSwitch2":"0:6:8.6:9999:470:9999:0:9999:15:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeVideo30list settings
+    "CameraRoleTeleVideo30FPSCaselist": {
+        "modeSwitch0":"5:6:8.6:9999:0:405:0:6.5:0:15:0:0",
+        "modeSwitch1":"10:6:3.4:8.6:0:9999:3:9999:0:0:0.5:0",
+        "modeSwitch2":"10:6:8.6:9999:0:405:6:9999:0:15:0.5:0",
+        "modeSwitch3":"0:6:3.4:8.6:0:9999:0:3:0:0:0:0.5",
+        "modeSwitch4":"0:6:8.6:9999:405:9999:0:9999:15:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeMotionCapturelist settings
+    "CameraRoleTeleMotionCapturelist": {
+        "modeSwitch0":"5:6:8.6:10.0001:0:240:0:4:0:10:0:0.5",
+        "modeSwitch1":"8:6:3.4:8.6:0:440:0:4:0:10:0:0.5",
+        "modeSwitch2":"8:6:8.6:10.0001:240:440:0:4:10:10:0:0.5",
+        "modeSwitch3":"10:6:3.4:8.6:0:440:4:9999:0:10:0.5:0",
+        "modeSwitch4":"10:6:8.6:10.0001:0:440:4:9999:0:10:0.5:0",
+        "modeSwitch5":"0:6:8.6:10.0001:440:9999:0:9999:10:0:0:0",
+        "modeSwitch6":"0:6:3.4:8.6:440:9999:0:9999:10:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeVideo60list settings
+    "CameraRoleTeleVideo60FPSCaselist": {
+        "modeSwitch0":"5:6:8.6:9999:0:405:0:6.5:0:15:0:0",
+        "modeSwitch1":"10:6:3.4:8.6:0:9999:3:9999:0:0:0.5:0",
+        "modeSwitch2":"10:6:8.6:9999:0:405:6:9999:0:15:0.5:0",
+        "modeSwitch3":"0:6:3.4:8.6:0:9999:0:3:0:0:0:0.5",
+        "modeSwitch4":"0:6:8.6:9999:405:9999:0:9999:15:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeDocumentCaselist settings
+    "CameraRoleTeleDocumentCaselist": {
+        "modeSwitch0":"5:6:8.6:9999:0:440:0:9999:0:10:0:0",
+        "modeSwitch1":"0:6:8.6:9999:440:9999:0:9999:10:0:0:0",
+        "modeSwitch2":"0:6:3.4:8.6:0:9999:0:9999:0:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeStreetPhotographyCaselist settings
+    "CameraRoleTeleStreetPhotographyCaselist": {
+        "modeSwitch0":"10:6:3.4:9999:0:520:4:9999:0:10:0.5:0",
+        "modeSwitch1":"0:6:3.4:9999:0:520:0:4:0:10:0:0.5",
+        "modeSwitch2":"0:6:3.4:9999:520:9999:0:9999:10:0:0:0"
+    },
+    "CameraRoleTeleSubCaptureCaselist": {
+    },
+    "CameraRoleTeleSubScreenVid30Caselist": {
+    },
+    "CameraRoleTeleSubScreenVid60Caselist": {
+    },
+    "CameraRoleTeleBokehMasterCaselist": {
+        "modeSwitch0":"0:6:3:6.0001:0:460:0:9999:0:0:0:0"
+    },
+    "CameraRoleTeleBokehSlaveCaselist": {
+
+    },
+    // BinningModeTele settings
+    "BinningModeTele": {
+        "teleDXGModeSwitchThre": "0:9999:9999:9999:9999|0:9999:9999:9999:9999",
+        "teleLBMF1XModeSwitchThre": "0:440:460:3.5:4.5|0:9999:9999:9999:9999",
+        "teleLBMF2XModeSwitchThre": "0:440:460:3.5:4.5|0:9999:9999:9999:9999",
+        "teleLBMFModeRatioRange": "5.0:10.0:10.0:20.0"
+    },
+    //SAT PIP
+    "SatPipControlInfo": {
+        "isSatPipSupported": true,
+        // PIP role id |UW:1|W:2|T:3|UT:4|
+        "satPipCameraRoleId": 3,
+        "satPipZoomRatioStarted": 20.0
+    },
+    "OpticalZoomInfo":{
+        "opticalZoomRole":3,
+        "darkZoomMax":4.3,
+        "darkZoomLuxReduceFallback":0,
+        "zoomingFastSpeed":0.008,
+        "zoomingSpeed":0.006,
+        "zoomingSlowSpeed":0.004,
+        "zoomAnimationSpeed":0.005
+    },
+    "satZoomAnimation":{
+        // 0:beizer + powerExp dynamic model by zoomratio, 1:only powerExp model,
+        // 2:only bezier model, 3:beizer + powerExp dynamic model by distance
+        "zoomAnimationSwitch":3,
+        "FrequentClickFrameMin":10,
+        "FrequentClickFrameMax":16,
+        "DarkFrequentClickFrameMin":4,
+        "DarkFrequentClickFrameMax":6,
+        "AnimationSwitchDistanceCm":100.0,
+        // bezier model
+        "bezierCurve":"0.6:1.0:0.8:1.0",
+        "bezierAnimationFrameMin":10,
+        "bezierAnimationFrameMax":16,
+        // power-exponent model
+        "algoReserveMargin":0.92,
+        "powerExpAnimationFrameMin":10,
+        "powerExpAnimationFrameMax":16
+    },
+    "SingleOpticalZoomInfo": {
+        "enableOpticalZoom": true,
+        "opticalZoomRole": 20,
+        "lowThreshold": 3.4,
+        "highThreshold": 4.3,
+        "uiZoomMin": 3.2,
+        "uiZoomMax": 4.3,
+        "highThresholdDark": 3.2,
+        "zoomingSpeed": 0.008,
+        "zoomAnimationSpeed": 0.005
+    },
+    "masterZoomAnimation": {
+        "debugZoomEnable:": false,
+        // 0: normal, no model, 1: auto switch model base on begin and target zoom ratio,
+        // 2: only powexp model, 4: only bezier model, 8: speed switch
+        "zoomAnimationSwitch": 2,
+        // bezier model
+        "bezierCurve": "0.5:0.0:0.5:1.0",
+        "bezierAnimationZoomBegin": 4.3, // default
+        "bezierAnimationZoomEnd": 1, // default
+        "bezierAnimationFrameNums": 17,
+        "bezierOptZoomInSpeed": 0.005,
+        "bezierOptZoomOutSpeed": 0.002,
+        // power-exponent model
+        "powerExpFactor": 4.5,
+        "powerExpAnimationZoomBegin": 1.0, // default
+        "powerExpAnimationZoomEnd": 1.43, // default
+        "powerExpAnimationFrameNums": 180,
+        "powerExpOptZoomInSpeed": 0.004,
+        "powerExpOptZoomOutSpeed": 0.0005,
+        // speed switch model
+        "speedFactor": 0.72,
+        "speedAnimationZoomBegin": 3.0, // default
+        "speedAnimationZoomEnd": 4.3, // default
+        "speedAnimationFrameNums": 90,
+        "speedOptZoomInSpeed": 0.005,
+        "speedOptZoomOutSpeed": 0.0008
+    },
+    "monocularSettings":{
+        "enableMonocularZoom":true,
+        "zoomSlowDoneRatio":1.1
+    },
+    "enablePreviewFusion":1,
+    "enableZoomSync":true,
+    "enableIQAT":true,
+    "isSatFollowFingersOpt":true,
+    "modeSwitchDefault":"0:3",
+    "modeSwitchBandingDefault":"8:3",
+    "darkExposureTime":60,
+    // 3rd SAT fallback settings
+    "Sat3rdFallback": {
+        "satFallbackSwitch": 3,
+        "disFbZoomRatio": "1:3.4:3.4:20.0|0:0:3.4:15.1",
+        "luxFbZoomRatio": "1:3.4:3.4:20.0|0:0:3.4:15.1",
+        "satFallbackUT2T": "0:0:9999:9999|0:0:9999:9999",
+        "satFallbackUT2W": "0:0:9999:9999|0:0:9999:9999",
+        "satFallbackT2W": "30:40:9999:9999|30:40:9999:9999",
+        "satFallbackW2UW": "13:19:480:530|0:0:9999:9999",
+        "satFallbackDelta": "5:10:0:0:0|5:10:0:0:0"
+    },
+    "Optical3rdZoomInfo":{
+        "enableOpticalZoom":true,
+        "opticalZoomRole":3,
+        "lowThreshold":3.4,
+        "highThreshold":3.4,
+        "highThresholdDark":3.4,
+        "zoomingSpeed":0.008,
+        "zoomAnimationSpeed":0.005
+    },
+    // 3rd InSensorZoom settings
+    "In3rdSensorZoom": {
+        "enableInSensorZoom": false,
+        // Wide: 0x02 Tele3x: 0x04 Tele5x: 0x08
+        "ISZEnableCameraRole": 6,
+        // Zoom support range threshold: Wide , Tele , UltraTele, todo:static meta
+        "ISZThresholdZoomRange": "2.0:19.9999:10.0:120.1:0:0",
+        // Correponding sensor condition threshold: Wide , Tele , UltraTele
+        "ISZThresholdInterval": "1:360:400|1:340:370",
+        // Video correponding sensor condition threshold: Wide , Tele , UltraTele
+        "VideoISZThresholdInterval": "1:360:400|1:340:370",
+        "enableVideoISZ": "0:1:1:0"
+    },
+    //SAT PIP
+    "Sat3rdPipControlInfo": {
+        "isSatPipSupported": false,
+        // PIP role id |UW:1|W:2|T:3|UT:4|
+        "satPipCameraRoleId": 3,
+        "satPipZoomRatioStarted": 20.0
+    },
+    "monocular3rdSettings":{
+        "enableMonocularZoom":false,
+        "zoomSlowDoneRatio":1.1
+    },
+    "enable3rdPreviewFusion":0,
+    "isSat3rdFollowFingersOpt":false,
+
+    "3rdCameraRoleUltraWideSwitchModelist": {
+        //< captureModeNum | video30FPSModeNum | motionCaptureModeNum | video60FPSModeNum | subCaptureModeNum | subScreenVid30ModeNum | subScreenVid60ModeNum >
+        "SwitchModeNum":"1|0|0|0|0|0|0"
+    },
+    // UltraWideSwitchModeCapturelist settings
+    "3rdCameraRoleUltraWideCaptureCaselist": {
+        "modeSwitch0":"0:6:0.6:1:0:9999:0:9999:0:0:0:0"
+    },
+    // WideSwitchModeNum settings
+    "3rdCameraRoleWideSwitchModelist": {
+        //< captureModeNum | video30FPSModeNum | motionCaptureModeNum | video60FPSModeNum | subCaptureModeNum | subScreenVid30ModeNum | subScreenVid60ModeNum >
+        "SwitchModeNum":"11|0|0|0|0|0|0"
+    },
+    // WideSwitchModeCapturelist settings
+    "3rdCameraRoleWideCaptureCaselist": {
+        "modeSwitch0":"0:6:2:20:0:465:0:9999:0:20:0:0",
+        "modeSwitch1":"10:6:1.4:2:0:530:4:9999:0:50:0.5:0",
+        "modeSwitch2":"10:6:1:1.4:0:530:4:16:0:50:0.5:0.5",
+        "modeSwitch3":"10:6:1:1.4:0:530:16:9999:0:50:0.5:0",
+        "modeSwitch4":"10:6:2:20:465:530:4:9999:20:20:0.5:0",
+        "modeSwitch5":"0:6:1:1.4:530:9999:0:9999:50:0:0:0",
+        "modeSwitch6":"0:6:1.4:2:0:530:0:4:0:50:0:0.5",
+        "modeSwitch7":"0:6:1.4:2:530:9999:0:9999:50:0:0:0",
+        "modeSwitch8":"0:6:1:1.4:0:530:0:4:0:50:0:0.5",
+        "modeSwitch9":"0:6:2:20:465:530:0:4:20:20:0:0.5",
+        "modeSwitch10":"0:6:2:20:530:9999:0:9999:20:0:0:0"
+    },
+    // CameraRoleTeleSwitchModeNum settings
+    "3rdCameraRoleTeleSwitchModelist": {
+        //< captureModeNum | video30FPSModeNum | motionCaptureModeNum | video60FPSModeNum | subCaptureModeNum | subScreenVid30ModeNum | subScreenVid60ModeNum >
+        "SwitchModeNum":"4|0|0|0|0|0|0"
+    },
+    // CameraRoleTeleSwitchModeCapturelist settings
+    "3rdCameraRoleTeleCaptureCaselist": {
+        "modeSwitch0":"10:6:3:8.6:0:420:4:9999:0:50:0.5:0",
+        "modeSwitch1":"0:6:3:8.6:0:420:0:4:0:50:0:0.5",
+        "modeSwitch2":"0:6:3:8.6:420:9999:0:9999:50:0:0:0",
+        "modeSwitch3":"0:6:8.6:120.0001:0:9999:0:9999:0:0:0:0"
+    },
+    "supportTeleDXG": true,
+    "3rdCameraRoleTeleActive": {
+        "enableActive":true,
+        "streamWidth":3840,
+        "streamHeight":2160,
+        "zoomStart":2.8,
+        "zoomEnd":3.4
+    },
+    "enable3rdEarlyActivate": false
+}
