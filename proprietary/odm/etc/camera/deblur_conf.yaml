@@ -1,0 +1,146 @@
+#O1_UW
+
+system_debug_level: 1
+calFocalLength: 969.1934442698571
+calShutterDuration: 25000000
+calGyroTSDelayVSFrm: -231987
+frameTSAssumptionModeXMorQCOM: false
+frmWidth: 1920
+frmHeight: 1200
+frmWidthBefCrop: 1920
+frmHeightBefCrop: 1440
+frmMaxDeliveryDelay: 500000000
+frmOffset: 0
+frmInterval: 33333333
+largeDistortionLens: false
+calLDCD2UGrid: true
+LDCGridSizeH: 49
+LDCGridSizeV: 28
+LDCFourCorners: [0,0,1919,0,0,1079,1919,1079]
+LDCDistCoeff: [-0.5274429607819884,0.00409822207864387,0,0,-0.001774102621378527,-0.524041095576085,0,0,0,0,0,0,0,0]
+LDCCameraMatrix: [962.4861998583433,0,959.5,0,962.4861998583433,719.5,0,0,1]
+LDCMapD2U4928xy: [-44.30769230769231,1963.307692307692,49,-33.23076923076923,1472.230769230769,28]
+LDCMapExtU2D4928xy: [-44.30769230769231,1963.307692307692,49,-24.92307692307692,1103.923076923077,28]
+LDCCalError: 0.0354335434
+LDCDistRecoverRatio: 1
+gridCntH: 11
+gridCntV: 11
+gridCntHapi: 35
+gridCntVapi: 27
+gridFrmCropFctrH: 0.2
+gridFrmCropFctrV: 0.2
+gridQCOM_ICA: true
+gridMTK_WPE: false
+gridQCOM_NO_ICA: false
+gyroAvgInterval: 2205249
+gyroXOnCamCord: 2
+gyroYOnCamCord: 1
+gyroZOnCamCord: 3
+oisEnabled: false
+oisCheckMode: false
+oisPixelPerHallLSB_X: 0.009125829091919987
+oisPixelPerHallLSB_Y: 0.009125829091919987
+oisHallXOnCamCord: 2
+oisHallYOnCamCord: -1
+oisHallTSAvgInterval: 1873193
+oisHallTSDelayVSFrm: 311914
+useRecoverOISFilter: false
+earlyCropMode: false
+earlyCropRatio: 0.8333333333333334
+lowLightComp: false
+lowLightCompBrightExpoDur: 10000000
+lowLightCompBrightStabRatio: 1
+lowLightCompDarkExpoDur: 20000000
+lowLightCompDarkStabRatio: 0.9
+lowLightCompLPFWinSize: 80000000
+lowLightMotionBlurCorrectLPFFactor: 0.07000000000000001
+filterFIRKernelSize: 2000000000
+filterIIRKernalSize: 1000000000
+filterFutureTime: 1013333323
+isEOFTimeAfterExposureTim: true
+panPureLevLPFWeightTo: 2
+panPureLevLPFWeightFrom: 0.5
+predMarginGainYRati: 0.1
+predMarginCurveMi: 0.025
+predNoticablePanVelDP: 1.55
+panPauseEnable: true
+panPauseLPFWeightTo: 2.5
+panPauseLPFWeightFrom: 5
+predHalfAccPeriodAtFullFutMin: 15000000
+predHalfAccPeriodAtFullFutMax: 45000000
+predRetreatAccModeDistanc: 200000000
+previewStabLimitRatio: 0.6
+debugShowBoard: false
+debugEnableHIS: true
+debugDrawGrid: false
+debugRecordOrPreview: true
+debug_OPT_EnableBlackCornerLimit: true
+debug_OPT_FixedOrientation: -1
+# debug_OPT_WarpGridAviFile: DbgFile_WarpGrids.avi
+satRotLimitDegree: 2
+satRotLimitRatio: 1
+debug_satFlushMethod: true
+SatEnableMode: true
+frmFastFilterFactor: 0.2000000029802322
+frmSlowFilterFactor: 0.1000000014901161
+frameBlurDynamicMargin: 0.75
+hallRatioDynamicVarOffset: 0.02999999932944775
+hallRatioDynamicHallOffset: 0.01999999955296516
+hallRatioDynamicSlope: 100
+hallBoundStroke: 1400
+hallBoundWinDelay: 800000000
+frameBlurLimitExpoDark: 10000000
+disEnableMode: false
+dynamicZoomforMarginEnable: false
+instance_mode: 1
+accEnableLevelMode: false
+ifovcEnabled: false
+# only for Tele5
+Tele5GainX: -1.17
+Tele5GainY: -0.604
+Tele5OffsetW: 0
+Tele5OffsetH: 0
+Tele5NormalVector: [0,0.707106781,0.707106781]
+selfieMode: false
+frameBlurLimitforMarginEnable: false
+lapse_mode: false
+TelePreviewModel: 0
+tele_mode_enable_ratio: 0
+
+
+### Deblur parameters
+# switches
+debug_DBL_doDeblur: true
+debug_DOL_doDeoutlier: false
+debug_DBL_doPatchFusion: false
+debug_DBL_isPatchVisualize: false
+debug_use_frm_lvl_trigger: false
+debug_use_trigger: true
+deblur_y_channel: false
+
+# multi frame
+num_past_frm: 1
+num_future_frm: 0
+# patch configuration
+num_patch_rows: 13
+num_patch_cols: 15
+overlap_margin_half_w: 0
+overlap_margin_half_h: 0
+crop_margin_half_w: 0
+crop_margin_half_h: 0
+# image type
+image_type: 0 # 0: uint8, 1: P010
+yuv_or_rgb: 1 # 0: rgb, 1: yuv
+# grid related
+gridCntHOffline: 11
+gridCntVOffline: 11
+gridCntHapiOffline: 33
+gridCntVapiOffline: 25
+
+switch_dump_data: true
+switch_dump_operation_output: true
+dumpDataForDebug: false
+frmWidthAfterEIS: 1920
+frmHeightAfterEIS: 1080
+frmWidthBeforeEIS: 2400
+frmHeightBeforeEIS: 1500

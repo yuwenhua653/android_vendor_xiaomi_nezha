@@ -1,0 +1,155 @@
+{
+    "SENSORNAME_ROLEID_MAP":[
+        {
+            "sensorName": "nezha_semco_ovx10500u_wide_i",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_semco_ovx10500u_p24u128b_wide_i_eeprom",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_semco_ovx10500u_ak7316_wide_i_actuator",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_semco_ovx10500u_sem1218s_wide_i_ois",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_ofilm_ovx10500u_wide_ii",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_ofilm_ovx10500u_p24u128b_wide_ii_eeprom",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_ofilm_ovx10500u_ak7316_wide_ii_actuator",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_ofilm_ovx10500u_bu24631_wide_ii_ois",
+            "roleID": 0
+        },
+        {
+            "sensorName": "nezha_sunny_ov50m_front_i",
+            "roleID":1
+        },
+        {
+            "sensorName": "nezha_sunny_ov50m_fm24ln128i3_front_i_eeprom",
+            "roleID":1
+        },
+        {
+            "sensorName": "nezha_sunny_ov50m_aw86016csr_front_i_actuator",
+            "roleID":1
+        },
+        {
+            "sensorName": "nezha_ofilm_s5kjn5_ultra_i",
+            "roleID": 21
+        },
+        {
+            "sensorName": "nezha_ofilm_s5kjn5_ak7316_ultra_i_eeprom",
+            "roleID": 21
+        },
+        {
+            "sensorName": "nezha_ofilm_s5kjn5_ak7316_ultra_i_actuator",
+            "roleID": 21
+        },
+        {
+            "sensorName": "nezha_semco_s5khpe_tele_i",
+            "roleID": 23
+        },
+        {
+            "sensorName": "nezha_semco_s5khpe_p24u256b_tele_i_eeprom",
+            "roleID": 23
+        },
+        {
+            "sensorName": "nezha_semco_s5khpe_sem1218s_tele_i_actuator",
+            "roleID": 23
+        },
+        {
+            "sensorName": "nezha_semco_s5khpe_sem1218s_tele_i_ois",
+            "roleID": 23
+        }
+    ],
+
+    "TOMBSTONE_FUNCTION":{
+        "isEnable": false,
+        "fileNumber": 20,
+        "version" :"1.0"
+    },
+
+    "NOT_ISSUE_LIST":{
+        "NonError" : [0],
+        "not_issue" : [114019001, 1161003, 114004009, 1201005, 5023900, 1201006, 1201106,
+                        1332001, 3032301, 114004011, 1103900, 1103901, 1102300, 115004011,
+                        114019002, 114019003, 1201104]
+    },
+
+    "ALGO_MONITOR_LIST":{
+        "ALLINONE" : [1013201, 1014401, 1002301, 1001000, 1001001, 1001002, 1021101,
+                        1023200, 1311101, 1313200, 1031003, 1031004, 1043200, 2031008,
+                        2031011, 2031012, 2031702, 2041011, 2041702, 2041012, 2021006, 2031806,
+                        2021011, 2021008, 2021011, 2031702, 2021008, 2001008, 2011011, 2001011, 2111011, 2131011,
+                        2171011, 2191011, 2101008, 2101011, 
+                        1021112, 1021001, 1021100, 1021111, 1021113, 1021117, 1021118, 1022300, 1311001, 1311100, 
+                        1311111, 1311112, 1311117, 1311118, 1312001, 2021009, 2021300,
+                        1031301, 1032001, 
+                        1011007, 2001009],
+        "SmartAE" : [1081921],
+        "SOT" : [1332001],
+        "BokehCapture" : [1101004, 1101005, 1102300, 1103900, 1103901],
+        "MasterLens" : [1101004, 1101005, 1102300, 1103900, 1103901],
+        "SDSR" : [1140006],
+        "MIAF" : [1151002, 1151003, 1151005, 1153201, 1151007, 1151008,
+                    1151202, 1161003, 1161004, 1161005, 1161008, 1161009,
+                    1161010, 1163001, 1163003],
+        "MIAEC" : [1171001, 1171002, 1171200, 1172901, 1173908, 1173911],
+        "MIAWB" : [1181007, 1181008, 1181009, 1181012, 1183002],
+        "SOIS" : [1201007, 1201008, 1201009, 1201103, 1201104, 1201105],
+        "SAT" : [1211002],
+        "MialgoOptics" : [1253004, 1253005, 1253006, 1253007],
+        "SAMRTFOCUS" : [2091001, 2092001],
+        "AIBokehPreview" : [3063006, 3063007, 3063008],
+        "AIMoon" : [3022301, 3022302, 3022303],
+        "edof" : [3032301],
+        "fusion" : [3051921, 3051922, 3051923, 3052922, 3052923, 3051924, 3051925],
+        "depurple" : [4001100, 4002100],
+        "PortraitRepair" : [5013906],
+        "isvfd" : [5023900, 5022300],
+        "EIS": [154008100],
+        "Longexposure" : [2073914],
+        "DoublePhotographyVirtual" : [1102001],
+        "misc" : [114000001],
+        "Sportsfocus" : [1243200],
+        "smallpic": [153000028]
+    },
+
+    "SANITY_TEMPORARY_BLACKLIST":{
+        "ALLINONE" : [1002300, 2021300, 2031802, 1011007, 1312300, 2041802, 2041300,
+                        2031300, 2031701, 2041701],
+        "statsSW" : [114019001, 114019002],
+        "SOIS" : [1201005, 1201006],
+        "SAT" : [1211003],
+        "longexp" : [2073914],
+        "smallpic" : [153000028],
+        "allinoneSW" : [153002014],
+        "eisSW" : [154008200, 154008201, 154008202],
+        "temporary" : [154001007, 1021100, 1021118, 1312001, 1021112, 1311118, 1311112,
+                        2021009, 1312001, 1311117, 1021100, 1022001]
+    },
+
+    "SANITY_STAGE_LIST" : {
+        "STAGE_ENUM" : ["STAGE_1", "STAGE_2", "BLACKHOLE"],
+        "CURRENT_STAGE" : "STAGE_2",
+        "STAGE_1" : [],
+        "STAGE_2" : [2073914, 2031009, 2041009, 2021009, 2011009, 2001009, 2111009, 2131009, 2171009, 2191009, 2101009,
+                        1031401, 114004007],
+        "BLACKHOLE" : [920005002, 153000003, 153000004, 153000006, 153000007, 153000013, 105003002]
+    },
+
+    "BLACK_BOX_FUNCTION":{
+        "isEnable": false
+    }
+}
