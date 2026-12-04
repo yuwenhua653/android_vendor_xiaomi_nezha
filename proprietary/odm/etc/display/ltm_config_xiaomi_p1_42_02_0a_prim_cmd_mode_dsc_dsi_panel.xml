@@ -46,8 +46,8 @@
         <LuxStartPoint>0</LuxStartPoint>
     </mode>
     <mode id="2">
-        <AmbientLightToContrastStrengthTableInput>0 6 100 200 300 400 1000 6063 100000</AmbientLightToContrastStrengthTableInput>
-        <AmbientLightToContrastStrengthTableOutput>0 10 47 88 98 108 132 168 170</AmbientLightToContrastStrengthTableOutput>
+        <AmbientLightToContrastStrengthTableInput>0 6 773 1000 6063 100000</AmbientLightToContrastStrengthTableInput>
+        <AmbientLightToContrastStrengthTableOutput>0 0 47 68 92 148</AmbientLightToContrastStrengthTableOutput>
         <AmbientLightToContrastStrengthEnable>1</AmbientLightToContrastStrengthEnable>
         <BacklightReductionTableInput>164 276 1192 7777 16383</BacklightReductionTableInput>
         <BacklightReductionTableOutput>164 276 1192 7777 16383</BacklightReductionTableOutput>

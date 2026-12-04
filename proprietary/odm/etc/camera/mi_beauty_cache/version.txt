@@ -1,1 +1,1 @@
-GLES: Qualcomm, Adreno (TM) 840, OpenGL ES 3.2 V@0842.27.1 (GIT@f4e1c113f2, I2a5dcc3b1e, 1765377043) (Date:12/10/25)
+GLES: Qualcomm, Adreno (TM) 840, OpenGL ES 3.2 V@0842.44 (GIT@718a07726a, Ic95db9d944, 1780021672) (Date:05/29/26)

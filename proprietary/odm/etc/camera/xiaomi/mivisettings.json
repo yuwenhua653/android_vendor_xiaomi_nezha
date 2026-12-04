@@ -1,9 +1,9 @@
 {
-    "offlinedebugmask" : 0,
+    "offlinedebugmask" : 1,
     "Soc" : "QCOM",
-    "SupportBinaryLog": false,
-    "SupportMiviD": false,
-    "SupportMiviDCaptureDump": false,
+    "SupportBinaryLog": true,
+    "SupportMiviD": true,
+    "SupportMiviDCaptureDump": true,
     "MiviLogGroupsEnable": 49215, //0xc03f
     "OpenLIFO" : 1,
     "WatermarkDown": true,

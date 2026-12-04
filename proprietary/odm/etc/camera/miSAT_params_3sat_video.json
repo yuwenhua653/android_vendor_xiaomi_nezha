@@ -2,7 +2,7 @@
   "//": "Calib parameters",
   "StructV": {
     "paramA": "p1",
-    "paramB": 15
+    "paramB": "16_ota"
   },
 
   "StructL": {
@@ -224,7 +224,7 @@
 
   "StructO2": {
     "paramA": 1,
-    "paramB": 2.9,
+    "paramB": 3.25,
     "paramC": 50,
     "paramD": 4.0,
     "paramE": 0.1,
@@ -314,11 +314,11 @@
 
   "StructO4": {
     "paramA": 1,
-    "paramB": 4.8,
+    "paramB": 5.3,
     "paramC": 50,
     "paramD": 4.0,
     "paramE": 0.1,
-    "paramF": 2,
+    "paramF": 3,
     "paramG": 21,
     "paramH": 3,
     "paramI": 0.01,

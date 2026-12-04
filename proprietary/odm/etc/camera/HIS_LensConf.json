@@ -1,6 +1,6 @@
 {
     "phoneID": 1,
-    "version": "20251203 v1.5.7 P1",
+    "version": "20260618 v1.5.8 P1",
     "lensMap": {
         "num": 4,
         "lensMapIndex": [0,1,20,21],
@@ -53,7 +53,7 @@
             "1": {
                 "useFactoryCalibParams": true,
                 "oisHallTSAvgInterval": 1886693,
-                "oisHallTSDelay": 359615,
+                "oisHallTSDelay": -458792,
                 "oisHallXOnCamCord": -1,
                 "oisHallYOnCamCord": 2,
                 "oisPixelPerHallLSB_X": 0.0032032039605971565,

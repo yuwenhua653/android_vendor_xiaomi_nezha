@@ -108,7 +108,7 @@
         <feature feature_id="13" hw_support="0" sw_version="1" sw_enable="0" sw_mp_enable="0"/>
         <feature feature_id="14" hw_support="1" sw_version="1" sw_enable="1" sw_mp_enable="1"/>
         <feature feature_id="15" hw_support="1" sw_version="1" sw_enable="0" sw_mp_enable="0"/>
-        <feature feature_id="16" hw_support="1" sw_version="1" sw_enable="1" sw_mp_enable="1"/>
+        <feature feature_id="16" hw_support="1" sw_version="1" sw_enable="1" sw_mp_enable="0"/>
         <feature feature_id="17" hw_support="1" sw_version="1" sw_enable="0" sw_mp_enable="0"/>
         <feature feature_id="18" hw_support="1" sw_version="1" sw_enable="0" sw_mp_enable="0"/>
         <feature feature_id="19" hw_support="1" sw_version="1" sw_enable="1" sw_mp_enable="1"/>

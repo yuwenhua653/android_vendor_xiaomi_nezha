@@ -442,7 +442,7 @@ HAL_DATASPACE_V0_JFIF = 146931712,  // ((STANDARD_BT601_625 | TRANSFER_SMPTE_170
         "19": 1, // {Photographer_SINGLE_BOKEH_VENDOR_MFNR, "SinglePhotographer"},
         "20": 1, // {Photographer_SINGLE_BOKEH, "SinglePhotographer"},
         "21": 1, // {Photographer_MANUAL, "ProfessionalPhotographer"},
-        "22": 3, // {Photographer_AINR, "AINRPhotographer"},
+        "22": 4, // {Photographer_AINR, "AINRPhotographer"},
         "23": 6, // {Photographer_HD_AINR, "HdAINRPhotographer"},
         "24": 2, // {Photographer_HD_UPSCALE, "RemosaicMfnrPhotographer"},
         "25": 1, // {Photographer_HD_MFNR, "HdMFNRPhotographer"},

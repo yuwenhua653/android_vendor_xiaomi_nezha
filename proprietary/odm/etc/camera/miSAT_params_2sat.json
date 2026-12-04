@@ -2,7 +2,7 @@
   "//": "Calib parameters",
   "StructV": {
     "paramA": "p1",
-    "paramB": 15
+    "paramB": "16_ota"
   },
 
   "StructL": {

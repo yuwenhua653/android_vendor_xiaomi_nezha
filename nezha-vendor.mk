@@ -1,3 +1,8 @@
+# C2: Finish stock407 blob fixups before building.
+ifneq ($(wildcard vendor/xiaomi/nezha/stock407-fixups.pending.json),)
+$(error C2: stock407 ELF fixups are pending; run python3 generate_vendor_stock407.py --finish-staged on Linux)
+endif
+
 #
 # Automatically generated file. DO NOT MODIFY
 #
@@ -96,13 +101,13 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/PRT_compressed.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/PRT_compressed.bin \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/SNSC_HPE_LBMF_Debanding.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/SNSC_HPE_LBMF_Debanding.minn \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/SNSC_OV50X_LBMF_Debanding.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/SNSC_OV50X_LBMF_Debanding.minn \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_class_all.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_all.dlc \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_class_human.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_human.dlc \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_classify.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_classify.dlc \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_detect_1st.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_1st.dlc \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_detect_2nd.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_2nd.dlc \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_detect_3rd.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_3rd.dlc \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_saliency.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_saliency.dlc \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_class_all.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_all.minn \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_class_human.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_human.minn \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_classify.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_classify.minn \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_detect_1st.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_1st.minn \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_detect_2nd.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_2nd.minn \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_detect_3rd.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_3rd.minn \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/af_saliency.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_saliency.minn \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/ai_deblur_1080.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/ai_deblur_1080.minn \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/ai_deblur_720.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/ai_deblur_720.minn \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/aiassistae_Albedo.json:$(TARGET_COPY_OUT_ODM)/etc/camera/aiassistae_Albedo.json \
@@ -141,7 +146,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/cameradfx_config.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameradfx_config.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/cameraopt.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/cameraopt_perf.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_perf.json \
-    vendor/xiaomi/nezha/proprietary/odm/etc/camera/cameraopt_reclaim.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_reclaim.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/cameraopt_reservemem.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_reservemem.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/cameraopt_vendor.json:$(TARGET_COPY_OUT_ODM)/etc/camera/cameraopt_vendor.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/camerascene.json:$(TARGET_COPY_OUT_ODM)/etc/camera/camerascene.json \
@@ -828,6 +832,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/thirdpartysnapshotjpegr.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/thirdpartysnapshotjpegr.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_74380B.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_74380B.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_B66E18.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_B66E18.webp \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_CCFFFFFF.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_CCFFFFFF.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_CE9238.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_CE9238.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_DE1010.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_DE1010.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_E2433B.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/17_ultra_by_leica_xiaomi_E2433B.webp \
@@ -846,6 +851,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/MiSans-Regular.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSans-Regular.ttf \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/MiSansArabicVF.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSansArabicVF.ttf \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/MiSansTibetanVF.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSansTibetanVF.ttf \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/MiSansVF.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/MiSansVF.ttf \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/Noto-COLRv1-emojicompat.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/Noto-COLRv1-emojicompat.ttf \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/Oxanium-Medium.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/Oxanium-Medium.ttf \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/ic_cv_film_logo.png:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/ic_cv_film_logo.png \
@@ -950,6 +956,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/ic_wp_zhang_jia_jie.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/ic_wp_zhang_jia_jie.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_74380B.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_74380B.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_B66E18.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_B66E18.webp \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_CCFFFFFF.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_CCFFFFFF.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_CE9238.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_CE9238.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_DE1010.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_DE1010.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_E2433B.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_E2433B.webp \
@@ -964,6 +971,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_white_shadow.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_white_shadow.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_yellow.webp:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/leitzphone_powered_by_xiaomi_xiaomi_yellow.webp \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/noise_logo.png:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/noise_logo.png \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/oxanium_bold.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/oxanium_bold.ttf \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/oxanium_medium.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/oxanium_medium.ttf \
+    vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomi/watermark/oxanium_regular.ttf:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/watermark/oxanium_regular.ttf \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomiSceneDetection.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomiSceneDetection.xml \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xiaomismartaeconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomismartaeconfig.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/camera/xmdevcamrfcfg.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xmdevcamrfcfg.json \
@@ -1976,6 +1986,17 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/lib64/bm6a81v08s14n99.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n99.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/aon_front_i_1.pb:$(TARGET_COPY_OUT_ODM)/lib64/camera/aon_front_i_1.pb \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/aon_rear_i_2.pb:$(TARGET_COPY_OUT_ODM)/lib64/camera/aon_rear_i_2.pb \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/bitmlconfig.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/camxfl115indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxfl115indices.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/camxfl300v1indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxfl300v1indices.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/camxfl300v2indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxfl300v2indices.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/camxflcustom300indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxflcustom300indices.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/chifdnodeconfig.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/chifdnodeconfig.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.ofe.profiledb.default.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.ofe.profiledb.default.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.ofe.profiledb.sm8850.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.ofe.profiledb.sm8850.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.sensormodule.nezha_ofilm_ovx10500u_wide_as1_ii.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.nezha_ofilm_ovx10500u_wide_as1_ii.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.sensormodule.nezha_ofilm_ovx10500u_wide_ii.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.nezha_ofilm_ovx10500u_wide_ii.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.sensormodule.nezha_ofilm_s5kjn5_ultra_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.nezha_ofilm_s5kjn5_ultra_i.bin \
@@ -1983,11 +2004,19 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.sensormodule.nezha_semco_ovx10500u_wide_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.nezha_semco_ovx10500u_wide_i.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.sensormodule.nezha_semco_s5khpe_tele_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.nezha_semco_s5khpe_tele_i.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.sensormodule.nezha_sunny_ov50m_front_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.sensormodule.nezha_sunny_ov50m_front_i.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.tuned.default.canoe.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.default.canoe.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.tuned.nezha_ofilm_ovx10500u_wide_ii.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.nezha_ofilm_ovx10500u_wide_ii.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.tuned.nezha_ofilm_s5kjn5_ultra_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.nezha_ofilm_s5kjn5_ultra_i.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.tuned.nezha_semco_ovx10500u_wide_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.nezha_semco_ovx10500u_wide_i.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.tuned.nezha_semco_s5khpe_tele_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.nezha_semco_s5khpe_tele_i.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/camera/com.qti.tuned.nezha_sunny_ov50m_front_i.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/com.qti.tuned.nezha_sunny_ov50m_front_i.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/fdconfigoffline.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigoffline.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreview.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreviewlite.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigsecure.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideo.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideolite.bin \
+    vendor/xiaomi/nezha/proprietary/odm/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/qfdserviceconfig.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/gaussianfiltcoeff.bin:$(TARGET_COPY_OUT_ODM)/lib64/gaussianfiltcoeff.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/outconvfiltcoeff.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeff.bin \
     vendor/xiaomi/nezha/proprietary/odm/lib64/outconvfiltcoeffcq2x2.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffcq2x2.bin \
@@ -2004,28 +2033,79 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_2.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_2.bin \
     vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_3.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_3.bin \
     vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_4.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_4.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_5.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_5.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/camxfl115indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl115indices.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/camxfl300v1indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v1indices.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/camxfl300v2indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v2indices.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/camxflcustom300indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxflcustom300indices.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/chifdnodeconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/chifdnodeconfig.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.default.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.sm8850.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/com.qti.tuned.default.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.default.canoe.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/fdconfigoffline.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigoffline.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreviewlite.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigsecure.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin \
-    vendor/xiaomi/nezha/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin
+    vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_5.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_5.bin
 
 PRODUCT_PACKAGES += \
+    libAIHDIcon \
+    libRecordCNN \
+    libSNPESample \
+    libcamera2ndk_vendor \
+    libcameraobserver \
+    libcameraopt \
+    libcld80211 \
+    libdng_sdk-nezha \
+    libhidparser \
+    libjson \
+    libmialgo \
+    libnova \
+    libopencl_loader \
+    libopencv_core \
+    libopencv_imgproc \
+    libproj_qmot_tracker \
+    libproj_sot \
+    libqti_vndfwk_detect_vendor \
+    libsensorndkbridge \
+    libtinycompress \
+    libultrasound_notify \
+    libvmmem \
+    libwpa_client \
+    libDLDPP_skel \
+    libHexlpQnnHtp \
+    libHexlpQnnSystem \
+    libVppFrcQnnHtp \
+    libdspCV_skel \
+    libfastcvadsp \
+    libfastcvdsp_skel \
+    libnsp_ipc_cdsp_skel \
+    libnspextensioncopyprovider \
+    libnspextensionfrcprovider \
+    libnspextensiongenericqnnprovider \
+    libnspextensionsuperresolutionprovider \
+    libscveT2T_skel \
+    libsvDescMatchImpl_dsp_skel \
+    libsvDescMatch_dsp \
+    libsvdsp \
+    libvpp_frc \
+    libvpp_gfrc_networks \
+    libvpp_svc_skel \
+    vendor.qti.hardware.agm-V1-ndk \
+    vendor.xiaomi.hardware.aidl.intentaware-V1-ndk \
+    vendor.xiaomi.hardware.aon-V1-ndk \
+    vendor.xiaomi.hardware.aon.auth-V1-ndk \
+    vendor.xiaomi.hardware.camera.injection-V1-ndk \
+    vendor.xiaomi.hardware.camera.injection-client \
+    vendor.xiaomi.hardware.camera.injection-service \
+    vendor.xiaomi.hardware.camera.synthetic-V1-ndk \
+    vendor.xiaomi.hardware.camera.synthetic-impl \
+    vendor.xiaomi.sensor.camera-V1-ndk \
+    vendor_lib_rfsa_adsp_chre_qsh_shim_so \
+    vendor_lib_rfsa_adsp_libmi_vvc_lpf_skel_so \
+    com.qti.actuator.nezha_ofilm_ovx10500u_ak7316_wide_ii_actuator \
+    com.qti.actuator.nezha_ofilm_s5kjn5_ak7316_ultra_i_actuator \
+    com.qti.actuator.nezha_semco_ovx10500u_ak7316_wide_i_actuator \
+    com.qti.actuator.nezha_semco_s5khpe_sem1218s_tele_i_actuator \
+    com.qti.actuator.nezha_sunny_ov50m_aw86016csr_front_i_actuator \
+    com.qti.eeprom.nezha_ofilm_ovx10500u_p24u128b_wide_ii_eeprom \
+    com.qti.eeprom.nezha_ofilm_s5kjn5_p24u128_ultra_i_eeprom \
+    com.qti.eeprom.nezha_semco_ovx10500u_p24u128b_wide_i_eeprom \
+    com.qti.eeprom.nezha_semco_s5khpe_p24u256b_tele_i_eeprom \
+    com.qti.eeprom.nezha_sunny_ov50m_fm24ln128i3_front_i_eeprom \
+    com.qti.sensor.nezha_ofilm_ovx10500u_wide_ii \
+    com.qti.sensor.nezha_ofilm_s5kjn5_ultra_i \
+    com.qti.sensor.nezha_semco_ovx10500u_wide_i \
+    com.qti.sensor.nezha_semco_s5khpe_tele_i \
+    com.qti.sensor.nezha_sunny_ov50m_front_i \
+    com.qti.zoom.nezha_semco_s5khpe_sem1218s_tele_i_zoom \
     com.mi.node.fd \
     com.mi.node.mimovie \
     com.mi.node.mioisverify \
@@ -2066,6 +2146,7 @@ PRODUCT_PACKAGES += \
     com.qti.node.hdralign \
     com.qti.node.hybrid \
     com.qti.node.itofpreprocess \
+    com.qti.node.ldc \
     com.qti.node.mctfalign \
     com.qti.node.memcpy \
     com.qti.node.ml \
@@ -2127,8 +2208,16 @@ PRODUCT_PACKAGES += \
     com.qtistatic.stats.af \
     com.qtistatic.stats.awb \
     com.qtistatic.stats.pdlib \
+    com.xiaomi.node.alpha_blending \
+    com.xiaomi.node.deblur \
     com.xiaomi.node.misv2 \
     com.xiaomi.node.misv3 \
+    com.xiaomi.stats.aec \
+    com.xiaomi.stats.af \
+    com.xiaomi.stats.awb \
+    com.xiaomi.stats.pdlib \
+    com.xiaomi.stats.sceneseg \
+    libawbcore \
     libcamxdummysatsnapshotfusionwrapper \
     libcamxdummysatsoftwarefusionwrapper \
     libcamxdummysatwrapper \
@@ -2136,7 +2225,114 @@ PRODUCT_PACKAGES += \
     libcamxoemsatwrapper \
     libdepthmapwrapper_itof \
     libdepthmapwrapper_secure \
+    libmiaec \
+    libmiclassifylight \
+    libmipurecolor \
+    libstats.afalgo \
+    libstats.aipdlib \
+    libstats.pdlib \
+    com.xiaomi.plugin.GestureEffects \
+    com.xiaomi.plugin.arcsoftAP \
+    com.xiaomi.plugin.arcsoftPT \
+    com.xiaomi.plugin.arcsoftSSSH \
+    com.xiaomi.plugin.capbokeh \
+    com.xiaomi.plugin.capdepth \
+    com.xiaomi.plugin.capdepthrefine \
+    com.xiaomi.plugin.frontbokeh \
+    com.xiaomi.plugin.ldc \
+    com.xiaomi.plugin.mialgoallinone \
+    com.xiaomi.plugin.midualcamallinone \
+    com.xiaomi.plugin.sdsr \
+    libchxlogicalcameratable \
     libmicamvendorcustom \
+    com.xiaomi.plugin.anchor \
+    com.xiaomi.plugin.arcsoftvideobokeh \
+    com.xiaomi.plugin.deflicker2 \
+    com.xiaomi.plugin.depurple \
+    com.xiaomi.plugin.dsac \
+    com.xiaomi.plugin.ecdsnapshotdet \
+    com.xiaomi.plugin.edof \
+    com.xiaomi.plugin.ehdrdecompand \
+    com.xiaomi.plugin.extendbuffer \
+    com.xiaomi.plugin.filmnoise \
+    com.xiaomi.plugin.filter \
+    com.xiaomi.plugin.gainmap \
+    com.xiaomi.plugin.gainmapPostProc \
+    com.xiaomi.plugin.gpu \
+    com.xiaomi.plugin.heifedit \
+    com.xiaomi.plugin.intelligentfocus \
+    com.xiaomi.plugin.jpegrAggr \
+    com.xiaomi.plugin.legendST \
+    com.xiaomi.plugin.losslessjpeg \
+    com.xiaomi.plugin.memcpyCustomization \
+    com.xiaomi.plugin.mialgoanchor \
+    com.xiaomi.plugin.mialgooptics \
+    com.xiaomi.plugin.mibeautydeformation \
+    com.xiaomi.plugin.mileicafilter \
+    com.xiaomi.plugin.miskinbeautifier \
+    com.xiaomi.plugin.misv2 \
+    com.xiaomi.plugin.misv3 \
+    com.xiaomi.plugin.mitie \
+    com.xiaomi.plugin.movieeffect \
+    com.xiaomi.plugin.pack2unpack \
+    com.xiaomi.plugin.pixman \
+    com.xiaomi.plugin.portraitrepair \
+    com.xiaomi.plugin.psmetasplit \
+    com.xiaomi.plugin.quality \
+    com.xiaomi.plugin.remosaic \
+    com.xiaomi.plugin.singlebokehpreview \
+    com.xiaomi.plugin.supermoon \
+    com.xiaomi.plugin.swflip \
+    com.xiaomi.plugin.swjpegencode \
+    com.xiaomi.plugin.videofilter \
+    com.xiaomi.plugin.watermark \
+    com.xiaomi.plugin.watermarkV2 \
+    com.xiaomi.plugin.yuv2Heic \
+    com.xiaomi.plugin.yuvresize \
+    com.xiaomi.plugin.asd \
+    com.xiaomi.plugin.memcpy \
+    com.xiaomi.plugin.mifacealignpreview \
+    com.xiaomi.plugin.miskinbeautifierpreview \
+    com.xiaomi.plugin.offcamawbideal \
+    com.xiaomi.plugin.offcamb2y \
+    com.xiaomi.plugin.offcamformatconvertor \
+    com.xiaomi.plugin.offcamheic \
+    com.xiaomi.plugin.offcamjpeg \
+    com.xiaomi.plugin.offcammfnr \
+    com.xiaomi.plugin.offcammlawb \
+    com.xiaomi.plugin.offcamtintless \
+    com.xiaomi.plugin.offcamyuveis \
+    com.xiaomi.plugin.offcamyuvreprocess \
+    com.xiaomi.plugin.offcamyuvsplit \
+    com.xiaomi.plugin.offlineawbideal \
+    com.xiaomi.plugin.offlineb2y \
+    com.xiaomi.plugin.offlineehdr \
+    com.xiaomi.plugin.offlineformatconvertor \
+    com.xiaomi.plugin.offlinehdrraw2y \
+    com.xiaomi.plugin.offlineheic \
+    com.xiaomi.plugin.offlinei2y \
+    com.xiaomi.plugin.offlinejpeg \
+    com.xiaomi.plugin.offlinemfnr \
+    com.xiaomi.plugin.offlinemlawb \
+    com.xiaomi.plugin.offlinetintless \
+    com.xiaomi.plugin.offlinetintlesshdr \
+    com.xiaomi.plugin.offlineyuveis \
+    com.xiaomi.plugin.offlineyuvreprocess \
+    com.xiaomi.plugin.offlineyuvsplit \
+    com.xiaomi.plugin.offlineyuvwarp \
+    com.xiaomi.plugin.previewldc \
+    com.xiaomi.zsl.ainr \
+    com.xiaomi.zsl.bokehsmartae \
+    com.xiaomi.zsl.default \
+    com.xiaomi.zsl.ecd \
+    com.xiaomi.zsl.ell \
+    com.xiaomi.zsl.fusion \
+    com.xiaomi.zsl.hdr \
+    com.xiaomi.zsl.leica \
+    com.xiaomi.zsl.mfnr \
+    com.xiaomi.zsl.nightmotion \
+    com.xiaomi.zsl.single \
+    com.xiaomi.zsl.sr \
     camx.device-impl \
     camx.provider-impl \
     com.qti.camx.chiiqutils \
@@ -2194,6 +2390,8 @@ PRODUCT_PACKAGES += \
     com.xiaomi.camhal.submodel.chifrag \
     com.xiaomi.camhal.submodel.ecfrag \
     com.xiaomi.camhal.use_overlap \
+    com.xiaomi.capability.bokeh.adapter \
+    com.xiaomi.capability.bokeh \
     com.xiaomi.customlogger \
     com.xiaomi.immunesystem.bigdata \
     com.xiaomi.immunesystem.bigdata2 \
@@ -2203,7 +2401,9 @@ PRODUCT_PACKAGES += \
     com.xiaomi.immunesystem.hook.camx \
     com.xiaomi.immunesystem.hook.mivi \
     com.xiaomi.immunesystem.hook.mtkhal \
+    com.xiaomi.jpegop \
     com.xiaomi.messagecenter \
+    com.xiaomi.plugin.ecdengine \
     com.xiaomi.stub.camx \
     com.xiaomi.stub.chi \
     com.xiaomi.stubv1.camx \
@@ -2215,17 +2415,26 @@ PRODUCT_PACKAGES += \
     camera.qcom \
     com.qti.chi.offline \
     com.qti.chi.override \
+    fingerprint.goodix_us2.default \
+    fingerprint.qcom_us.default \
     immunesystem.db.sqlite3 \
     libAF \
-    libAIHDIcon \
+    libAncHumanPreviewBokeh \
+    libCNamaSDK_Camera \
+    libDISAlgos \
     libDlhookDumpStates \
     libGenie \
+    libHISCppAlgos \
+    libIMTCppAlgos \
+    libLMSceneSeg \
+    libLMSceneSeg_SOT \
+    libMiEmojiEffect \
+    libMiMotion \
     libMiPhotoFilter \
+    libMiStereoFactoryCalibAnalyzeBin_qual \
+    libMiVideoFilter \
     libPlatformValidatorShared \
-    libRecordCNN \
-    libSEGModel \
     libSNPE \
-    libSNPESample \
     libSnpeDspV66Stub \
     libSnpeHta \
     libSnpeHtpPrepare \
@@ -2241,18 +2450,38 @@ PRODUCT_PACKAGES += \
     libSnpeHtpV79Stub \
     libSnpeHtpV81CalculatorStub \
     libSnpeHtpV81Stub \
+    libabnormal_img_dectect \
+    libaiassistae \
+    libaiawb \
     libaidenoiser \
     libaidenoiserv2 \
+    libaispalgoprocessor \
     libaisr \
+    libanc_edof \
+    libanc_edof_checker \
+    libanc_objdetection \
+    libanc_single_bokeh \
+    libanc_supermoon \
+    libarc.ion \
+    libarc_aisp \
+    libarcsoft_astronomical_photography \
+    libarcsoft_intelligent_focus \
+    libarcsoft_pic_trace \
+    libarcsoft_qnnhtp \
+    libarcsoft_raw_sr \
+    libarcsoft_scbokeh_video \
+    libarcsoft_starshotstacking_handheld \
+    libarcsoft_stellartrack_raw \
+    libarcsoft_turbo_fusion_raw_portrait_super_night \
+    libarcsoft_turbo_hdr_grf \
+    libarcsoft_turbo_hdr_raw \
+    libarcsoft_turbo_hdr_raw_portrait \
     libauto_focus_stark \
     libbitmlengine \
     libbitmlenginev2 \
     libcamera.xiaomi.catchlog \
-    libcamera2ndk_vendor \
     libcamerabuffer \
     libcameraheif \
-    libcameraobserver \
-    libcameraopt \
     libcameraopt_stub \
     libcamlog \
     libcamxasyncdumpmanager \
@@ -2289,7 +2518,6 @@ PRODUCT_PACKAGES += \
     libchilog \
     libchinodeevautils \
     libchinodehmeutils \
-    libcld80211 \
     libcom.qti.chinodeutils \
     libcom.xiaomi.attribute \
     libcom.xiaomi.cam.miexifmgr \
@@ -2313,12 +2541,20 @@ PRODUCT_PACKAGES += \
     libcom.xiaomi.signaltrigger \
     libcom.xiaomi.threadpool \
     libcom.xiaomi.timer \
-    libdng_sdk-nezha \
+    libdlrmsc \
+    libdsac_yuv_resize \
     libdscaalgo \
+    libdynamicelvss \
+    libecdpreproc \
     libecoengine \
     libfastmessage \
-    libheichal \
-    libhidparser \
+    libframemasterintf \
+    libfuai_Camera \
+    libgf_hal \
+    libgyro_deblur \
+    libhandgesture.arcsoft \
+    libharbo \
+    libharbo_se \
     libhme \
     libhwliqinterface2 \
     libhwlispcffdump \
@@ -2327,324 +2563,21 @@ PRODUCT_PACKAGES += \
     libipebpsstriping480 \
     libiqdbgmgr \
     libisphwsetting \
-    libjson \
     liblegendmsg \
     liblocalFlickerDet \
+    libmage \
     libmctfengine_stub \
+    libmetadataHelper \
     libmetatagwrapper \
     libmfGhostDetection \
-    libmialgo \
-    libmialgo_ai_vision \
-    libmialgoengine \
-    libmialgoengine_custom \
-    libmicamGlobalPool \
-    libmicamera_adapter \
-    libmicamera_aidl_device \
-    libmicamera_aidl_device_adaptor \
-    libmicamera_aidl_provider \
-    libmicamera_aidl_utils \
-    libmicamera_fps_checker \
-    libmicamera_hal_core \
-    libmicamera_hal_policy \
-    libminikin.xiaomi \
-    libmlremosaicengine \
-    libmmcamera_bestats \
-    libmmcamera_cac \
-    libmmcamera_lscv35 \
-    libmmcamera_mfnr \
-    libmmcamera_mfnr_t4 \
-    libmmcamera_pdpc \
-    libmpbase \
-    libnova \
-    libofestriping \
-    libofflinedebugdata \
-    libois_channel_stub \
-    liboischannel \
-    libopencl_loader \
-    libopencv \
-    libopencv3a \
-    libopencv_core \
-    libopencv_core_se \
-    libopencv_imgproc \
-    libopencv_imgproc_se \
-    libpostprocinfo \
-    libproj_qmot_tracker \
-    libproj_sot \
-    libqsegnet \
-    libqshcamera \
-    libqshcamera_sensinghubapi \
-    libqti_vndfwk_detect_vendor \
-    libsensorndkbridge \
-    libshadowhook \
-    libsiminputgenutil \
-    libsimulation \
-    libtinycompress \
-    libubifocus \
-    libultrasound_notify \
-    libvega_common \
-    libvmmem \
-    libwpa_client \
-    libDLDPP_skel \
-    libHexlpQnnHtp \
-    libHexlpQnnSystem \
-    libVppFrcQnnHtp \
-    libapn_dsp_skel \
-    libbitml_nsp_81na_skel \
-    libbitml_nsp_skel \
-    libdspCV_skel \
-    libfastcvadsp \
-    libfastcvdsp_skel \
-    libffthelper_skel \
-    libhdr_skel \
-    libmobilenet_dsp_frc \
-    libmobilenet_dsp_frc_networks \
-    libnsp_ipc_cdsp_skel \
-    libnspextensioncopyprovider \
-    libnspextensionfrcprovider \
-    libnspextensiongenericqnnprovider \
-    libnspextensionsuperresolutionprovider \
-    libqsegnetengine_dsp_skel \
-    libscveT2T_skel \
-    libsvDescMatchImpl_dsp_skel \
-    libsvDescMatch_dsp \
-    libsvdsp \
-    libvpp_frc \
-    libvpp_gfrc_networks \
-    libvpp_svc_skel \
-    vendor.qti.hardware.agm-V1-ndk \
-    vendor.qti.hardware.camera.aon-service-impl \
-    vendor.qti.hardware.camera.offlinecamera-service-impl \
-    vendor.xiaomi.hardware.aidl.intentaware-V1-impl \
-    vendor.xiaomi.hardware.aidl.intentaware-V1-ndk \
-    vendor.xiaomi.hardware.aidlbgservice-V1-impl \
-    vendor.xiaomi.hardware.aidlbgservice-V1-ndk \
-    vendor.xiaomi.hardware.aon-V1-ndk \
-    vendor.xiaomi.hardware.aon.auth-V1-ndk \
-    vendor.xiaomi.hardware.bgservice@1.0-impl \
-    vendor.xiaomi.hardware.bgservice@1.0 \
-    vendor.xiaomi.hardware.camera.companion-V1-ndk \
-    vendor.xiaomi.hardware.camera.companion-impl \
-    vendor.xiaomi.hardware.camera.injection-V1-ndk \
-    vendor.xiaomi.hardware.camera.injection-client \
-    vendor.xiaomi.hardware.camera.injection-service \
-    vendor.xiaomi.hardware.camera.mivimessage-V1-impl \
-    vendor.xiaomi.hardware.camera.mivimessage-V1-ndk \
-    vendor.xiaomi.hardware.camera.synthetic-V1-ndk \
-    vendor.xiaomi.hardware.camera.synthetic-impl \
-    vendor.xiaomi.hardware.postprocservice-V1-impl \
-    vendor.xiaomi.hardware.postprocservice-V1-ndk \
-    vendor.xiaomi.sensor.camera-V1-ndk \
-    vendor_lib_rfsa_adsp_chre_qsh_shim_so \
-    vendor_lib_rfsa_adsp_libCalculator_skel_so \
-    vendor_lib_rfsa_adsp_libQnnHexagonSkel_dspApp_so \
-    vendor_lib_rfsa_adsp_libQnnHtpV81_so \
-    vendor_lib_rfsa_adsp_libQnnHtpV81Skel_so \
-    vendor_lib_rfsa_adsp_libQnnNetRunDirectV81Skel_so \
-    vendor_lib_rfsa_adsp_libQnnSaver_so \
-    vendor_lib_rfsa_adsp_libQnnSystem_so \
-    vendor_lib_rfsa_adsp_libSnpeHtpV81Skel_so \
-    vendor_lib_rfsa_adsp_libadsp_jpege_skel_so \
-    vendor_lib_rfsa_adsp_libarc_htp_driver_skel_so \
-    vendor_lib_rfsa_adsp_libdsp_streamer_binning_so \
-    vendor_lib_rfsa_adsp_libhme_dsp_skel_so \
-    vendor_lib_rfsa_adsp_libmctfengine_skel_so \
-    vendor_lib_rfsa_adsp_libmi_vvc_lpf_skel_so \
-    vendor_lib_rfsa_adsp_libmialgo_basic_cdsp_skel_so \
-    vendor_lib_rfsa_adsp_libmialgo_rfs_cdsp_skel_so \
-    vendor_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
-    com.qti.actuator.nezha_ofilm_ovx10500u_ak7316_wide_ii_actuator \
-    com.qti.actuator.nezha_ofilm_s5kjn5_ak7316_ultra_i_actuator \
-    com.qti.actuator.nezha_semco_ovx10500u_ak7316_wide_i_actuator \
-    com.qti.actuator.nezha_semco_s5khpe_sem1218s_tele_i_actuator \
-    com.qti.actuator.nezha_sunny_ov50m_aw86016csr_front_i_actuator \
-    com.qti.eeprom.nezha_ofilm_ovx10500u_p24u128b_wide_ii_eeprom \
-    com.qti.eeprom.nezha_ofilm_s5kjn5_p24u128_ultra_i_eeprom \
-    com.qti.eeprom.nezha_semco_ovx10500u_p24u128b_wide_i_eeprom \
-    com.qti.eeprom.nezha_semco_s5khpe_p24u256b_tele_i_eeprom \
-    com.qti.eeprom.nezha_sunny_ov50m_fm24ln128i3_front_i_eeprom \
-    com.qti.sensor.nezha_ofilm_ovx10500u_wide_ii \
-    com.qti.sensor.nezha_ofilm_s5kjn5_ultra_i \
-    com.qti.sensor.nezha_semco_ovx10500u_wide_i \
-    com.qti.sensor.nezha_semco_s5khpe_tele_i \
-    com.qti.sensor.nezha_sunny_ov50m_front_i \
-    com.qti.zoom.nezha_semco_s5khpe_sem1218s_tele_i_zoom \
-    com.qti.node.ldc \
-    com.xiaomi.node.alpha_blending \
-    com.xiaomi.node.deblur \
-    com.xiaomi.stats.aec \
-    com.xiaomi.stats.af \
-    com.xiaomi.stats.awb \
-    com.xiaomi.stats.pdlib \
-    com.xiaomi.stats.sceneseg \
-    libawbcore \
-    libmiaec \
-    libmiclassifylight \
-    libmipurecolor \
-    libstats.afalgo \
-    libstats.aipdlib \
-    libstats.pdlib \
-    com.xiaomi.plugin.GestureEffects \
-    com.xiaomi.plugin.arcsoftAP \
-    com.xiaomi.plugin.arcsoftPT \
-    com.xiaomi.plugin.arcsoftSSSH \
-    com.xiaomi.plugin.capbokeh \
-    com.xiaomi.plugin.capdepth \
-    com.xiaomi.plugin.capdepthrefine \
-    com.xiaomi.plugin.frontbokeh \
-    com.xiaomi.plugin.ldc \
-    com.xiaomi.plugin.mialgoallinone \
-    com.xiaomi.plugin.midualcamallinone \
-    com.xiaomi.plugin.sdsr \
-    libchxlogicalcameratable \
-    com.xiaomi.plugin.anchor \
-    com.xiaomi.plugin.arcsoftvideobokeh \
-    com.xiaomi.plugin.deflicker2 \
-    com.xiaomi.plugin.depurple \
-    com.xiaomi.plugin.dsac \
-    com.xiaomi.plugin.ecdsnapshotdet \
-    com.xiaomi.plugin.edof \
-    com.xiaomi.plugin.ehdrdecompand \
-    com.xiaomi.plugin.extendbuffer \
-    com.xiaomi.plugin.filmnoise \
-    com.xiaomi.plugin.filter \
-    com.xiaomi.plugin.gainmap \
-    com.xiaomi.plugin.gainmapPostProc \
-    com.xiaomi.plugin.gpu \
-    com.xiaomi.plugin.heifedit \
-    com.xiaomi.plugin.intelligentfocus \
-    com.xiaomi.plugin.jpegrAggr \
-    com.xiaomi.plugin.legendST \
-    com.xiaomi.plugin.losslessjpeg \
-    com.xiaomi.plugin.memcpyCustomization \
-    com.xiaomi.plugin.mialgoanchor \
-    com.xiaomi.plugin.mialgooptics \
-    com.xiaomi.plugin.mibeautydeformation \
-    com.xiaomi.plugin.mileicafilter \
-    com.xiaomi.plugin.miskinbeautifier \
-    com.xiaomi.plugin.misv2 \
-    com.xiaomi.plugin.misv3 \
-    com.xiaomi.plugin.mitie \
-    com.xiaomi.plugin.movieeffect \
-    com.xiaomi.plugin.pack2unpack \
-    com.xiaomi.plugin.pixman \
-    com.xiaomi.plugin.portraitrepair \
-    com.xiaomi.plugin.psmetasplit \
-    com.xiaomi.plugin.quality \
-    com.xiaomi.plugin.remosaic \
-    com.xiaomi.plugin.singlebokehpreview \
-    com.xiaomi.plugin.supermoon \
-    com.xiaomi.plugin.swflip \
-    com.xiaomi.plugin.swjpegencode \
-    com.xiaomi.plugin.videofilter \
-    com.xiaomi.plugin.watermark \
-    com.xiaomi.plugin.yuv2Heic \
-    com.xiaomi.plugin.yuvresize \
-    com.xiaomi.plugin.asd \
-    com.xiaomi.plugin.memcpy \
-    com.xiaomi.plugin.mifacealignpreview \
-    com.xiaomi.plugin.miskinbeautifierpreview \
-    com.xiaomi.plugin.offcamawbideal \
-    com.xiaomi.plugin.offcamb2y \
-    com.xiaomi.plugin.offcamformatconvertor \
-    com.xiaomi.plugin.offcamheic \
-    com.xiaomi.plugin.offcamjpeg \
-    com.xiaomi.plugin.offcammfnr \
-    com.xiaomi.plugin.offcammlawb \
-    com.xiaomi.plugin.offcamtintless \
-    com.xiaomi.plugin.offcamyuveis \
-    com.xiaomi.plugin.offcamyuvreprocess \
-    com.xiaomi.plugin.offcamyuvsplit \
-    com.xiaomi.plugin.offlineawbideal \
-    com.xiaomi.plugin.offlineb2y \
-    com.xiaomi.plugin.offlineehdr \
-    com.xiaomi.plugin.offlineformatconvertor \
-    com.xiaomi.plugin.offlinehdrraw2y \
-    com.xiaomi.plugin.offlineheic \
-    com.xiaomi.plugin.offlinei2y \
-    com.xiaomi.plugin.offlinejpeg \
-    com.xiaomi.plugin.offlinemfnr \
-    com.xiaomi.plugin.offlinemlawb \
-    com.xiaomi.plugin.offlinetintless \
-    com.xiaomi.plugin.offlinetintlesshdr \
-    com.xiaomi.plugin.offlineyuveis \
-    com.xiaomi.plugin.offlineyuvreprocess \
-    com.xiaomi.plugin.offlineyuvsplit \
-    com.xiaomi.plugin.offlineyuvwarp \
-    com.xiaomi.plugin.previewldc \
-    com.xiaomi.zsl.ainr \
-    com.xiaomi.zsl.bokehsmartae \
-    com.xiaomi.zsl.default \
-    com.xiaomi.zsl.ecd \
-    com.xiaomi.zsl.ell \
-    com.xiaomi.zsl.fusion \
-    com.xiaomi.zsl.hdr \
-    com.xiaomi.zsl.leica \
-    com.xiaomi.zsl.mfnr \
-    com.xiaomi.zsl.nightmotion \
-    com.xiaomi.zsl.single \
-    com.xiaomi.zsl.sr \
-    com.xiaomi.capability.bokeh.adapter \
-    com.xiaomi.capability.bokeh \
-    com.xiaomi.jpegop \
-    com.xiaomi.plugin.ecdengine \
-    fingerprint.goodix_us2.default \
-    fingerprint.qcom_us.default \
-    libAncHumanPreviewBokeh \
-    libCNamaSDK_Camera \
-    libDISAlgos \
-    libHISCppAlgos \
-    libIMTCppAlgos \
-    libIntelligentFocus \
-    libLMSceneSeg \
-    libLMSceneSeg_SOT \
-    libMiEmojiEffect \
-    libMiMotion \
-    libMiStereoFactoryCalibAnalyzeBin_qual \
-    libMiVideoFilter \
-    libabnormal_img_dectect \
-    libaiassistae \
-    libaiawb \
-    libaispalgoprocessor \
-    libanc_edof \
-    libanc_edof_checker \
-    libanc_objdetection \
-    libanc_single_bokeh \
-    libanc_supermoon \
-    libarc.ion \
-    libarc_aisp \
-    libarcsoft_astronomical_photography \
-    libarcsoft_intelligent_focus \
-    libarcsoft_pic_trace \
-    libarcsoft_qnnhtp \
-    libarcsoft_raw_sr \
-    libarcsoft_scbokeh_video \
-    libarcsoft_starshotstacking_handheld \
-    libarcsoft_stellartrack_raw \
-    libarcsoft_turbo_fusion_raw_portrait_super_night \
-    libarcsoft_turbo_hdr_grf \
-    libarcsoft_turbo_hdr_raw \
-    libarcsoft_turbo_hdr_raw_portrait \
-    libdlrmsc \
-    libdsac_yuv_resize \
-    libdynamicelvss \
-    libecdpreproc \
-    libframemasterintf \
-    libfuai_Camera \
-    libgf_hal \
-    libgyro_deblur \
-    libhandgesture.arcsoft \
-    libharbo \
-    libharbo_se \
-    libmage \
-    libmetadataHelper \
     libmiSAT \
     libmiSATTranslate \
     libmiZA \
     libmi_aialign_raw \
-    libmi_authsecretd \
     libmi_computationalOptics_def \
     libmi_supernight_raw \
     libmiaio_det_sceneseg \
+    libmialgo_ai_vision \
     libmialgo_ainr_jdd \
     libmialgo_ainr_ll \
     libmialgo_aio_seg \
@@ -2663,6 +2596,18 @@ PRODUCT_PACKAGES += \
     libmialgo_snsc \
     libmialgo_styletrans \
     libmialgo_utils \
+    libmialgoengine \
+    libmialgoengine_custom \
+    libmicamGlobalPool \
+    libmicamera_adapter \
+    libmicamera_aidl_device \
+    libmicamera_aidl_device_adaptor \
+    libmicamera_aidl_provider \
+    libmicamera_aidl_utils \
+    libmicamera_fps_checker \
+    libmicamera_hal_core \
+    libmicamera_hal_policy \
+    libminikin.xiaomi \
     libmiocr \
     libmiphone_capture_bokeh \
     libmiphone_capture_depth \
@@ -2676,44 +2621,114 @@ PRODUCT_PACKAGES += \
     libmituning_datacenter \
     libmituning_datacenter_base \
     libmituning_utils \
+    libmlremosaicengine \
+    libmmcamera_bestats \
+    libmmcamera_cac \
+    libmmcamera_lscv35 \
+    libmmcamera_mfnr \
+    libmmcamera_mfnr_t4 \
+    libmmcamera_pdpc \
     libmorpho_Depurple \
+    libmpbase \
     libmx_debanding \
     libocr_api \
+    libofestriping \
+    libofflinedebugdata \
+    libois_channel_stub \
+    liboischannel \
+    libopencv \
+    libopencv3a \
+    libpendant_wrapper \
     libportrait_repair_qnn \
+    libpostprocinfo \
     libqc_hal \
+    libqfdadapter \
+    libqfdservice \
+    libqsegnet \
+    libqshcamera \
+    libqshcamera_sensinghubapi \
     libremosaic_wrapper \
     libremosaiclib \
     librfs_warp \
+    libshadowhook \
+    libsiminputgenutil \
+    libsimulation \
     libsupermoon \
     libtie \
     libtouchreport \
     libtouchreport_alg \
     libtouchreport_hal \
     libtouchreport_sensor \
+    libubifocus \
+    libvega_common \
     libvega_common_ecd \
     libwa_widelens_undistort \
+    libapn_dsp_skel \
+    libbitml_nsp_81na_skel \
+    libbitml_nsp_skel \
+    libffthelper_skel \
+    libhdr_skel \
+    libqsegnetengine_dsp_skel \
+    vendor.qti.hardware.camera.aon-service-impl \
+    vendor.qti.hardware.camera.offlinecamera-service-impl \
+    vendor.xiaomi.hardware.aidl.intentaware-V1-impl \
+    vendor.xiaomi.hardware.aidlbgservice-V1-impl \
+    vendor.xiaomi.hardware.aidlbgservice-V1-ndk \
+    vendor.xiaomi.hardware.bgservice@1.0-impl \
+    vendor.xiaomi.hardware.bgservice@1.0 \
+    vendor.xiaomi.hardware.camera.mivimessage-V1-impl \
+    vendor.xiaomi.hardware.camera.mivimessage-V1-ndk \
     vendor.xiaomi.hardware.framemaster-V1-ndk \
+    vendor.xiaomi.hardware.postprocservice-V1-impl \
+    vendor.xiaomi.hardware.postprocservice-V1-ndk \
+    odm_lib_rfsa_adsp_libCalculator_skel_so \
+    odm_lib_rfsa_adsp_libQnnHexagonSkel_dspApp_so \
+    odm_lib_rfsa_adsp_libQnnHtpV81_so \
+    odm_lib_rfsa_adsp_libQnnHtpV81Skel_so \
+    odm_lib_rfsa_adsp_libQnnNetRunDirectV81Skel_so \
+    odm_lib_rfsa_adsp_libQnnSaver_so \
+    odm_lib_rfsa_adsp_libQnnSystem_so \
+    odm_lib_rfsa_adsp_libSnpeHtpV81Skel_so \
+    odm_lib_rfsa_adsp_libadsp_jpege_skel_so \
     odm_lib_rfsa_adsp_libaisupernight_cdsp_skel_so \
     odm_lib_rfsa_adsp_libaisupernight_ellc_cdsp_skel_so \
+    odm_lib_rfsa_adsp_libarc_htp_driver_skel_so \
     odm_lib_rfsa_adsp_libbeauty_render_hexagon_skel_so \
     odm_lib_rfsa_adsp_libcomputation_optics_hexagon_skel_so \
     odm_lib_rfsa_adsp_libdeblur_hexagon_skel_so \
+    odm_lib_rfsa_adsp_libdsp_streamer_binning_so \
     odm_lib_rfsa_adsp_libfacesr_hexagon_skel_so \
+    odm_lib_rfsa_adsp_libhme_dsp_skel_so \
+    odm_lib_rfsa_adsp_libmctfengine_skel_so \
     odm_lib_rfsa_adsp_libmialgo_ai_process_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_ai_process_ops_cdsp_skel_so \
+    odm_lib_rfsa_adsp_libmialgo_basic_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_hdsr_sr_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_rawhdr_cdsp_skel_so \
+    odm_lib_rfsa_adsp_libmialgo_rfs_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_snsc_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_supernight_capture_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_tracker_cdsp_skel_so \
+    odm_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
     odm_lib_rfsa_adsp_libtee_hexagon_skel_so \
     nfc-service-st.xml \
-    vendor.qti.camera.provider-service_64 \
     init.kernel.post_boot-memory \
     android.hardware.nfc-service-st \
     misensor_camera \
+    vendor.qti.camera.provider-service_64 \
     toucheventcheck
 
 PRODUCT_PACKAGES += \
+    vendor_lib_rfsa_adsp_libSnpeHtpV81Skel_so \
     vendor_lib64_camera_aon_front_i_1_pb \
-    vendor_lib64_camera_aon_rear_i_2_pb
+    vendor_lib64_camera_aon_rear_i_2_pb \
+    vendor_lib64_camera_bitmlconfig_bin \
+    vendor_lib64_camera_com_qti_ofe_profiledb_default_bin \
+    vendor_lib64_camera_com_qti_ofe_profiledb_sm8850_bin \
+    vendor_lib64_camera_qfdserviceconfig_bin \
+    vendor_lib64_hw_camera_qcom_core_so \
+    vendor_lib64_hw_camera_qcom_so \
+    vendor_lib64_hw_com_qti_chi_override_so \
+    vendor_lib64_libSNPE_so \
+    vendor_lib64_libcamxexternalformatutils_so \
+    vendor_lib64_rfs_dsp_libqsegnetengine_dsp_skel_so

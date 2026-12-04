@@ -14,7 +14,8 @@ offlineLogNumber=15
 xiaomiBinConfigLogNumber=5
 BinaryConfigFileSize=10
 offlineLoggerEnableBackupLog=FALSE
-raiserecoverysigabrt=FALSE
+raiserecoverysigabrt=TRUE
+SDK_LOG_LEVEL=5
 
 #enable crash with crc error
 #we should set enableForceFullRecoveryForCRC=FALSE with the user-release version
@@ -416,6 +417,8 @@ isLargeRamPortraitRepairSupportMask=0x2a
 #Enable Preview when PZSL snapshot
 enablePreviewOutputWithPZSL=TRUE
 
+# For XTS
+disable3PartLowLight=TRUE
 #Enable motion capture
 #   bit[0]: 1 means it supports motion capture in capture mode.
 #           0 means not.
@@ -584,7 +587,7 @@ isFrontVHdrSupported=TRUE
 
 # EIS
 #Res1@FPS1|Res2@FPS2 ...,5--720P,6--1080P,8--4K,3001--8K
-vsquality=5@30|6@30|6@60|8@30|8@60|8@120|3001@24
+vsquality=5@30|6@30|6@60|8@30|8@60|8@120|3001@30
 enableVIULLProcessing=TRUE
 isLivePhotoEISSupported=1
 livePhotoEISCropFactor=0.9003
@@ -705,6 +708,7 @@ enable8KVideoForAUXCam=TRUE
 enableDoCaptureDumpMoveExif=1
 
 enableJpegOp=4096
+xmDevEnExifSpCfg=1
 
 # PTC
 enablePTC=TRUE
@@ -759,39 +763,3 @@ DisablePreallocThreshold=99|99|99|1024
 
 
 
-
-########################################################
-# PPSM Team Controlled
-# Camera Log
-logInfoMask=0
-chiLogInfoMask=0
-chiNodeLogInfoMask=0
-logWarningMask=0
-logConfigMask=0
-logVerboseMask=0
-logCoreCfgMask=0
-logRequestMapping=FALSE
-systemLogEnable=TRUE
-enableAsciiLogging=0
-enableTxtLogging=0
-enableBinaryLogging=0
-enableXiaomiBinLogging=0
-numConsecutiveRecovery=10
-enableCameraCoreDumpBinary=FALSE
-enableCameraCoreDumpText=FALSE
-chiLogWarningMask=0
-chiLogCoreCfgMask=0
-SDK_LOG_LEVEL=5
-offlineLoggerEnableBackupLog=FALSE
-
-# Enable 3A and metadata
-enable3ADebugDataCustomFilter=TRUE
-enablePostCustomized3ADebugData=TRUE
-
-# CHI and CAMX Trace Config
-traceGroupsEnable=0
-chiLogTraceMask=0
-enableDRQTrace=FALSE
-
-# No modifications are permitted below this section.
-########################################################

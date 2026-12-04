@@ -16,6 +16,9 @@
       },
       "gyro": {
         "ver": "0", "type": "flt", "data": "0.3"
+      },
+      "accZ": {
+        "ver": "0", "type": "flt", "data": "15.0"
       }
     }
   }

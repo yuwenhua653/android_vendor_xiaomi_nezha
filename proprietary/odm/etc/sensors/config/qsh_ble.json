@@ -19,7 +19,7 @@
     },
 
     "scan_mode_oem_1":{ "type": "str", "ver": "0",
-        "data": "0,0,-1"
+        "data": "3000,60,4"
     },
     "scan_mode_oem_2":{ "type": "str", "ver": "0",
         "data": "0,0,-1"

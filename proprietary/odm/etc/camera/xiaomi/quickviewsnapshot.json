@@ -33,7 +33,7 @@
             "NodeInstance": "QuickviewSwFlipInstance"
         },
         {
-            "NodeName": "com.xiaomi.plugin.watermark",
+            "NodeName": "com.xiaomi.plugin.watermarkV2",
             "NodeInstance": "QuickviewWatermarkInstance0",
             "NodeProperty":[
                 {
@@ -157,14 +157,16 @@
             },
             "DstPort": {
                 "PortId": 0,
-                "NodeInstance": "QuickviewWatermarkInstance0"
+                "NodeInstance": "QuickviewWatermarkInstance0",
+                "BufferType": "Gralloc"
             }
         },
         {
             "SrcPort": {
                 "PortId": 0,
                 "NodeInstance": "QuickviewWatermarkInstance0",
-                "PortFormat": "YUV420_NV12"
+                "PortFormat": "YUV420_NV12",
+                "BufferType": "Gralloc"
             },
               "DstPort": {
                   "PortId": 0,

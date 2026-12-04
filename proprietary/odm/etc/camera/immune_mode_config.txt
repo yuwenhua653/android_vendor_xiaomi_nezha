@@ -4,3 +4,4 @@ probestate=true
 ZOOMI2C=true
 ACTUATORI2C=true
 SENSORINIT=true
+BEIDOUCCI=true
