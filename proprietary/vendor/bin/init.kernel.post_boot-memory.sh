@@ -131,31 +131,40 @@ function configure_vm_params() {
 	DeviceName=`getprop ro.product.device`
 
 	# Set the min_free_kbytes and watermark_scale_factor
-	if [ $RamSizeGB -ge 12 ]; then
-		if [ "$DeviceName" == "nezha" ]; then
-			# 12GB, 16GB
+	if [ $RamSizeGB -gt 12 ] && [ $RamSizeGB -le 16 ]; then
+		if [ "$DeviceName" == "nezha" ] || [ "$DeviceName" == "popsicle" ] || [ "$DeviceName" == "pudding" ] || [ "$DeviceName" == "pandora" ] || [ "$DeviceName" == "myron" ] || [ "$DeviceName" == "songyuan" ] || [ "$DeviceName" == "byron" ]; then
+			# 16GB
 			MinFreeKbytes=13252
 			WatermarkScale=37
 		else
-			# 12GB, 16GB
+			# 16GB
 			MinFreeKbytes=11584
 			WatermarkScale=30
 		fi
-	elif [ $RamSizeGB -ge 8 ]; then
-		if [ "$DeviceName" == "nezha" ]; then
-			# 8GB
+	elif [ $RamSizeGB -gt 8 ] && [ $RamSizeGB -le 12 ]; then
+        	if [ "$DeviceName" == "nezha" ] || [ "$DeviceName" == "popsicle" ] || [ "$DeviceName" == "pudding" ] || [ "$DeviceName" == "pandora" ] || [ "$DeviceName" == "myron" ] || [ "$DeviceName" == "songyuan" ] || [ "$DeviceName" == "byron" ]; then
+			# 12GB
 			MinFreeKbytes=13252
 			WatermarkScale=47
 		else
-			# 8GB
+			# 12GB
 			MinFreeKbytes=11584
-			WatermarkScale=40
+			WatermarkScale=30
 		fi
-	elif [ $RamSizeGB -ge 4 ]; then
+        elif [ $RamSizeGB -gt 6 ] && [ $RamSizeGB -le 8 ]; then
+		# 8GB
+			if [ "$DeviceName" == "shuntian" ];then
+				MinFreeKbytes=11584
+				WatermarkScale=65
+			else
+				MinFreeKbytes=11584
+				WatermarkScale=40
+                        fi
+	elif [ $RamSizeGB -gt 3 ] && [ $RamSizeGB -le 6 ]; then
 		# 4GB, 6GB
 		MinFreeKbytes=8192
 		WatermarkScale=50
-	elif [ $RamSizeGB -ge 2 ]; then
+	elif [ $RamSizeGB -gt 1 ] && [ $RamSizeGB -le 3 ]; then
 		# 2GB, 3GB
 		MinFreeKbytes=5792
 		WatermarkScale=50
@@ -188,12 +197,44 @@ function configure_memory_parameters() {
 	# huge pages is not as necessary.
 	echo 0 > /proc/sys/vm/compaction_proactiveness
 
-	#Set per-app max kgsl reclaim limit and per shrinker call limit
-	if [ -f /sys/class/kgsl/kgsl/page_reclaim_per_call ]; then
-		echo 38400 > /sys/class/kgsl/kgsl/page_reclaim_per_call
+
+	if [ -f /sys/devices/soc0/soc_id ]; then
+		platformid=`cat /sys/devices/soc0/soc_id`
 	fi
-	if [ -f /sys/class/kgsl/kgsl/max_reclaim_limit ]; then
-		echo 51200 > /sys/class/kgsl/kgsl/max_reclaim_limit
+
+
+	#Set per-app max kgsl reclaim limit and per shrinker call limit
+	if [ "$platformid" -eq 685 ] || [ "$platformid" -eq 727 ]; then
+		if [ -f /sys/class/kgsl/kgsl/page_reclaim_per_call ]; then
+			echo 19200 > /sys/class/kgsl/kgsl/page_reclaim_per_call
+		fi
+		if [ -f /sys/class/kgsl/kgsl/max_reclaim_limit ]; then
+			echo 25600 > /sys/class/kgsl/kgsl/max_reclaim_limit
+		fi
+	else
+		if [ -f /sys/class/kgsl/kgsl/page_reclaim_per_call ]; then
+			echo 38400 > /sys/class/kgsl/kgsl/page_reclaim_per_call
+		fi
+		if [ -f /sys/class/kgsl/kgsl/max_reclaim_limit ]; then
+			echo 51200 > /sys/class/kgsl/kgsl/max_reclaim_limit
+		fi
+	fi
+
+	extra_free_kbytes_backup_enable=`getprop persist.vendor.spc.mi_extra_free_enable`
+	MIN_PERCPU_PAGELIST_HIGH_FRACTION=8
+
+	if [ "true" = ${extra_free_kbytes_backup_enable} ]; then
+		echo 10 > /proc/sys/vm/watermark_scale_factor
+		echo `cat /proc/sys/vm/min_free_kbytes` " 10 -1" > /sys/kernel/mi_wmark/extra_free_kbytes
+		cat /proc/sys/vm/lowmem_reserve_ratio > /proc/sys/vm/lowmem_reserve_ratio
+
+		percpu_pagelist_high_fraction=`cat /proc/sys/vm/percpu_pagelist_high_fraction`
+		new_percpu_pagelist_high_fraction=${percpu_pagelist_high_fraction}
+		[ ${percpu_pagelist_high_fraction} -lt ${MIN_PERCPU_PAGELIST_HIGH_FRACTION} ] && new_percpu_pagelist_high_fraction=${MIN_PERCPU_PAGELIST_HIGH_FRACTION}
+		let new_percpu_pagelist_high_fraction++
+		echo ${new_percpu_pagelist_high_fraction} > /proc/sys/vm/percpu_pagelist_high_fraction
+		# trirgger zone_pcp_update under a same percpu_pagelist_high_fraction
+		echo ${percpu_pagelist_high_fraction} > /proc/sys/vm/percpu_pagelist_high_fraction
 	fi
 }
 
