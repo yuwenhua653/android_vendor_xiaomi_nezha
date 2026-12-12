@@ -10670,6 +10670,42 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "android.hardware.uwb@impl-qti",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/android.hardware.uwb@impl-qti.so",
+            ],
+            shared_libs: [
+                "libuwbb",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libdiag",
+                "android.hardware.uwb-V1-ndk",
+                "libsoc_helper",
+                "libbinder_ndk",
+                "android.hardware.thermal@2.0",
+                "android.hardware.thermal-V1-ndk",
+                "libminksocket_vendor",
+                "libPeripheralStateUtils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "camx.device-impl",
     owner: "xiaomi",
     strip: {
@@ -21891,6 +21927,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libuwbb",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libuwbb.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libvega_common",
     owner: "xiaomi",
     strip: {
@@ -22727,6 +22788,15 @@ prebuilt_etc_xml {
     device_specific: true,
 }
 
+prebuilt_etc_xml {
+    name: "uwbhal-saidl.xml",
+    owner: "xiaomi",
+    src: "proprietary/odm/etc/vintf/manifest/uwbhal-saidl.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    device_specific: true,
+}
+
 sh_binary {
     name: "init.kernel.post_boot-memory",
     owner: "xiaomi",
@@ -22750,6 +22820,39 @@ cc_prebuilt_binary {
                 "libutils",
                 "libbinder_ndk",
                 "nfc_nci.st21nfc.st",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    device_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.uwb@service-qti",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/bin/hw/android.hardware.uwb@service-qti",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libhidlbase",
+                "libbinder",
+                "android.hardware.uwb-V1-ndk",
+                "libbinder_ndk",
+                "android.hardware.uwb@impl-qti",
                 "libc++",
                 "libc",
                 "libm",

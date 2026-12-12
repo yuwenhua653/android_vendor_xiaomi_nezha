@@ -999,9 +999,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_p1_42_0d_0b_prim_cmd_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_p1_42_0d_0b_prim_cmd_mode_dsc_dsi_panel.json \
     vendor/xiaomi/nezha/proprietary/odm/etc/dolby/dax-default-spatializer.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default-spatializer.xml \
     vendor/xiaomi/nezha/proprietary/odm/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default.xml \
+    vendor/xiaomi/nezha/proprietary/odm/etc/init/android.hardware.uwbhal-qti.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.uwbhal-qti.rc \
     vendor/xiaomi/nezha/proprietary/odm/etc/init/nfc-service-st.rc:$(TARGET_COPY_OUT_ODM)/etc/init/nfc-service-st.rc \
     vendor/xiaomi/nezha/proprietary/odm/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_ODM)/etc/libnfc-hal-st.conf \
     vendor/xiaomi/nezha/proprietary/odm/etc/me_config.xml:$(TARGET_COPY_OUT_ODM)/etc/me_config.xml \
+    vendor/xiaomi/nezha/proprietary/odm/etc/permissions/android.hardware.uwb.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.uwb.xml \
     vendor/xiaomi/nezha/proprietary/odm/etc/sensors/config/5cm_blue.png:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/5cm_blue.png \
     vendor/xiaomi/nezha/proprietary/odm/etc/sensors/config/5cm_gray.png:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/5cm_gray.png \
     vendor/xiaomi/nezha/proprietary/odm/etc/sensors/config/5cm_green.png:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/5cm_green.png \
@@ -2028,6 +2030,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nezha/proprietary/vendor/etc/audio/sku_canoe/mcs_defs_canoe_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/mcs_defs_canoe_mtp.xml \
     vendor/xiaomi/nezha/proprietary/vendor/etc/camera/cameraopt_perf.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/cameraopt_perf.json \
     vendor/xiaomi/nezha/proprietary/vendor/etc/camera/cameraopt_vendor.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/cameraopt_vendor.json \
+    vendor/xiaomi/nezha/proprietary/vendor/etc/thermal-map.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-map.conf \
+    vendor/xiaomi/nezha/proprietary/vendor/etc/thermald-devices.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermald-devices.conf \
     vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_0.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_0.bin \
     vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_1.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_1.bin \
     vendor/xiaomi/nezha/proprietary/vendor/etc/vibrator/effect_2.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_2.bin \
@@ -2333,6 +2337,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.zsl.nightmotion \
     com.xiaomi.zsl.single \
     com.xiaomi.zsl.sr \
+    android.hardware.uwb@impl-qti \
     camx.device-impl \
     camx.provider-impl \
     com.qti.camx.chiiqutils \
@@ -2660,6 +2665,7 @@ PRODUCT_PACKAGES += \
     libtouchreport_hal \
     libtouchreport_sensor \
     libubifocus \
+    libuwbb \
     libvega_common \
     libvega_common_ecd \
     libwa_widelens_undistort \
@@ -2712,8 +2718,10 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
     odm_lib_rfsa_adsp_libtee_hexagon_skel_so \
     nfc-service-st.xml \
+    uwbhal-saidl.xml \
     init.kernel.post_boot-memory \
     android.hardware.nfc-service-st \
+    android.hardware.uwb@service-qti \
     misensor_camera \
     vendor.qti.camera.provider-service_64 \
     toucheventcheck
