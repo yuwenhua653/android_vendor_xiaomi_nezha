@@ -10,7 +10,7 @@ soong_namespace {
         "hardware/xiaomi",
         "vendor/qcom/opensource/commonsys-intf/display",
         "vendor/qcom/opensource/dataservices",
-        "vendor/xiaomi/sm8850-common",
+        "vendor/xiaomi/sm8850-common/profiles/nezha",
     ],
 }
 
